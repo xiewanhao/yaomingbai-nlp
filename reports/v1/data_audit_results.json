@@ -1,0 +1,133 @@
+{
+  "status": "PASS_STRUCTURE_WITH_SILVER_LABEL_LIMITATIONS",
+  "dataset_quality": "silver_regex_v1",
+  "document_manifest_records": 12000,
+  "document_manifest_unique_doc_ids": 12000,
+  "document_manifest_group_count": 10990,
+  "document_manifest_family_count": 12000,
+  "largest_group_documents": 116,
+  "multi_family_groups": 471,
+  "duplicate_sample_ids": 0,
+  "counts": {
+    "train": {
+      "samples": 16800,
+      "documents": 7104,
+      "groups": 6819,
+      "entities": {
+        "POP": 19419,
+        "MODAL": 21314,
+        "ROUTE": 5075,
+        "DOSE": 6424,
+        "FREQ": 5923,
+        "COND": 3459,
+        "DURATION": 1664
+      },
+      "fields": {
+        "warnings": 5330,
+        "contraindications": 1921,
+        "dosage": 6139,
+        "specification": 836,
+        "pregnancy": 959,
+        "storage": 304,
+        "elderly": 505,
+        "children": 776,
+        "validity": 30
+      },
+      "negative_samples": 1680,
+      "valid_source_urls": 16800,
+      "silver_marked_samples": 16800,
+      "file_sha256": "fc604abf2d7d12452fb3ed469219a2c243927707a8d3f60de2b00ab136fb95c3",
+      "manifest_hash_matches": true
+    },
+    "validation": {
+      "samples": 3600,
+      "documents": 1461,
+      "groups": 1430,
+      "entities": {
+        "POP": 4079,
+        "MODAL": 4340,
+        "COND": 672,
+        "ROUTE": 1178,
+        "DOSE": 1321,
+        "FREQ": 1294,
+        "DURATION": 382
+      },
+      "fields": {
+        "warnings": 1105,
+        "specification": 158,
+        "children": 152,
+        "contraindications": 469,
+        "dosage": 1376,
+        "pregnancy": 197,
+        "elderly": 99,
+        "storage": 42,
+        "validity": 2
+      },
+      "negative_samples": 360,
+      "valid_source_urls": 3600,
+      "silver_marked_samples": 3600,
+      "file_sha256": "3a828bc8206cb5a54a2e929fbbd8fd192d111d40dd501c30278ba09ac90caf65",
+      "manifest_hash_matches": true
+    },
+    "test": {
+      "samples": 3600,
+      "documents": 1513,
+      "groups": 1487,
+      "entities": {
+        "POP": 4160,
+        "MODAL": 4469,
+        "FREQ": 1179,
+        "DOSE": 1255,
+        "ROUTE": 1064,
+        "COND": 642,
+        "DURATION": 337
+      },
+      "fields": {
+        "warnings": 1116,
+        "dosage": 1355,
+        "children": 163,
+        "contraindications": 466,
+        "specification": 170,
+        "pregnancy": 190,
+        "elderly": 90,
+        "storage": 47,
+        "validity": 3
+      },
+      "negative_samples": 360,
+      "valid_source_urls": 3600,
+      "silver_marked_samples": 3600,
+      "file_sha256": "aaead7df81402282cb66f9c581093f3ffb3fbd98ae35e7ebd4580a56346063bc",
+      "manifest_hash_matches": true
+    }
+  },
+  "cross_split_intersections": {
+    "train/validation": {
+      "groups": 0,
+      "docs": 0,
+      "families": 0,
+      "drug_names": 0,
+      "source_urls": 0,
+      "raw_texts": 0,
+      "normalized_texts": 0
+    },
+    "train/test": {
+      "groups": 0,
+      "docs": 0,
+      "families": 0,
+      "drug_names": 0,
+      "source_urls": 0,
+      "raw_texts": 0,
+      "normalized_texts": 0
+    },
+    "validation/test": {
+      "groups": 0,
+      "docs": 0,
+      "families": 0,
+      "drug_names": 0,
+      "source_urls": 0,
+      "raw_texts": 0,
+      "normalized_texts": 0
+    }
+  },
+  "errors": []
+}

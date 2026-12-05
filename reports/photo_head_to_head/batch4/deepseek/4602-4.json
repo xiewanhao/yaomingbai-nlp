@@ -1,0 +1,29 @@
+{
+  "id": "1bf9558e-9c44-4a34-8dc8-021bd9c5452a",
+  "object": "chat.completion",
+  "created": 1796233234,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10～15毫升\",\"evidence\":\"【用法用量】口服。一次10～15毫升\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"【用法用量】口服。一次10～15毫升，一日3次\"},{\"label\":\"DOSE\",\"text\":\"小儿酌减\",\"evidence\":\"【用法用量】口服。一次10～15毫升，一日3次；小儿酌减。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 97,
+    "total_tokens": 655,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a83aea505d1f2b5561077ca23be5aa13d58add211ed7185a69495070c433d858"
+}

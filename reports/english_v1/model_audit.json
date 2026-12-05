@@ -1,0 +1,1966 @@
+{
+  "weights_sha256": "8bd89970764cddec73141813b6b92f06fdd0fccedd0cfb27023ff11279539edd",
+  "silver_test": {
+    "precision": 0.7643504531722054,
+    "recall": 0.8846153846153846,
+    "f1": 0.820097244732577,
+    "support": 286,
+    "predicted": 331,
+    "tp": 253,
+    "fp": 78,
+    "fn": 33,
+    "macro_f1": 0.7407002354370775,
+    "token_accuracy": 0.9905442108439795,
+    "sentence_exact_match": 0.8225806451612904,
+    "sentence_count": 310,
+    "character_count": 49705,
+    "per_type": {
+      "DOSE": {
+        "precision": 0.6192893401015228,
+        "recall": 0.8413793103448276,
+        "f1": 0.7134502923976608,
+        "support": 145,
+        "predicted": 197,
+        "tp": 122,
+        "fp": 75,
+        "fn": 23
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "support": 6,
+        "predicted": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 5
+      },
+      "FREQ": {
+        "precision": 0.9724770642201835,
+        "recall": 0.954954954954955,
+        "f1": 0.9636363636363636,
+        "support": 111,
+        "predicted": 109,
+        "tp": 106,
+        "fp": 3,
+        "fn": 5
+      },
+      "ROUTE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 24,
+        "predicted": 24,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "challenge_scope": "16 hand-authored synthetic diagnostics; references are project span conventions, not clinical gold",
+  "challenge_scores": {
+    "model": {
+      "precision": 0.8076923076923077,
+      "recall": 0.6176470588235294,
+      "f1": 0.7,
+      "support": 34,
+      "predicted": 26,
+      "tp": 21,
+      "fp": 5,
+      "fn": 13,
+      "macro_f1": 0.6779448621553885,
+      "token_accuracy": 0.8492753623188406,
+      "sentence_exact_match": 0.4375,
+      "sentence_count": 16,
+      "character_count": 690,
+      "per_type": {
+        "DOSE": {
+          "precision": 0.75,
+          "recall": 0.5454545454545454,
+          "f1": 0.631578947368421,
+          "support": 11,
+          "predicted": 8,
+          "tp": 6,
+          "fp": 2,
+          "fn": 5
+        },
+        "DURATION": {
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285715,
+          "support": 3,
+          "predicted": 4,
+          "tp": 2,
+          "fp": 2,
+          "fn": 1
+        },
+        "FREQ": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578948,
+          "support": 10,
+          "predicted": 9,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2
+        },
+        "ROUTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 10,
+          "predicted": 5,
+          "tp": 5,
+          "fp": 0,
+          "fn": 5
+        }
+      }
+    },
+    "rules": {
+      "precision": 0.9,
+      "recall": 0.7941176470588235,
+      "f1": 0.84375,
+      "support": 34,
+      "predicted": 30,
+      "tp": 27,
+      "fp": 3,
+      "fn": 7,
+      "macro_f1": 0.8289086687306502,
+      "token_accuracy": 0.9115942028985508,
+      "sentence_exact_match": 0.625,
+      "sentence_count": 16,
+      "character_count": 690,
+      "per_type": {
+        "DOSE": {
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "f1": 0.9,
+          "support": 11,
+          "predicted": 9,
+          "tp": 9,
+          "fp": 0,
+          "fn": 2
+        },
+        "DURATION": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.7499999999999999,
+          "support": 3,
+          "predicted": 5,
+          "tp": 3,
+          "fp": 2,
+          "fn": 0
+        },
+        "FREQ": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578948,
+          "support": 10,
+          "predicted": 9,
+          "tp": 8,
+          "fp": 1,
+          "fn": 2
+        },
+        "ROUTE": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235294117647058,
+          "support": 10,
+          "predicted": 7,
+          "tp": 7,
+          "fp": 0,
+          "fn": 3
+        }
+      }
+    }
+  },
+  "challenge": [
+    {
+      "case": "ordinary",
+      "text": "Take 10 mg orally twice daily for 7 days.",
+      "expected": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 18,
+          "end": 29,
+          "label": "FREQ",
+          "text": "twice daily"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "label": "DURATION",
+          "text": "7 days"
+        }
+      ],
+      "model": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 18,
+          "end": 29,
+          "label": "FREQ",
+          "text": "twice daily"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "label": "DURATION",
+          "text": "7 days"
+        }
+      ],
+      "rules": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 18,
+          "end": 29,
+          "label": "FREQ",
+          "text": "twice daily"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "label": "DURATION",
+          "text": "7 days"
+        }
+      ]
+    },
+    {
+      "case": "route synonym",
+      "text": "Take 10 mg by mouth once daily.",
+      "expected": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "label": "ROUTE",
+          "text": "by mouth"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ],
+      "model": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ],
+      "rules": [
+        {
+          "start": 5,
+          "end": 10,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "label": "ROUTE",
+          "text": "by mouth"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ]
+    },
+    {
+      "case": "abbreviated sig",
+      "text": "Take 1 tablet PO BID for 5 days.",
+      "expected": [
+        {
+          "start": 5,
+          "end": 13,
+          "label": "DOSE",
+          "text": "1 tablet"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "label": "ROUTE",
+          "text": "PO"
+        },
+        {
+          "start": 17,
+          "end": 20,
+          "label": "FREQ",
+          "text": "BID"
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "label": "DURATION",
+          "text": "5 days"
+        }
+      ],
+      "model": [
+        {
+          "start": 25,
+          "end": 31,
+          "label": "DURATION",
+          "text": "5 days"
+        }
+      ],
+      "rules": [
+        {
+          "start": 5,
+          "end": 13,
+          "label": "DOSE",
+          "text": "1 tablet"
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "label": "DURATION",
+          "text": "5 days"
+        }
+      ]
+    },
+    {
+      "case": "inhalation",
+      "text": "Inhale 2 puffs every 6 hours.",
+      "expected": [
+        {
+          "start": 0,
+          "end": 6,
+          "label": "ROUTE",
+          "text": "Inhale"
+        },
+        {
+          "start": 7,
+          "end": 14,
+          "label": "DOSE",
+          "text": "2 puffs"
+        },
+        {
+          "start": 15,
+          "end": 28,
+          "label": "FREQ",
+          "text": "every 6 hours"
+        }
+      ],
+      "model": [
+        {
+          "start": 15,
+          "end": 28,
+          "label": "FREQ",
+          "text": "every 6 hours"
+        }
+      ],
+      "rules": [
+        {
+          "start": 7,
+          "end": 14,
+          "label": "DOSE",
+          "text": "2 puffs"
+        },
+        {
+          "start": 15,
+          "end": 28,
+          "label": "FREQ",
+          "text": "every 6 hours"
+        }
+      ]
+    },
+    {
+      "case": "dose range",
+      "text": "Administer 2 to 4 mg intravenously once daily.",
+      "expected": [
+        {
+          "start": 11,
+          "end": 20,
+          "label": "DOSE",
+          "text": "2 to 4 mg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ],
+      "model": [
+        {
+          "start": 11,
+          "end": 12,
+          "label": "DOSE",
+          "text": "2"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "label": "DOSE",
+          "text": "4 mg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ],
+      "rules": [
+        {
+          "start": 11,
+          "end": 20,
+          "label": "DOSE",
+          "text": "2 to 4 mg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 45,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ]
+    },
+    {
+      "case": "weight-based",
+      "text": "Administer 0.5 mg/kg intravenously every 8 hours.",
+      "expected": [
+        {
+          "start": 11,
+          "end": 20,
+          "label": "DOSE",
+          "text": "0.5 mg/kg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 48,
+          "label": "FREQ",
+          "text": "every 8 hours"
+        }
+      ],
+      "model": [
+        {
+          "start": 11,
+          "end": 20,
+          "label": "DOSE",
+          "text": "0.5 mg/kg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 48,
+          "label": "FREQ",
+          "text": "every 8 hours"
+        }
+      ],
+      "rules": [
+        {
+          "start": 11,
+          "end": 20,
+          "label": "DOSE",
+          "text": "0.5 mg/kg"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "intravenously"
+        },
+        {
+          "start": 35,
+          "end": 48,
+          "label": "FREQ",
+          "text": "every 8 hours"
+        }
+      ]
+    },
+    {
+      "case": "strength only",
+      "text": "Each tablet contains 25 mg of active ingredient.",
+      "expected": [],
+      "model": [],
+      "rules": []
+    },
+    {
+      "case": "concentration only",
+      "text": "The solution concentration is 5 mg/mL.",
+      "expected": [],
+      "model": [],
+      "rules": []
+    },
+    {
+      "case": "monitoring only",
+      "text": "Monitor blood pressure daily for 7 days.",
+      "expected": [],
+      "model": [
+        {
+          "start": 23,
+          "end": 28,
+          "label": "FREQ",
+          "text": "daily"
+        },
+        {
+          "start": 33,
+          "end": 39,
+          "label": "DURATION",
+          "text": "7 days"
+        }
+      ],
+      "rules": [
+        {
+          "start": 23,
+          "end": 28,
+          "label": "FREQ",
+          "text": "daily"
+        },
+        {
+          "start": 33,
+          "end": 39,
+          "label": "DURATION",
+          "text": "7 days"
+        }
+      ]
+    },
+    {
+      "case": "storage only",
+      "text": "Store the vial at room temperature for 30 days.",
+      "expected": [],
+      "model": [
+        {
+          "start": 39,
+          "end": 46,
+          "label": "DURATION",
+          "text": "30 days"
+        }
+      ],
+      "rules": [
+        {
+          "start": 39,
+          "end": 46,
+          "label": "DURATION",
+          "text": "30 days"
+        }
+      ]
+    },
+    {
+      "case": "duration alternate syntax",
+      "text": "Continue treatment for at least 2 weeks.",
+      "expected": [
+        {
+          "start": 32,
+          "end": 39,
+          "label": "DURATION",
+          "text": "2 weeks"
+        }
+      ],
+      "model": [],
+      "rules": [
+        {
+          "start": 32,
+          "end": 39,
+          "label": "DURATION",
+          "text": "2 weeks"
+        }
+      ]
+    },
+    {
+      "case": "conditional dose",
+      "text": "If symptoms recur, administer 5 mg orally every 12 hours.",
+      "expected": [
+        {
+          "start": 30,
+          "end": 34,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 42,
+          "end": 56,
+          "label": "FREQ",
+          "text": "every 12 hours"
+        }
+      ],
+      "model": [
+        {
+          "start": 30,
+          "end": 34,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 42,
+          "end": 56,
+          "label": "FREQ",
+          "text": "every 12 hours"
+        }
+      ],
+      "rules": [
+        {
+          "start": 30,
+          "end": 34,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "label": "ROUTE",
+          "text": "orally"
+        },
+        {
+          "start": 42,
+          "end": 56,
+          "label": "FREQ",
+          "text": "every 12 hours"
+        }
+      ]
+    },
+    {
+      "case": "titration",
+      "text": "Start with 5 mg daily, then increase to 10 mg daily after one week.",
+      "expected": [
+        {
+          "start": 11,
+          "end": 15,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "FREQ",
+          "text": "daily"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "label": "FREQ",
+          "text": "daily"
+        }
+      ],
+      "model": [
+        {
+          "start": 11,
+          "end": 15,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "FREQ",
+          "text": "daily"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "label": "FREQ",
+          "text": "daily"
+        }
+      ],
+      "rules": [
+        {
+          "start": 11,
+          "end": 15,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "FREQ",
+          "text": "daily"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "label": "FREQ",
+          "text": "daily"
+        }
+      ]
+    },
+    {
+      "case": "negation",
+      "text": "Do not administer intravenously.",
+      "expected": [
+        {
+          "start": 18,
+          "end": 31,
+          "label": "ROUTE",
+          "text": "intravenously"
+        }
+      ],
+      "model": [
+        {
+          "start": 18,
+          "end": 31,
+          "label": "ROUTE",
+          "text": "intravenously"
+        }
+      ],
+      "rules": [
+        {
+          "start": 18,
+          "end": 31,
+          "label": "ROUTE",
+          "text": "intravenously"
+        }
+      ]
+    },
+    {
+      "case": "swallowed route",
+      "text": "Swallow 1 capsule whole each morning.",
+      "expected": [
+        {
+          "start": 0,
+          "end": 7,
+          "label": "ROUTE",
+          "text": "Swallow"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "label": "DOSE",
+          "text": "1 capsule"
+        },
+        {
+          "start": 24,
+          "end": 36,
+          "label": "FREQ",
+          "text": "each morning"
+        }
+      ],
+      "model": [],
+      "rules": []
+    },
+    {
+      "case": "concentration plus dose",
+      "text": "The solution contains 5 mg/mL. Administer 2 mL by mouth.",
+      "expected": [
+        {
+          "start": 42,
+          "end": 46,
+          "label": "DOSE",
+          "text": "2 mL"
+        },
+        {
+          "start": 47,
+          "end": 55,
+          "label": "ROUTE",
+          "text": "by mouth"
+        }
+      ],
+      "model": [],
+      "rules": [
+        {
+          "start": 47,
+          "end": 55,
+          "label": "ROUTE",
+          "text": "by mouth"
+        }
+      ]
+    }
+  ],
+  "silver_disagreements": [
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:2257",
+      "text": "Recommended Dosage for MEKINIST Tablets in Pediatric Patients (Weight-based) Body Weight Recommended Dosage 26 to 37 kg 1 mg orally once daily 38 to 50 kg 1.5 mg orally once daily 51 kg or greater 2 mg orally once daily MEKINIST for Oral Solution Adult and Pediatric Patients The recommended dosage for MEKINIST for oral solution for adult and pediatric patients is based on body",
+      "added": [
+        {
+          "start": 108,
+          "end": 119,
+          "label": "DOSE",
+          "text": "26 to 37 kg"
+        },
+        {
+          "start": 180,
+          "end": 185,
+          "label": "DOSE",
+          "text": "51 kg"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "label": "DOSE",
+          "text": "38"
+        },
+        {
+          "start": 149,
+          "end": 151,
+          "label": "DOSE",
+          "text": "50"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:5736",
+      "text": "Once reconstituted, MEKINIST for oral solution can be used for 35 days.",
+      "added": [],
+      "missed": [
+        {
+          "start": 63,
+          "end": 70,
+          "label": "DURATION",
+          "text": "35 days"
+        }
+      ]
+    },
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:6663",
+      "text": "Recommended Dosage Reductions for MEKINIST for Oral Solution for Adverse Reactions Body Weight (Recommended dosage once daily) First Dose Reduction (Administer once daily) Second Dose Reduction (Administer once daily) 8 kg [0.3 mg (6 mL)] 0.25 mg (5 mL) 0.15 mg (3 mL) 9 kg [0.35 mg (7 mL)] 0.25 mg (5 mL) 0.2 mg (4 mL) 10 kg [0.35 mg (7 mL)] 0.25 mg (5 mL) 0.2 mg (4 mL) 11 kg",
+      "added": [],
+      "missed": [
+        {
+          "start": 239,
+          "end": 246,
+          "label": "DOSE",
+          "text": "0.25 mg"
+        },
+        {
+          "start": 224,
+          "end": 230,
+          "label": "DOSE",
+          "text": "0.3 mg"
+        },
+        {
+          "start": 232,
+          "end": 236,
+          "label": "DOSE",
+          "text": "6 mL"
+        }
+      ]
+    },
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:8720",
+      "text": "Venous Thromboembolic Events [see Warnings and Precautions (5.4)] Uncomplicated deep venous thrombosis (DVT) or pulmonary embolism (PE) Withhold MEKINIST for up to 3 weeks.",
+      "added": [],
+      "missed": [
+        {
+          "start": 164,
+          "end": 171,
+          "label": "DURATION",
+          "text": "3 weeks"
+        }
+      ]
+    },
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:9055",
+      "text": "Cardiomyopathy [see Warnings and Precautions (5.5)] Asymptomatic, absolute decrease in left ventricular ejection fraction (LVEF) of 10% or greater from baseline that is below the institutional lower limit of normal (LLN) Withhold MEKINIST for up to 4 weeks.",
+      "added": [],
+      "missed": [
+        {
+          "start": 249,
+          "end": 256,
+          "label": "DURATION",
+          "text": "4 weeks"
+        }
+      ]
+    },
+    {
+      "id": "0002ad27-779d-42ab-83b5-bc65453412a1:0:10518",
+      "text": "Skin Toxicities [see Warnings and Precautions (5.9)] Intolerable Grade 2 Grade 3 or 4 Withhold MEKINIST for up to 3 weeks.",
+      "added": [],
+      "missed": [
+        {
+          "start": 114,
+          "end": 121,
+          "label": "DURATION",
+          "text": "3 weeks"
+        }
+      ]
+    },
+    {
+      "id": "000c044a-12ef-4484-942e-99552b777d58:0:313",
+      "text": "Starting dose is 2 capsules with each meal. (2) Titrate the dose every 2-3 weeks until acceptable serum phosphorus level is reached.",
+      "added": [],
+      "missed": [
+        {
+          "start": 17,
+          "end": 27,
+          "label": "DOSE",
+          "text": "2 capsules"
+        },
+        {
+          "start": 65,
+          "end": 80,
+          "label": "FREQ",
+          "text": "every 2-3 weeks"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:0",
+      "text": "2 DOSAGE AND ADMINISTRATION The recommended starting dosage for adults is 49 mg/51 mg orally twice daily.",
+      "added": [
+        {
+          "start": 74,
+          "end": 80,
+          "label": "DOSE",
+          "text": "49 mg/"
+        }
+      ],
+      "missed": [
+        {
+          "start": 74,
+          "end": 79,
+          "label": "DOSE",
+          "text": "49 mg"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:106",
+      "text": "The target maintenance dose is 97 mg/103mg orally twice daily. ( 2.2 ) Adjust adult doses every 2 to 4 weeks to the target maintenance dose, as tolerated by the patient. ( 2.2 ) For pediatric patients, see the Full Prescribing Information for recommended dosage, titrations, preparation and administration instructions. ( 2.3 , 2.4 , 2.5 ) Reduce starting dose to half the",
+      "added": [
+        {
+          "start": 37,
+          "end": 40,
+          "label": "DOSE",
+          "text": "103"
+        }
+      ],
+      "missed": [
+        {
+          "start": 37,
+          "end": 42,
+          "label": "DOSE",
+          "text": "103mg"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:924",
+      "text": "If switching from an ACE inhibitor to ENTRESTO allow a washout period of 36 hours between administration of the two drugs [see Contraindications (4) and Drug Interactions (7.1)] . 2.2 Adult Heart Failure The recommended starting dose of ENTRESTO is 49/51 mg orally twice-daily.",
+      "added": [
+        {
+          "start": 249,
+          "end": 252,
+          "label": "DOSE",
+          "text": "49/"
+        },
+        {
+          "start": 265,
+          "end": 276,
+          "label": "FREQ",
+          "text": "twice-daily"
+        }
+      ],
+      "missed": [
+        {
+          "start": 271,
+          "end": 276,
+          "label": "FREQ",
+          "text": "daily"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:1202",
+      "text": "Double the dose of ENTRESTO after 2 to 4 weeks to the target maintenance dose of 97/103 mg twice daily, as tolerated by the patient. 2.3 Pediatric Heart Failure For the recommended dosage for pediatric patients aged 1 year and older, refer to Table 1 if using the tablets, or Table 2 if using the oral pellets.",
+      "added": [
+        {
+          "start": 81,
+          "end": 90,
+          "label": "DOSE",
+          "text": "97/103 mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 84,
+          "end": 90,
+          "label": "DOSE",
+          "text": "103 mg"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:1804",
+      "text": "Recommended mg/kg doses are of the combined amount of both sacubitril and valsartan [see Dosage and Administration (2.4, 2.5)] . ‡ Doses of 72 mg/78 mg can be achieved using three 24 mg/26 mg tablets [see Dosage Forms and Strengths (3)] .",
+      "added": [
+        {
+          "start": 140,
+          "end": 145,
+          "label": "DOSE",
+          "text": "72 mg"
+        },
+        {
+          "start": 180,
+          "end": 185,
+          "label": "DOSE",
+          "text": "24 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:2043",
+      "text": "Titration Step Dose (twice daily) Weight (kg) Starting Second Final Less than 40 kg † 1.6 mg/kg 2.3 mg/kg 3.1 mg/kg At least 40 kg, less than 50 kg 24 mg/26 mg 49 mg/51 mg 72 mg/78 mg ‡ At least 50 kg 49 mg/51 mg 72 mg/78 mg ‡ 97 mg/103 mg Table 2: Recommended Dose and Titration for Pediatric Patients using ENTRESTO SPRINKLE † † When using capsules, more than one capsule may",
+      "added": [
+        {
+          "start": 106,
+          "end": 115,
+          "label": "DOSE",
+          "text": "3.1 mg/kg"
+        },
+        {
+          "start": 160,
+          "end": 165,
+          "label": "DOSE",
+          "text": "49 mg"
+        },
+        {
+          "start": 227,
+          "end": 232,
+          "label": "DOSE",
+          "text": "97 mg"
+        },
+        {
+          "start": 86,
+          "end": 92,
+          "label": "DOSE",
+          "text": "1.6 mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 86,
+          "end": 95,
+          "label": "DOSE",
+          "text": "1.6 mg/kg"
+        }
+      ]
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:2734",
+      "text": "Titration Step Dose (twice daily) Weight (kg) * Starting Second Final Less than 13 (use oral suspension ‡ ) 1.6 mg/kg 2.3 mg/kg 3.1 mg/kg 13 to less than 19 12 mg/12 mg (Two 6 mg/6 mg capsules) 18 mg/18 mg (Three 6 mg/6 mg capsules) 24 mg/24 mg (Four 6 mg/6 mg capsules) 19 to less than 26 18 mg/18 mg (Three 6 mg/6 mg capsules) 24 mg/24 mg (Four 6 mg/6 mg capsules) 30 mg/32 mg",
+      "added": [
+        {
+          "start": 251,
+          "end": 255,
+          "label": "DOSE",
+          "text": "6 mg"
+        },
+        {
+          "start": 157,
+          "end": 162,
+          "label": "DOSE",
+          "text": "12 mg"
+        },
+        {
+          "start": 108,
+          "end": 114,
+          "label": "DOSE",
+          "text": "1.6 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:3708",
+      "text": "Use ENTRESTO 49/51 mg tablets in the preparation of the suspension.",
+      "added": [
+        {
+          "start": 13,
+          "end": 29,
+          "label": "DOSE",
+          "text": "49/51 mg tablets"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "000dc81d-ab91-450c-8eae-8eb74e72296f:0:4381",
+      "text": "The oral suspension can be stored for up to 15 days.",
+      "added": [],
+      "missed": [
+        {
+          "start": 44,
+          "end": 51,
+          "label": "DURATION",
+          "text": "15 days"
+        }
+      ]
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:0",
+      "text": "2 DOSAGE AND ADMINISTRATION Indication Recommended Dosage ( 2.1 ) Adult and Pediatric Patients 40 kg and greater Active DU 40 mg once daily; or 20 mg twice daily Active Gastric Ulcer 40 mg once daily GERD 20 mg twice daily Erosive Esophagitis 20 mg twice daily; or 40 mg twice daily Adults Pathological Hypersecretory Conditions 20 mg every 6 hours; adjust to patient needs;",
+      "added": [
+        {
+          "start": 95,
+          "end": 97,
+          "label": "DOSE",
+          "text": "40"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:753",
+      "text": "Dosage Table 1 shows the recommended dosage of famotidine 20 mg and 40 mg tablets in adult and pediatric patients weighing 40 kg and greater with normal renal function.",
+      "added": [
+        {
+          "start": 68,
+          "end": 81,
+          "label": "DOSE",
+          "text": "40 mg tablets"
+        }
+      ],
+      "missed": [
+        {
+          "start": 68,
+          "end": 73,
+          "label": "DOSE",
+          "text": "40 mg"
+        }
+      ]
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:922",
+      "text": "The use of famotidine 20 mg and 40 mg tablets is not recommended in pediatric patients weighing less than 40 kg because the lowest available strength (20 mg) exceeds the recommended dose for these patients.",
+      "added": [
+        {
+          "start": 22,
+          "end": 27,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:1593",
+      "text": "to 6 weeks c Erosive esophagitis diagnosed by endoscopy 20 mg twice daily; or 40 mg twice daily a Up to 12 weeks Pathological hypersecretory conditions d Starting dosage: 20 mg every 6 hours; adjust dosage to individual patient needs Maximum dosage 160 mg every 6 hours As clinically indicated Reduction of the risk of DU recurrence d 20 mg once daily 1 year c or as clinically",
+      "added": [
+        {
+          "start": 341,
+          "end": 353,
+          "label": "FREQ",
+          "text": "once daily 1"
+        }
+      ],
+      "missed": [
+        {
+          "start": 341,
+          "end": 351,
+          "label": "FREQ",
+          "text": "once daily"
+        }
+      ]
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:3166",
+      "text": "Table 2: Recommended Maximum Dosage of Famotidine Tablets in Adult and Pediatric Patients 40 kg and Greater with Moderate and Severe Renal Impairment Indication Recommended Maximum Dosages Creatinine clearance 30 to 60 mL/minute Creatinine clearance less than 30 mL/minute Active duodenal ulcer (DU) 20 mg once daily; or 40 mg every other day 20 mg every other day a Active",
+      "added": [
+        {
+          "start": 321,
+          "end": 326,
+          "label": "DOSE",
+          "text": "40 mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 210,
+          "end": 221,
+          "label": "DOSE",
+          "text": "30 to 60 mL"
+        }
+      ]
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:3540",
+      "text": "gastric ulcer 20 mg once daily; or 40 mg every other day 20 mg every other day a Symptomatic nonerosive GERD 20 mg once daily 20 mg every other day a Erosive esophagitis diagnosed by endoscopy b 20 mg once daily; or 40 mg every other day b 20 mg every other day a,b 40 mg once daily b 20 mg once daily b Pathological hypersecretory conditions c Avoid use d Reduction of the risk",
+      "added": [
+        {
+          "start": 126,
+          "end": 128,
+          "label": "DOSE",
+          "text": "20"
+        },
+        {
+          "start": 240,
+          "end": 242,
+          "label": "DOSE",
+          "text": "20"
+        },
+        {
+          "start": 216,
+          "end": 221,
+          "label": "DOSE",
+          "text": "40 mg"
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "label": "DOSE",
+          "text": "40"
+        }
+      ],
+      "missed": [
+        {
+          "start": 240,
+          "end": 245,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ]
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:3919",
+      "text": "of DU recurrence c 20 mg every other day a (see footnote) e a An alternate dosage regimen is 10 mg once daily.",
+      "added": [
+        {
+          "start": 19,
+          "end": 24,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002875d2-8c30-2d2e-e063-6294a90ae01e:0:5011",
+      "text": "Since 20 mg or 40 mg tablet strength cannot be used for this dosage regimen, use an alternate famotidine formulation. 2.3 Administration Instructions • Take famotidine tablets once daily before bedtime or twice daily in the morning and before bedtime, as recommended. • Famotidine tablets may be taken with or without food [see Clinical Pharmacology ( 12.3 )]. • Famotidine",
+      "added": [
+        {
+          "start": 194,
+          "end": 197,
+          "label": "FREQ",
+          "text": "bed"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:0",
+      "text": "2 DOSAGE AND ADMINISTRATION Schizophrenia in adults ( 2.1 ) Oral: Start at 5 mg to 10 mg once daily; Target: 10 mg/day within several days Schizophrenia in adolescents ( 2.1 ) Oral: Start at 2.5 mg to 5 mg once daily; Target: 10 mg/day Bipolar I Disorder (manic or mixed episodes) in adults ( 2.2 ) Oral: Start at 10 mg or 15 mg once daily Bipolar I Disorder (manic or mixed",
+      "added": [
+        {
+          "start": 109,
+          "end": 114,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 226,
+          "end": 231,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 191,
+          "end": 200,
+          "label": "DOSE",
+          "text": "2.5 mg to"
+        }
+      ],
+      "missed": [
+        {
+          "start": 191,
+          "end": 197,
+          "label": "DOSE",
+          "text": "2.5 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:375",
+      "text": "episodes) in adolescents ( 2.2 ) Oral: Start at 2.5 mg to 5 mg once daily; Target: 10 mg/day Bipolar I Disorder (manic or mixed episodes) with lithium or valproate in adults ( 2.2 ) Oral: Start at 10 mg once daily Depressive Episodes associated with Bipolar I Disorder in adults ( 2.5 ) Oral in combination with fluoxetine: Start at 5 mg of oral olanzapine and 20 mg of",
+      "added": [
+        {
+          "start": 333,
+          "end": 334,
+          "label": "DOSE",
+          "text": "5"
+        },
+        {
+          "start": 48,
+          "end": 57,
+          "label": "DOSE",
+          "text": "2.5 mg to"
+        },
+        {
+          "start": 83,
+          "end": 88,
+          "label": "DOSE",
+          "text": "10 mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 48,
+          "end": 54,
+          "label": "DOSE",
+          "text": "2.5 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:745",
+      "text": "fluoxetine once daily Depressive Episodes associated with Bipolar I Disorder in children and adolescents ( 2.5 ) Oral in combination with fluoxetine: Start at 2.5 mg of oral olanzapine and 20 mg of fluoxetine once daily Treatment Resistant Depression in adults ( 2.6 ) Oral in combination with fluoxetine: Start at 5 mg of oral olanzapine and 20 mg of fluoxetine once daily Lower",
+      "added": [
+        {
+          "start": 315,
+          "end": 319,
+          "label": "DOSE",
+          "text": "5 mg"
+        },
+        {
+          "start": 159,
+          "end": 165,
+          "label": "DOSE",
+          "text": "2.5 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:1504",
+      "text": "to efficacy and tolerability. ( 2.5 , 2.6 ) Olanzapine monotherapy is not indicated for the treatment of depressive episodes associated with bipolar I disorder or treatment resistant depression. ( 2.5 , 2.6 ) Safety of co-administration of doses above 18 mg olanzapine with 75 mg fluoxetine has not been evaluated in adults. ( 2.5 , 2.6 ) Safety of co-administration of doses",
+      "added": [
+        {
+          "start": 274,
+          "end": 279,
+          "label": "DOSE",
+          "text": "75 mg"
+        },
+        {
+          "start": 252,
+          "end": 254,
+          "label": "DOSE",
+          "text": "18"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:1880",
+      "text": "above 12 mg olanzapine with 50 mg fluoxetine has not been evaluated in children and adolescents ages 10 to 17. ( 2.5 ) 2.1 Schizophrenia Adults Dose Selection — Oral olanzapine should be administered on a once-a-day schedule without regard to meals, generally beginning with 5 mg to 10 mg initially, with a target dose of 10 mg/day within several days.",
+      "added": [
+        {
+          "start": 275,
+          "end": 276,
+          "label": "DOSE",
+          "text": "5"
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "label": "DOSE",
+          "text": "50 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:2894",
+      "text": "Olanzapine is not indicated for use in doses above 20 mg/day.",
+      "added": [
+        {
+          "start": 51,
+          "end": 56,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:4415",
+      "text": "When dosage adjustments are necessary, dose increments/decrements of 2.5 mg or 5 mg are recommended.",
+      "added": [],
+      "missed": [
+        {
+          "start": 79,
+          "end": 83,
+          "label": "DOSE",
+          "text": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:5129",
+      "text": "Patients should be periodically reassessed to determine the need for maintenance treatment. 2.2 Bipolar I Disorder (Manic or Mixed Episodes) Adults Dose Selection for Monotherapy — Oral olanzapine should be administered on a once-a-day schedule without regard to meals, generally beginning with 10 mg or 15 mg.",
+      "added": [
+        {
+          "start": 295,
+          "end": 300,
+          "label": "DOSE",
+          "text": "10 mg"
+        },
+        {
+          "start": 304,
+          "end": 306,
+          "label": "DOSE",
+          "text": "15"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:5691",
+      "text": "Short-term (3-4 weeks) antimanic efficacy was demonstrated in a dose range of 5 mg to 20 mg/day in clinical trials.",
+      "added": [
+        {
+          "start": 78,
+          "end": 85,
+          "label": "DOSE",
+          "text": "5 mg to"
+        }
+      ],
+      "missed": [
+        {
+          "start": 78,
+          "end": 82,
+          "label": "DOSE",
+          "text": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:5919",
+      "text": "Maintenance Monotherapy — The benefit of maintaining bipolar I patients on monotherapy with oral olanzapine at a dose of 5 mg/day to 20 mg/day, after achieving a responder status for an average duration of 2 weeks, was demonstrated in a controlled trial [see Clinical Studies ( 14.2 )] .",
+      "added": [],
+      "missed": [
+        {
+          "start": 133,
+          "end": 138,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:6377",
+      "text": "Dose Selection for Adjunctive Treatment — When administered as adjunctive treatment to lithium or valproate, oral olanzapine dosing should generally begin with 10 mg once-a-day without regard to meals.",
+      "added": [
+        {
+          "start": 160,
+          "end": 165,
+          "label": "DOSE",
+          "text": "10 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:6986",
+      "text": "Efficacy in adolescents with bipolar I disorder (manic or mixed episodes) was demonstrated based on a flexible dose range of 2.5 mg/day to 20 mg/day in clinical trials, with a mean modal dose of 10.7 mg/day (mean dose of 8.9 mg/day).",
+      "added": [],
+      "missed": [
+        {
+          "start": 139,
+          "end": 144,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ]
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:8626",
+      "text": "Adults Oral olanzapine should be administered in combination with fluoxetine once daily in the evening, without regard to meals, generally beginning with 5 mg of oral olanzapine and 20 mg of fluoxetine.",
+      "added": [
+        {
+          "start": 154,
+          "end": 155,
+          "label": "DOSE",
+          "text": "5"
+        },
+        {
+          "start": 182,
+          "end": 184,
+          "label": "DOSE",
+          "text": "20"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:8829",
+      "text": "Dosage adjustments, if indicated, can be made according to efficacy and tolerability within dose ranges of oral olanzapine 5 mg to 12.5 mg and fluoxetine 20 mg to 50 mg.",
+      "added": [
+        {
+          "start": 163,
+          "end": 168,
+          "label": "DOSE",
+          "text": "50 mg"
+        },
+        {
+          "start": 154,
+          "end": 162,
+          "label": "DOSE",
+          "text": "20 mg to"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:8999",
+      "text": "Antidepressant efficacy was demonstrated with olanzapine and fluoxetine in combination in adult patients with a dose range of olanzapine 6 mg to 12 mg and fluoxetine 25 mg to 50 mg.",
+      "added": [
+        {
+          "start": 166,
+          "end": 171,
+          "label": "DOSE",
+          "text": "25 mg"
+        },
+        {
+          "start": 175,
+          "end": 180,
+          "label": "DOSE",
+          "text": "50 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:9181",
+      "text": "Safety of co-administration of doses above 18 mg olanzapine with 75 mg fluoxetine has not been evaluated in clinical studies.",
+      "added": [
+        {
+          "start": 43,
+          "end": 48,
+          "label": "DOSE",
+          "text": "18 mg"
+        },
+        {
+          "start": 65,
+          "end": 70,
+          "label": "DOSE",
+          "text": "75 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:9307",
+      "text": "Children and Adolescents (10-17 years of age) Oral olanzapine should be administered in combination with fluoxetine once daily in the evening, without regard to meals, generally beginning with 2.5 mg of oral olanzapine and 20 mg of fluoxetine.",
+      "added": [
+        {
+          "start": 193,
+          "end": 195,
+          "label": "DOSE",
+          "text": "2."
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:9637",
+      "text": "Safety of co-administration of doses above 12 mg olanzapine with 50 mg fluoxetine has not been evaluated in pediatric clinical studies.",
+      "added": [
+        {
+          "start": 43,
+          "end": 45,
+          "label": "DOSE",
+          "text": "12"
+        },
+        {
+          "start": 65,
+          "end": 70,
+          "label": "DOSE",
+          "text": "50 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:9957",
+      "text": "Symbyax is dosed between 3 mg/25 mg (olanzapine/fluoxetine) per day and 12 mg/50 mg (olanzapine/fluoxetine) per day.",
+      "added": [
+        {
+          "start": 25,
+          "end": 35,
+          "label": "DOSE",
+          "text": "3 mg/25 mg"
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "label": "DOSE",
+          "text": "12 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:11553",
+      "text": "Oral olanzapine should be administered in combination with fluoxetine once daily in the evening, without regard to meals, generally beginning with 5 mg of oral olanzapine and 20 mg of fluoxetine.",
+      "added": [
+        {
+          "start": 175,
+          "end": 177,
+          "label": "DOSE",
+          "text": "20"
+        },
+        {
+          "start": 147,
+          "end": 148,
+          "label": "DOSE",
+          "text": "5"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:11749",
+      "text": "Dosage adjustments, if indicated, can be made according to efficacy and tolerability within dose ranges of oral olanzapine 5 mg to 20 mg and fluoxetine 20 mg to 50 mg.",
+      "added": [
+        {
+          "start": 161,
+          "end": 166,
+          "label": "DOSE",
+          "text": "50 mg"
+        },
+        {
+          "start": 152,
+          "end": 157,
+          "label": "DOSE",
+          "text": "20 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:11917",
+      "text": "Antidepressant efficacy was demonstrated with olanzapine and fluoxetine in combination in adult patients with a dose range of olanzapine 6 mg to 18 mg and fluoxetine 25 mg to 50 mg.",
+      "added": [
+        {
+          "start": 166,
+          "end": 171,
+          "label": "DOSE",
+          "text": "25 mg"
+        },
+        {
+          "start": 175,
+          "end": 180,
+          "label": "DOSE",
+          "text": "50 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "002dd00f-7946-ea4f-e063-6294a90a5916:0:13290",
+      "text": "Olanzapine monotherapy is not indicated for treatment of treatment resistant depression (major depressive disorder in patients who do not respond to 2 antidepressants of adequate dose and duration in the current episode). 2.7 Olanzapine and Fluoxetine in Combination: Dosing in Special Populations The starting dose of oral olanzapine 2.5 mg to 5 mg with fluoxetine 20 mg should",
+      "added": [
+        {
+          "start": 366,
+          "end": 371,
+          "label": "DOSE",
+          "text": "20 mg"
+        },
+        {
+          "start": 345,
+          "end": 346,
+          "label": "DOSE",
+          "text": "5"
+        }
+      ],
+      "missed": [
+        {
+          "start": 335,
+          "end": 341,
+          "label": "DOSE",
+          "text": "2.5 mg"
+        },
+        {
+          "start": 345,
+          "end": 349,
+          "label": "DOSE",
+          "text": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "0060b971-19bd-2849-e063-6294a90afca8:0:544",
+      "text": "Usual initial dose is 0.01 to 0.03 mg/kg. 2.4 Dosing in Patients with Coronary Artery Disease Limit the total dose of atropine sulfate to 0.03 to 0.04 mg/kg [see WARNINGS AND PRECAUTIONS (5.1 )].",
+      "added": [
+        {
+          "start": 22,
+          "end": 26,
+          "label": "DOSE",
+          "text": "0.01"
+        },
+        {
+          "start": 146,
+          "end": 153,
+          "label": "DOSE",
+          "text": "0.04 mg"
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "label": "DOSE",
+          "text": "0.03 mg/kg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 138,
+          "end": 156,
+          "label": "DOSE",
+          "text": "0.03 to 0.04 mg/kg"
+        },
+        {
+          "start": 22,
+          "end": 40,
+          "label": "DOSE",
+          "text": "0.01 to 0.03 mg/kg"
+        }
+      ]
+    },
+    {
+      "id": "0067b698-ee1d-4524-b1cc-af1028d13736:0:305",
+      "text": "If necessary, this may be increased to a total of 150 mg per day.",
+      "added": [
+        {
+          "start": 50,
+          "end": 56,
+          "label": "DOSE",
+          "text": "150 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "0067b698-ee1d-4524-b1cc-af1028d13736:0:597",
+      "text": "An alternate method of initiating therapy in outpatients is to begin with 50 to 100 mg amitriptyline hydrochloride at bedtime.",
+      "added": [],
+      "missed": [
+        {
+          "start": 115,
+          "end": 125,
+          "label": "FREQ",
+          "text": "at bedtime"
+        }
+      ]
+    },
+    {
+      "id": "0067b698-ee1d-4524-b1cc-af1028d13736:0:724",
+      "text": "This may be increased by 25 or 50 mg as necessary in the bedtime dose to a total of 150 mg per day.",
+      "added": [
+        {
+          "start": 31,
+          "end": 36,
+          "label": "DOSE",
+          "text": "50 mg"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "0067b698-ee1d-4524-b1cc-af1028d13736:0:1112",
+      "text": "Ten mg 3 times a day with 20 mg at bedtime may be satisfactory in adolescent and elderly patients who do not tolerate higher dosages.",
+      "added": [
+        {
+          "start": 0,
+          "end": 6,
+          "label": "DOSE",
+          "text": "Ten mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 32,
+          "end": 42,
+          "label": "FREQ",
+          "text": "at bedtime"
+        }
+      ]
+    },
+    {
+      "id": "0071a228-21cc-56a6-dcc9-a7a6ceea758c:0:66",
+      "text": "Do not open, crush, or chew. ( 2.1 ) Schizophrenia: Initiate at 20 mg twice daily.",
+      "added": [
+        {
+          "start": 61,
+          "end": 63,
+          "label": "DOSE",
+          "text": "at"
+        }
+      ],
+      "missed": []
+    },
+    {
+      "id": "0071a228-21cc-56a6-dcc9-a7a6ceea758c:0:554",
+      "text": "Subsequent dose adjustments should be based on tolerability and efficacy within the range of 40 to 80 mg twice daily. ( 2.3 ) Maintenance treatment of bipolar I disorder as an adjunct to lithium or valproate: Continue treatment at the same dose on which the patient was initially stabilized, within the range of 40 to 80 mg twice daily. ( 2.3 ) 2.1 Administration Information for",
+      "added": [
+        {
+          "start": 312,
+          "end": 314,
+          "label": "DOSE",
+          "text": "40"
+        },
+        {
+          "start": 318,
+          "end": 323,
+          "label": "DOSE",
+          "text": "80 mg"
+        }
+      ],
+      "missed": [
+        {
+          "start": 312,
+          "end": 323,
+          "label": "DOSE",
+          "text": "40 to 80 mg"
+        }
+      ]
+    },
+    {
+      "id": "0071a228-21cc-56a6-dcc9-a7a6ceea758c:0:3287",
+      "text": "Maintenance Treatment (as an adjunct to lithium or valproate) Continue treatment at the same dose on which the patient was initially stabilized, within the range of 40 mg to 80 mg twice daily with food.",
+      "added": [
+        {
+          "start": 165,
+          "end": 173,
+          "label": "DOSE",
+          "text": "40 mg to"
+        }
+      ],
+      "missed": [
+        {
+          "start": 165,
+          "end": 170,
+          "label": "DOSE",
+          "text": "40 mg"
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "train": {
+      "entity_counts": {
+        "DOSE": 433,
+        "FREQ": 397,
+        "DURATION": 37,
+        "ROUTE": 130
+      },
+      "unrepresentable_or_masked": {}
+    },
+    "validation": {
+      "entity_counts": {
+        "DOSE": 164,
+        "FREQ": 123,
+        "ROUTE": 17,
+        "DURATION": 24
+      },
+      "unrepresentable_or_masked": {}
+    },
+    "test": {
+      "entity_counts": {
+        "DOSE": 145,
+        "ROUTE": 24,
+        "FREQ": 111,
+        "DURATION": 6
+      },
+      "unrepresentable_or_masked": {}
+    }
+  }
+}

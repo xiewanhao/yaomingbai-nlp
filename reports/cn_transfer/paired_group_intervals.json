@@ -1,0 +1,19 @@
+{
+  "seed": 551117,
+  "replicates": 5000,
+  "unit": "leaflet drug family; TFDA distinct sampled licence/ingredient strings",
+  "micro_f1_difference_percentage_points": {
+    "reviewed7": [
+      2.49,
+      13.44
+    ],
+    "wanchuang_population": [
+      -4.72,
+      0.0
+    ],
+    "tfda": [
+      2.45,
+      13.78
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v4\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v1",
+  "photo_refinement": true,
+  "device": "cuda",
+  "photos": 15,
+  "regions": 27,
+  "strict": {
+    "tp": 31,
+    "fp": 1,
+    "fn": 1,
+    "support": 32,
+    "predicted": 32,
+    "precision": 0.96875,
+    "recall": 0.96875,
+    "f1": 0.96875
+  },
+  "normalized_content": {
+    "tp": 31,
+    "fp": 1,
+    "fn": 1,
+    "support": 32,
+    "predicted": 32,
+    "precision": 0.96875,
+    "recall": 0.96875,
+    "f1": 0.96875
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "support": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "support": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "support": 7,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "predicted": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "POP": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 1,
+      "support": 11,
+      "predicted": 11,
+      "precision": 0.9090909090909091,
+      "recall": 0.9090909090909091,
+      "f1": 0.9090909090909091
+    },
+    "COND": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "drug_count": 6,
+  "sha256": {
+    "weights": "7350d187c0c2e1737dc32d391beec81dbe699c22945c438c1090f974214c436c",
+    "gold": "a9b6c51947e4af67fcb9ffe7dc28c5970ecfd9717411cc73f405f6412981b6cc",
+    "ocr": "5167f81d01bc885370cabd6cb44133447024b7454bef8745c502a84f5fac20b3",
+    "decoder": "f2efa90901d0508b57aacb06a559ce3ce7db7dd3464522337b88276a39538ad7"
+  }
+}

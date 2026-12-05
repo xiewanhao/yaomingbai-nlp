@@ -1,0 +1,101 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v2\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v1",
+  "photo_refinement": true,
+  "device": "cuda",
+  "photos": 15,
+  "regions": 27,
+  "strict": {
+    "tp": 32,
+    "fp": 1,
+    "fn": 0,
+    "support": 32,
+    "predicted": 33,
+    "precision": 0.9696969696969697,
+    "recall": 1.0,
+    "f1": 0.9846153846153847
+  },
+  "normalized_content": {
+    "tp": 32,
+    "fp": 1,
+    "fn": 0,
+    "support": 32,
+    "predicted": 33,
+    "precision": 0.9696969696969697,
+    "recall": 1.0,
+    "f1": 0.9846153846153847
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "support": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "support": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "support": 7,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "predicted": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "POP": {
+      "tp": 11,
+      "fp": 1,
+      "fn": 0,
+      "support": 11,
+      "predicted": 12,
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "f1": 0.9565217391304348
+    },
+    "COND": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

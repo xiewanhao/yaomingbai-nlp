@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-11-05T18:14:31.723760+00:00",
+  "training_process_id": 49672,
+  "queue_exec_session": 52622,
+  "run_dir": "models/yaomingbai-ner-v2-silver-dev-b8",
+  "queue_script": "scripts/run_round2_queue.ps1",
+  "note": "All recorded jobs completed. Historic process/session IDs are retained only as provenance and must not be reused as liveness evidence.",
+  "diagnostic_exec_session": 86450,
+  "diagnostic_process_id": 47164,
+  "diagnostic_output": "reports/round2/v1_validation_cpu_diagnostic",
+  "diagnostic_analysis_command": "scripts/analyze_validation_errors.py",
+  "diagnostic_status": "completed_exit_0_verified",
+  "completed_training_exec_session": 97307,
+  "training_status": "completed_exit_0_verified",
+  "queue_status": "completed_exit_0_verified",
+  "softmax_run_dir": "models/yaomingbai-softmax-round2-b8",
+  "softmax_process_id": 41720,
+  "softmax_status": "completed_exit_0_verified",
+  "active_jobs": []
+}

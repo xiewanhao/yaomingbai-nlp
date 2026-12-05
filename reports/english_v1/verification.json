@@ -1,0 +1,13 @@
+{
+  "samples": 310,
+  "tp": 253,
+  "fp": 78,
+  "fn": 33,
+  "strict_f1": 0.820097244732577,
+  "weights_sha256": "8bd89970764cddec73141813b6b92f06fdd0fccedd0cfb27023ff11279539edd",
+  "example_set_id": "0002ad27-779d-42ab-83b5-bc65453412a1",
+  "example_entities": 48,
+  "example_generic_names": [
+    "TRAMETINIB"
+  ]
+}

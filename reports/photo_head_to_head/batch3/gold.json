@@ -1,0 +1,223 @@
+[
+  {
+    "id": "3890-1",
+    "file": "3890-1.jpeg",
+    "drug": "前列康舒胶囊",
+    "pid": 3890,
+    "page": "https://www.jianke.com/product/3890.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/881aa2706d7249839be9378022674294.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f60975256f5ed70a358357be0e1cc7115ed7977815cbb97303f68cf01d2e78b2",
+    "entities": []
+  },
+  {
+    "id": "1591-5",
+    "file": "1591-5.jpeg",
+    "drug": "枸橼酸铋钾胶囊",
+    "pid": 1591,
+    "page": "https://www.jianke.com/product/1591.html",
+    "url": "https://image.jianke.com/mall/product/202501/a7b7ff960ba54d219e8de08a717d9dc5.jpg",
+    "sha256": "0518a8b4d5b1eb04200280f2c757d3525acc32ca8251fb88366efd81a0b22fab",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日4次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "DOSE",
+        "text": "2粒"
+      },
+      {
+        "label": "DURATION",
+        "text": "7天"
+      }
+    ]
+  },
+  {
+    "id": "191165-1",
+    "file": "191165-1.jpeg",
+    "drug": "妇炎康片",
+    "pid": 191165,
+    "page": "https://www.jianke.com/product/191165.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/5e6a5492c71a4a00917a439e5728c025.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "0ca7218661328a00fd12616528e7ab1e4229c1b87258d1f11d3ba343de11fa61",
+    "entities": []
+  },
+  {
+    "id": "8043-1",
+    "file": "8043-1.jpeg",
+    "drug": "地榆升白片",
+    "pid": 8043,
+    "page": "https://www.jianke.com/product/8043.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/20161251119309.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "9b2b036c03373c34bf066866015d6c6d0b82c72898db53cbeedcd363eff47e27",
+    "entities": []
+  },
+  {
+    "id": "160109-2",
+    "file": "160109-2.jpeg",
+    "drug": "维生素AD滴剂",
+    "pid": 160109,
+    "page": "https://www.jianke.com/product/160109.html",
+    "url": "https://image.jianke.com/mall/product/202509/383ac4155d65474e889dac5cad2cf720.jpg",
+    "sha256": "d8588b566e4b1540e2bdd2c4201af92bcaa9037312dbfe3037f490341cad5ef9",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "1日1次"
+      }
+    ]
+  },
+  {
+    "id": "13742-1",
+    "file": "13742-1.jpeg",
+    "drug": "复方丹参滴丸",
+    "pid": 13742,
+    "page": "https://www.jianke.com/product/13742.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/20171123111425825.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "9f9cfbebab93b56f1f542af119a6a82de4771d19a995c35af7cf5fe5de2979c2",
+    "entities": []
+  },
+  {
+    "id": "1966-4",
+    "file": "1966-4.jpeg",
+    "drug": "肤痒颗粒",
+    "pid": 1966,
+    "page": "https://www.jianke.com/product/1966.html",
+    "url": "https://image.jianke.com/mall/product/202207/bf20444162e041249f3d61b564c1b468.jpg",
+    "sha256": "f9f551b8f6389415e2238d317adc04f22b0ca7992d9b838c1318b4d06148bd76",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "26808-1",
+    "file": "26808-1.jpeg",
+    "drug": "结合雌激素片",
+    "pid": 26808,
+    "page": "https://www.jianke.com/product/26808.html",
+    "url": "https://img.tianditao.com/mall/product/202504/7b5f66f46d3f4d638fb8711314139c92.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "df2b300b46684f88f845f6bfd7cd1cdbb6ddb271dc93812bd21e61f2e6335b36",
+    "entities": []
+  },
+  {
+    "id": "227-1",
+    "file": "227-1.jpeg",
+    "drug": "儿科七厘散",
+    "pid": 227,
+    "page": "https://www.jianke.com/product/227.html",
+    "url": "https://img.tianditao.com/mall/product/202502/37c1835b7ea34f5a99614256f6087b15.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "d1420cf3d84d306282cfda2a525d9e6176ac80ad5310772c9b7f38f83a7bbdb0",
+    "entities": []
+  },
+  {
+    "id": "1232-4",
+    "file": "1232-4.jpeg",
+    "drug": "正金油软膏",
+    "pid": 1232,
+    "page": "https://www.jianke.com/product/1232.html",
+    "url": "https://image.jianke.com/mall/product/202207/7438548b1afd4c52ab43546e9001f8f8.jpg",
+    "sha256": "c6cbfd793b8a1a3f128b572dc709a3814762df8fd1510a1fba73cecdd6abb676",
+    "entities": []
+  },
+  {
+    "id": "852278-1",
+    "file": "852278-1.jpeg",
+    "drug": "清血八味片",
+    "pid": 852278,
+    "page": "https://www.jianke.com/product/852278.html",
+    "url": "https://image.jianke.com/mall/product/202504/ba3a8a81a0f6409987164e7587d0e861.jpg",
+    "sha256": "95359da0f96f3d25854a79d41d7d56cea88c1be3754e808b1562030a49286aff",
+    "entities": []
+  },
+  {
+    "id": "7709-1",
+    "file": "7709-1.jpeg",
+    "drug": "加味八珍益母膏",
+    "pid": 7709,
+    "page": "https://www.jianke.com/product/7709.html",
+    "url": "https://image.jianke.com/mall/product/202304/f13e4b84571d438e8ffdf8a97ff7a3b6.jpg",
+    "sha256": "83a8854ad931459ba57378bc21b167cc8f03f4c25d711c1097c5c9bfa63c5ad5",
+    "entities": []
+  },
+  {
+    "id": "523166-2",
+    "file": "523166-2.jpeg",
+    "drug": "莫匹罗星软膏",
+    "pid": 523166,
+    "page": "https://www.jianke.com/product/523166.html",
+    "url": "https://image.jianke.com/mall/product/202401/7df7e5d406274ecdaf0b2a1a4430252f.jpg",
+    "sha256": "cf2550a3b67d210967947bad82f0ff1dbe6e59eb248e7a06d29cd7ebda6da270",
+    "entities": [
+      {
+        "label": "FREQ",
+        "text": "每日3次"
+      },
+      {
+        "label": "DURATION",
+        "text": "5天"
+      },
+      {
+        "label": "DURATION",
+        "text": "1疗程"
+      }
+    ]
+  },
+  {
+    "id": "180933-1",
+    "file": "180933-1.jpeg",
+    "drug": "六味能消胶囊",
+    "pid": 180933,
+    "page": "https://www.jianke.com/product/180933.html",
+    "url": "https://img.tianditao.com/upload/prodimage/201603/2016328152359838.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "0acb51c80c457b15cb6ce7d5bbb8f0cef2cb474f70415f25f391e8d10de5cf99",
+    "entities": []
+  },
+  {
+    "id": "33476-1",
+    "file": "33476-1.jpeg",
+    "drug": "冠心舒通胶囊",
+    "pid": 33476,
+    "page": "https://www.jianke.com/product/33476.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/201632816402603.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "65cbbbc4cec3ab2a27df91b0088deaae1c53c5de9f032d4c64cd26ce8cf3888c",
+    "entities": []
+  },
+  {
+    "id": "194272-4",
+    "file": "194272-4.png",
+    "drug": "疗癣卡西甫散",
+    "pid": 194272,
+    "page": "https://www.jianke.com/product/194272.html",
+    "url": "https://image.jianke.com/mall/product/202208/f123ec46d46241fd8b7c456b33f6d74c.jpg",
+    "sha256": "34e23740e9acdcb068cb25efd95d18a4c035d584e6f160e6a5b371a57ed78731",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10克"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  }
+]

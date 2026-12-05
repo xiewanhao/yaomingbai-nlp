@@ -1,0 +1,29 @@
+{
+  "id": "d8f53ee1-24c9-4417-97e9-dc7ac8362896",
+  "object": "chat.completion",
+  "created": 1796232915,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"FREQ\", \"text\": \"每日3次\", \"evidence\": \"每日3次\"}, {\"label\": \"DURATION\", \"text\": \"5天\", \"evidence\": \"5天一疗程\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 54,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "cf2550a3b67d210967947bad82f0ff1dbe6e59eb248e7a06d29cd7ebda6da270"
+}

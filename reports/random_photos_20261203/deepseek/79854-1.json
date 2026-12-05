@@ -1,0 +1,29 @@
+{
+  "id": "31a4e9a1-bf96-4867-83d2-71813c7df945",
+  "object": "chat.completion",
+  "created": 1796228479,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4~5丸\",\"evidence\":\"用法用量 开水泡服或碾碎服用。一次4~5丸，一日2次。\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"用法用量 开水泡服或碾碎服用。一次4~5丸，一日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 77,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "0f7c11edd45ec05dbf5353132fd170406a4d440f153605f34c8b957000d9cc5f"
+}

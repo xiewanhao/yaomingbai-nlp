@@ -1,0 +1,33 @@
+{
+  "version": "V9",
+  "cohort": 10,
+  "sources": {
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "data/processed/cn_photo_v9/train.jsonl": "60aa457f8357249ce057d95fdbd55254a978d3c84093ca30f02a6ca9f8a445e8",
+    "src/yaomingbai/photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "scripts/evaluate_photo_corpus.py": "bc5d7ce317318d473580cb06eb7f141f9c7d32e89005748093706c4f1faaff0b",
+    "scripts/prepare_photo_corpus.py": "b951775579713931e7e1cecfa379cc501d7fcbf5b028c36a0e27dccd8afb4e67",
+    "scripts/collect_photo_corpus.py": "f6a152e10c1d7571ca5b6d84a214722ba22b366f6890685c6818aef148e0aba2",
+    "src/yaomingbai/predict.py": "001c6e364275b825ab6c89774a832b8166807530e1d3a3ab9abf386392415846",
+    "src/yaomingbai/ner.py": "f1eb94b1f41774091fbcf6ae28af48ec634987c1476ad433bfde6751e0d3910b",
+    "src/yaomingbai/photo_scopes.py": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "src/yaomingbai/train.py": "49e0941577637539dabd46eb5c048bb39a73070a1db7875ab06a589d9818c78d",
+    "scripts/prepare_photo_v9_training.py": "97b76e62f25efe9d17a11e6991b1518d4944948b05a0a77c785163423f4261d6",
+    "models/yaomingbai-cn-photo-v9/run_config.json": "5f3b9e6bd1df4b076b77d3913096ca78f67b7f610ce6fc8b190a050fa38dec2c",
+    "data/processed/cn_photo_v9/photo_examples.json": "ad096863aaa443bdcb72027147f9986c14cf809174fb88ae327f52c2242d43b0",
+    "models/yaomingbai-cn-photo-v9/best/model.pt": "927e610e7dbd1d84ec72c0b7199d109fdbaa31083277e6c09a5888582e317748",
+    "models/yaomingbai-cn-photo-v9/best/photo_examples.json": "ad096863aaa443bdcb72027147f9986c14cf809174fb88ae327f52c2242d43b0",
+    "data/processed/cn_photo_v10_holdout/photo_test.jsonl": "885b1c1de45ff00a75d425eec1dd966f937603926d16bfde8ad41224f5b8778f"
+  },
+  "device": "cpu",
+  "target": 0.95,
+  "selection": "highest fixed cohort 8 validation entity F1; same training data, same decoding; Qwen diagnostic excluded from candidate",
+  "modes": [
+    "base",
+    "pure",
+    "v9"
+  ]
+}

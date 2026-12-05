@@ -1,0 +1,107 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v6\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v6_holdout",
+  "photo_refinement": false,
+  "device": "cpu",
+  "photos": 33,
+  "regions": 65,
+  "strict": {
+    "tp": 38,
+    "fp": 1,
+    "fn": 25,
+    "support": 63,
+    "predicted": 39,
+    "precision": 0.9743589743589743,
+    "recall": 0.6031746031746031,
+    "f1": 0.7450980392156863
+  },
+  "normalized_content": {
+    "tp": 38,
+    "fp": 1,
+    "fn": 25,
+    "support": 63,
+    "predicted": 39,
+    "precision": 0.9743589743589743,
+    "recall": 0.6031746031746031,
+    "f1": 0.7450980392156863
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "support": 5,
+      "predicted": 4,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    },
+    "FREQ": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 4,
+      "support": 14,
+      "predicted": 10,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334
+    },
+    "ROUTE": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 5,
+      "support": 11,
+      "predicted": 7,
+      "precision": 0.8571428571428571,
+      "recall": 0.5454545454545454,
+      "f1": 0.6666666666666666
+    },
+    "DURATION": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "support": 3,
+      "predicted": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "POP": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 1,
+      "support": 9,
+      "predicted": 8,
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353
+    },
+    "COND": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "support": 6,
+      "predicted": 0,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "MODAL": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 8,
+      "support": 15,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 0.4666666666666667,
+      "f1": 0.6363636363636364
+    }
+  },
+  "drug_count": 14,
+  "sha256": {
+    "weights": "029aa38e8a21b7f4b1e91a5e7939e9a529f5c3ec63770da61592ca0af844a109",
+    "gold": "8add7f1d83db899545e2c9b27b13b247f7f375abadb0a3c06419b6991b7ec273",
+    "ocr": "b80a9b793b918e32fde92ef27212498e0945418a4b448bbec3aa133af1cfd7f0"
+  }
+}

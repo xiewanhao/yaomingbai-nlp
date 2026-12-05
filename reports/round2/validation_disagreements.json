@@ -1,0 +1,3508 @@
+{
+  "source_evaluation": {
+    "created_at_utc": "2026-11-05T17:37:04.336867+00:00",
+    "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best",
+    "model_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+    "input": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\validation.jsonl",
+    "input_sha256": "3a828bc8206cb5a54a2e929fbbd8fd192d111d40dd501c30278ba09ac90caf65",
+    "labels_sha256": "f30642618fd57cfbe518412ff503099d6c016ab1f9c1affe998bde10b5c7a79d",
+    "decoder": "crf",
+    "sample_count": 3600,
+    "metrics": {
+      "precision": 0.9844984349381428,
+      "recall": 0.9957786823458465,
+      "f1": 0.9901064308199671,
+      "support": 13266,
+      "predicted": 13418,
+      "tp": 13210,
+      "fp": 208,
+      "fn": 56,
+      "macro_f1": 0.980976272958885,
+      "token_accuracy": 0.9959549852340518,
+      "sentence_exact_match": 0.9452777777777778,
+      "sentence_count": 3600,
+      "character_count": 304078,
+      "per_type": {
+        "COND": {
+          "precision": 0.950509461426492,
+          "recall": 0.9717261904761905,
+          "f1": 0.961000735835173,
+          "support": 672,
+          "predicted": 687,
+          "tp": 653,
+          "fp": 34,
+          "fn": 19
+        },
+        "DOSE": {
+          "precision": 0.9698085419734904,
+          "recall": 0.9969719909159728,
+          "f1": 0.9832026875699889,
+          "support": 1321,
+          "predicted": 1358,
+          "tp": 1317,
+          "fp": 41,
+          "fn": 4
+        },
+        "DURATION": {
+          "precision": 0.940149625935162,
+          "recall": 0.9869109947643979,
+          "f1": 0.962962962962963,
+          "support": 382,
+          "predicted": 401,
+          "tp": 377,
+          "fp": 24,
+          "fn": 5
+        },
+        "FREQ": {
+          "precision": 0.9953810623556582,
+          "recall": 0.999227202472952,
+          "f1": 0.9973004242190513,
+          "support": 1294,
+          "predicted": 1299,
+          "tp": 1293,
+          "fp": 6,
+          "fn": 1
+        },
+        "MODAL": {
+          "precision": 0.9963260619977038,
+          "recall": 0.9997695852534563,
+          "f1": 0.9980448533640023,
+          "support": 4340,
+          "predicted": 4355,
+          "tp": 4339,
+          "fp": 16,
+          "fn": 1
+        },
+        "POP": {
+          "precision": 0.992442710872745,
+          "recall": 0.9980387349840647,
+          "f1": 0.9952328566189953,
+          "support": 4079,
+          "predicted": 4102,
+          "tp": 4071,
+          "fp": 31,
+          "fn": 8
+        },
+        "ROUTE": {
+          "precision": 0.9539473684210527,
+          "recall": 0.9847198641765704,
+          "f1": 0.9690893901420217,
+          "support": 1178,
+          "predicted": 1216,
+          "tp": 1160,
+          "fp": 56,
+          "fn": 18
+        }
+      },
+      "loss": 0.45444890446133085
+    },
+    "seconds": 828.0473792999983,
+    "label_quality_counts": {
+      "silver_regex_v1": 3600
+    },
+    "selection_performed": false,
+    "limitation": "Silver test measures label agreement, not human gold or clinical accuracy; this test was observed during v1 development."
+  },
+  "disagreement_sentence_count": 197,
+  "categories": {
+    "other_extra_span_relative_to_silver": 183,
+    "missing_relative_to_silver:DURATION": 5,
+    "missing_relative_to_silver:COND": 19,
+    "overlapping_same_type_boundary_disagreement": 25,
+    "missing_relative_to_silver:ROUTE": 18,
+    "missing_relative_to_silver:POP": 8,
+    "missing_relative_to_silver:FREQ": 1,
+    "missing_relative_to_silver:DOSE": 4,
+    "missing_relative_to_silver:MODAL": 1
+  },
+  "cases": [
+    {
+      "id": "mnbvc:6506:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms6506/",
+      "text": "在无其他更安全的代替药物和疾病本身对母子的危险性更大时才推荐使用本品。",
+      "extra_relative_to_silver": [
+        {
+          "start": 28,
+          "end": 32,
+          "label": "MODAL",
+          "text": "推荐使用"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70854:dosage:697",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms72493/",
+      "text": "剂量调整使用本品治疗3个月后,对于症状和生化指标已完全控制的患者,本品剂量应当降至10mg,每隔4周给药1次。使用本品治疗3个月症状仅部分控制的患者,剂量应当增至30mg,每隔4周给药1次。使用本品治疗胃肠胰肿瘤期间,患者的症状会一度更明显。此时建议加用皮下注射善宁,其剂量与使用本品之前相同。这对于治疗的最初2月使血奥曲肽达到治疗水平尤为重要。",
+      "extra_relative_to_silver": [
+        {
+          "start": 81,
+          "end": 85,
+          "label": "DOSE",
+          "text": "30mg"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 61,
+          "end": 64,
+          "label": "DURATION",
+          "text": "3个月"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:63042:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms64681/",
+      "text": "l.过敏体质者慎用。\n2.本品含有硝石、马钱子、干漆,有毒,应在 医生 指导下使用,不可过量、久服。\n3.运动员慎用,或在医师指导下使用。\n4.本品片剂为糖衣片, 糖尿病 患者慎用。\n5.本品可与手术治疗、放疗、化疗同时进行。\n6.儿童、年老体弱者应在医师指导下服用。\n7.儿童必须在成人的监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 82,
+          "end": 88,
+          "label": "POP",
+          "text": "糖尿病 患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:71629:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms73268/",
+      "text": "1??需深部肌肉注射,进针及出针速度要快,以免药液渗出至皮下;\n2??不宜同时口服铁剂,以免发生毒性反应;\n3??注射本品后,血红蛋白未见逐渐升高应即停药;\n4??本制剂不能静脉注射。",
+      "extra_relative_to_silver": [
+        {
+          "start": 6,
+          "end": 10,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:65263:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms66902/",
+      "text": "1、使用本品护肤,祛斑需连续使用二个星期以上。 2、使用本品消除痤疮、酒渣鼻的患者,使用期间忌烟酒及辛、辣食物。",
+      "extra_relative_to_silver": [
+        {
+          "start": 16,
+          "end": 20,
+          "label": "DURATION",
+          "text": "二个星期"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:14923:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms14943/",
+      "text": "静脉注射:成人常用量:首剂0.125-0.25┦,加入等渗葡萄糖液20-40ml内缓慢注入(时间不少于5分钟),2小时后按需要重复再给一次0.125-0.25┦,总量每天0.25-0.5┦;?极量:静脉注射一次0.5┦,一日1┦。病情好转后,可改用洋地黄口服制剂。成人致死量为10┦;",
+      "extra_relative_to_silver": [
+        {
+          "start": 13,
+          "end": 24,
+          "label": "DOSE",
+          "text": "0.125-0.25┦"
+        },
+        {
+          "start": 69,
+          "end": 80,
+          "label": "DOSE",
+          "text": "0.125-0.25┦"
+        },
+        {
+          "start": 85,
+          "end": 94,
+          "label": "DOSE",
+          "text": "0.25-0.5┦"
+        },
+        {
+          "start": 105,
+          "end": 109,
+          "label": "DOSE",
+          "text": "0.5┦"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:99202:pregnancy:247",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms84835/",
+      "text": "暴露量的倍)在兔以 mg/kg/天剂量注射未出现致畸现象 目前尚无对妊娠妇女的充分良好对照的研究只有当用药可能的益处远高于给胎儿带来的风险时才考虑在妊娠期进行维速达尔治疗 哺乳期妇女 目前尚不明确注射维替泊芬是否会进入母乳由于许多药物会进入母乳哺乳期妇女进行维替泊芬治疗必须慎重。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 50,
+          "end": 53,
+          "label": "COND",
+          "text": "当用药"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:25820:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms109884/",
+      "text": "1.成人:|(1)肌内注射:|1治疗出血,每次0.25~0.5g,每天总量0.5~1.5g;|2预防手术出血:术前15~30min给药0.25~0.5g,必要时2h后再注射0.25g,每天总量0.5~1.5g;|(2)静脉注射:治疗出血,每次0.25~0.5g,每天总量0.5~1.5g;|(3)静脉滴注:|1治疗出血,每次0.25~0.75g、每天2~3次,稀释后滴注;",
+      "extra_relative_to_silver": [
+        {
+          "start": 37,
+          "end": 45,
+          "label": "DOSE",
+          "text": "0.5~1.5g"
+        },
+        {
+          "start": 96,
+          "end": 104,
+          "label": "DOSE",
+          "text": "0.5~1.5g"
+        },
+        {
+          "start": 135,
+          "end": 143,
+          "label": "DOSE",
+          "text": "0.5~1.5g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24292:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms108356/",
+      "text": "1.本品不可肌内注射,也不宜静脉推注。|2.静脉滴注速度不宜过快,每次剂量(0.4~0.8g)应至少用200ml 5%葡萄糖注射液或氯化钠注射液溶解后缓慢滴注,滴注时间宜在1小时以上。|3.肾功能不全患者慎用本品,如有应用指征时需在治疗药物浓度监测(TDM)下,根据肾功能减退程度减量应用。|4.对诊断的干扰:血尿素氮可能增高。|5.治疗期间应定期检查听力?尿液中蛋白?管型?",
+      "extra_relative_to_silver": [
+        {
+          "start": 107,
+          "end": 114,
+          "label": "COND",
+          "text": "如有应用指征时"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 107,
+          "end": 124,
+          "label": "COND",
+          "text": "如有应用指征时需在治疗药物浓度监测"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:55679:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms57318/",
+      "text": "?成人:单剂量治疗,每疗程1包(3g活性成分)。临床症状通常在治疗后2-3天消失。用于预防外科手术及经尿路诊疗所致的尿路感染,治疗通常由2倍的本品(假单胞菌?肠杆菌?吲哚阳性变形杆菌)剂量组成,初始剂量在术前3小时口服,第二个剂量在术后24小时口服。本品应在胃排空后口服,最好在睡前排尿后服用。每包加水(50-70ml)或其它无酒精饮料,溶解后即服。",
+      "extra_relative_to_silver": [
+        {
+          "start": 13,
+          "end": 15,
+          "label": "DURATION",
+          "text": "1包"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62656:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64295/",
+      "text": "--尿道下部的萎缩第一周内每天使用一次,然后根据症状缓解情况逐渐减低至维持量(例如每周使用两次)。对于尿失禁,有些妇女可能需要较高的维持量。--绝经后妇女阴道术前和术后。在手术前两周每天一次,术后两周内每周两次。--可疑的萎缩性宫颈涂片辅助诊断在下次涂片检查之前一周内每两天一次。雌三醇乳膏要在晚上就寝之前通过给药器将药物送至阴道。",
+      "extra_relative_to_silver": [
+        {
+          "start": 134,
+          "end": 139,
+          "label": "FREQ",
+          "text": "每两天一次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:82223:dosage:195",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms19876/",
+      "text": "流行性感冒裂解疫苗在任何情况下不能静脉注射。注射前应肉眼观察是否有外来物质和/或物理性状的改变。使用前应振荡疫苗至无色或至轻微乳白色液体。如内容物呈现异常则应废弃疫苗。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 17,
+          "end": 21,
+          "label": "ROUTE",
+          "text": "静脉注射"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:108670:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms94347/",
+      "text": "当药品性状发生明显改变时,禁止服用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 12,
+          "label": "COND",
+          "text": "当药品性状发生明显改变时"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:7970:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms7970/",
+      "text": "1.偶见口干,大便干结。\n2.疗程超过3个月者,注意肝肾功能检查。\n3.肝功不良者慎用。\n4.心脏病患者慎用或遵医嘱。\n5.类风湿关节炎症属标热(口渴,舌苔黄,口疮,大便干结,痛处有热感等)者和糖尿病患者忌服。\n6.孕妇禁服。",
+      "extra_relative_to_silver": [
+        {
+          "start": 19,
+          "end": 22,
+          "label": "DURATION",
+          "text": "3个月"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:101741:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms87374/",
+      "text": "1.用药方法:? (1)全身给药:本品可以直接推注,或用生理盐水建立静脉通道后推注或滴注。? (2)局部给药:在影像学引导下(CT、X线透视或DSA)经肺穿刺将药物注入瘤体。??? 2.用量:?每疗程用药二次,之间间隔2-4周。具体用量为:? (1)全身静脉注射:剂量为29.6?MBq(0.8?mCi)/kg。? (2)局部给药:每次剂量为18.5-37.0?MBq(0.5-1?",
+      "extra_relative_to_silver": [
+        {
+          "start": 171,
+          "end": 180,
+          "label": "DOSE",
+          "text": "18.5-37.0"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:8659:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms8659/",
+      "text": "喷雾吸入。布地奈德气雾剂的剂量应个体化。|1.在严重哮喘和停用或减量使用口服激素的患者,开始使用布地奈德气雾剂的剂量是:|(1) 成人:一日200-1600μg, 分成2-4次使用,较轻微的病例一日200-800μg,较严重的则是一日800-1600μg)。一般一次200μg,早晚各一次,一日共400μg;病情严重时,一次200μg,―日4次,一日共800μg。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 36,
+          "end": 38,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:36044:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms37683/",
+      "text": "孕妇使用本品可对胎儿造成危害。尽管无托泊替康对妊娠妇女影响的资料,若在病人妊娠期使用托泊替康或在用药期间妊娠,应告诫病人该药物对胎儿具有潜在危害。应告知育龄妇女在化疗中避孕。给予怀孕6-20天家兔本品0.1 mg/kg/日(大约相当于mg/?的基础临床剂量),可引起母兔的毒性反应,造成胚胎死亡或胎儿体重减轻。连续14天(由交配前至孕6天)给大鼠本品0.2。 mg/kg/日(约相当于mg/?",
+      "extra_relative_to_silver": [
+        {
+          "start": 44,
+          "end": 54,
+          "label": "COND",
+          "text": "替康或在用药期间妊娠"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:58698:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms60337/",
+      "text": "口服,必须在专科医生指导下使用。开始剂量按每日120~160mg,用药二周后,每日40~120mg的剂量维持。早晚两次,饭后口服,若每天服用的胶囊成单数,可在早上多服1粒,或遵医嘱。",
+      "extra_relative_to_silver": [
+        {
+          "start": 23,
+          "end": 32,
+          "label": "DOSE",
+          "text": "120~160mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:112350:dosage:662",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms98027/",
+      "text": "3本品50毫克/200毫克替代传统左旋多巴/脱羧酶抑制剂复方制剂的服药指南见下表: 4当剂量调整所需的梯度为100毫克时.可以服用本品25毫克/100毫克,同时该规格也可替代半片本品50毫克/200毫克使用。 (3)正单用左旋多巴治疗的患者:开始服用本品50毫克/200毫克前,必须已停用左旋多巴8小时或以上,轻至中度疾病患者,本品50毫克/200毫克的推荐起始剂量是每日2或3次,每次1片。",
+      "extra_relative_to_silver": [
+        {
+          "start": 43,
+          "end": 60,
+          "label": "COND",
+          "text": "当剂量调整所需的梯度为100毫克时"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "label": "MODAL",
+          "text": "必须"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 43,
+          "end": 77,
+          "label": "COND",
+          "text": "当剂量调整所需的梯度为100毫克时.可以服用本品25毫克/100毫克"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:42948:dosage:180",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms44587/",
+      "text": "(2)静脉滴注本品时,加入葡萄糖液、电解质液、氨基酸液等输液中,经30~60分钟滴注完毕;(3)本药只能用于静脉给药,不得使用注射用水溶解静滴用药,因为溶液不等渗;(4)大剂量静脉给药时,有时引起血管痛或血栓性静脉炎,为了预防出现这类症状,应注意注射液的溶解、注射部位的选择、注射方法等,注射速度应尽量缓慢;(5)溶解后须迅速使用,需要保存时,务必于24小时内使用。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 69,
+          "end": 71,
+          "label": "ROUTE",
+          "text": "静滴"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:112626:dosage:698",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms98323/",
+      "text": "对有些病人若将一天的剂量分为二次服用,反应可能更好。对照临床研究表明严重心衰病人(NYHA分级IV)较轻?中度心衰病人(NYHA分级II-III)需更小的剂量。|当心衰病人肌酐清除率小于30ml/min时,日剂量最高可增加至10mg(1片),但较低的初始剂量[如2.5mg(5mg,半片)]可能更理想。",
+      "extra_relative_to_silver": [
+        {
+          "start": 53,
+          "end": 59,
+          "label": "POP",
+          "text": "中度心衰病人"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 55,
+          "end": 59,
+          "label": "POP",
+          "text": "心衰病人"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:42573:dosage:1538",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms44212/",
+      "text": "如果最后一次依诺肝素皮下注射是在球囊扩张前8小时以上,则需静脉给予30AxaIU/kg剂量的依诺肝素。为了提高给药剂量的准确性,推荐将药物稀释到300 Axa IU/ml(见只用于治疗18. ST段抬高型急性心肌梗死的静脉注射技术部分的描述)。75岁或以上的患者,在治疗ST段抬高型急性心肌梗死时不应给予静脉负荷剂量注射。",
+      "extra_relative_to_silver": [
+        {
+          "start": 122,
+          "end": 131,
+          "label": "POP",
+          "text": "75岁或以上的患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6514:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms6514/",
+      "text": "25kg以下儿童用药,必须有医师指导,50kg(约15岁)以下儿童服用本品须减量使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 11,
+          "end": 18,
+          "label": "MODAL",
+          "text": "必须有医师指导"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70854:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms72493/",
+      "text": "皮下注射善宁的研究发现,65岁以上的患者的剂量不需要调整。因此这些患者也不须调整本品的剂量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 4,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:39197:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms40836/",
+      "text": "1.本品临床使用前必须进行皮肤试验。皮肤试验方法如下:(50单位/支)用T.B针筒取0.2ml,用生理盐水稀释至1ml,皮下注射0.1ml(约1单位),观察15分钟,注射部位不超过中度红色为阴性,超过中度红色为阳性。|2.长期卧床治疗的患者,每日需检查血液生化指标和肾功能。|3.治疗过程中如出现耳鸣、眩晕、哮喘应停用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 60,
+          "end": 64,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:25024:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms109088/",
+      "text": "给药剂量及疗程根据感染严重程度、病人机体状况以及病菌的敏感性确定。头孢尼西具有较长的半衰期,给予1g头孢尼西能维持24小时对敏感菌达到治疗浓度。成人通常剂量为每24小时1g可供肌内注射、静脉注射和静脉滴注用。在某些情况下也可达到2g。具体如下:肾功能正常患者―般轻度至中度感染成人每日剂量为1g每24小时一次;在严重感染或危及生命韵感染中,可每日2g每24小时一次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 84,
+          "end": 86,
+          "label": "DOSE",
+          "text": "1g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:46164:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms47803/",
+      "text": "开启瓶盖,用吸管吸取本疫苗,直接喂于婴幼儿。用量为每人一次口服3ml。每年应服一次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 25,
+          "end": 29,
+          "label": "FREQ",
+          "text": "每人一次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:5993:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms5993/",
+      "text": "1.每天服用白片与黑片的总量不宜超过8片,每次服用间隔不宜小于6小时。不可超过推荐剂量,若超过剂量,可能出现头晕、嗜睡或精神症状。\n2.下列情况者应慎用:咳嗽或其他症状在服药后一周内未改善、加重或复发者;伴随发热、皮疹、红肿或持续头痛者,尤其发热超过三天患者;伴有原发性高血压、心脏病、糖尿病、甲亢、青光眼、前列腺肥大引起排尿困难、肺气肿患者;因吸烟、肺气肿、哮喘引起的慢性咳嗽及痰多粘稠患者。",
+      "extra_relative_to_silver": [
+        {
+          "start": 18,
+          "end": 20,
+          "label": "DOSE",
+          "text": "8片"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:12857:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms12877/",
+      "text": "1.泄泻兼有大便不通畅,肛门有下坠感者忌服。|2.服本药时不宜同时服用藜芦、五灵脂、皂荚或其制剂。|3.不宜喝茶和吃萝卜以免影响药效。|4.不宜和感冒类药同时服用。|5.高血压、心脏病、肾脏病、糖尿病严重患者及孕妇应在医师指导下服用。|6.本品宜饭前服用或进食同时服。|7.按照用法用量服用,小儿应在医师指导下服用。|8.服药二周后症状未改善,应去医院就诊。|9.对本品过敏者禁用,过敏体质者慎用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 100,
+          "end": 104,
+          "label": "POP",
+          "text": "严重患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:35733:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms37372/",
+      "text": "1. 在胚胎器官形成期,大鼠和家兔口服给予西格列汀的剂量分别高达250mg/kg 和125mg/kg 时未产生畸形(按照成人每日推荐剂量100mg 计算,分别达人体暴露量的32 倍和22 倍)。在大鼠口服给予剂量达每日1000mg/kg 时,观察到胚胎肋骨畸形(缺失、发育不全和波状肋骨)的发生率有轻度升高(按照成人每日推荐剂量100mg 计算,大约是人体暴露量的100 倍)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 17,
+          "end": 19,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24764:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms108828/",
+      "text": "单一用药每次3mg/m2,每周一次,联合化疗时剂量酌减。通常连续用药4~6次完成疗程。生理盐水溶解后缓慢静脉注射,亦可溶于5%葡萄糖注射液500ml~1000ml中缓慢静脉滴注(6~12小时)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 34,
+          "end": 38,
+          "label": "DURATION",
+          "text": "4~6次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:104625:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms90302/",
+      "text": "口服,一次2粒,一日3次,小儿酌减。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24948:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms109012/",
+      "text": "1.小儿:肌内注射,按体重2.5万单位/kg,每12小时给药1次;静脉滴注:每日按体重5万~20万/kg,分2~4次给药。 2.新生儿(足月产):每次按体重5万单位/kg,肌内注射或静脉滴注给药;出生第一周每12小时1次,一周以上者每8小时1次,严重感染每6小时1次。 3.早产儿:每次按体重3万单位/kg,出生第一周每12小时1次,2~4周者每8小时1次;",
+      "extra_relative_to_silver": [
+        {
+          "start": 5,
+          "end": 9,
+          "label": "ROUTE",
+          "text": "肌内注射"
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        },
+        {
+          "start": 86,
+          "end": 90,
+          "label": "ROUTE",
+          "text": "肌内注射"
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:720:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms720/",
+      "text": "1.妊娠在妊娠妇女中,尚未进行过适当设计、严格对照的研究。 (1)从上市后经验中可以看出,肢端肥大症患者中仅报道了有限的妊娠期用药的病例,但有半数病例的妊娠结果都未知。 (2)大部分在妊娠期前三个月使用奥曲肽的妇女,其剂量范围是奥曲肽(善宁)皮下注射0.1-0.3毫克/天或20-30毫克/月的长效制剂的奥曲肽(善龙)。在大约三分之二的已知病例中,女性患者选择在她们的妊娠期继续使用奥曲肽治疗。",
+      "extra_relative_to_silver": [
+        {
+          "start": 121,
+          "end": 125,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:3636:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms3636/",
+      "text": "1.使用不得超过7天,如症状未缓解或消失请咨询医师或药师。|2.两个月以内不得再次服用,如症状反复,应立即就医。|3.本品在以下情况下请勿使用:吞咽困难或疼痛;呕血;便血或黑便。这些可能是严重情况的征兆,请咨询医师。|4.肝功能不全或血象不正常的患者请在医师指导下使用。|5.假如出现烧心持续或加重症状,请停用本品并去医院就诊。|6.儿童使用本品应在医师指导下进行。|7.孕期、哺乳期妇女慎用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 8,
+          "end": 10,
+          "label": "DURATION",
+          "text": "7天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:110491:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms96168/",
+      "text": "小儿常用量,按体重每次1~15mg/kg,,4~6小时1次,12岁以下每24小时不超过5次量,疗程不超5天,3岁以下遵医嘱用药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 49,
+          "end": 51,
+          "label": "MODAL",
+          "text": "不超"
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "label": "DURATION",
+          "text": "5天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24948:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms109012/",
+      "text": "成人:肌内注射,一日80万~200万单位,分3~4次给药;静脉滴注:一日200万~2000万单位,分2~4次给药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 3,
+          "end": 7,
+          "label": "ROUTE",
+          "text": "肌内注射"
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:33620:warnings:184",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms35259/",
+      "text": "在患者循环功能良好的情况下,若需时间在15分钟左右的低血压,可应用单次给药的方法,其剂量最好以0.25mg/kg静脉注射,作为试验剂量,然后根据病人的反应决定其剂量,原则上单剂量注射以不超过0.5~1.0mg/kg。若估计降压的时间在15分钟以上者,则用单剂量给药作降压诱导,然后以0.05%~0.2%的溶液连续静脉滴入以维持预定的降压水平,滴入的浓度和速度应根据患者的血压变化予以调整。",
+      "extra_relative_to_silver": [
+        {
+          "start": 56,
+          "end": 60,
+          "label": "ROUTE",
+          "text": "静脉注射"
+        },
+        {
+          "start": 156,
+          "end": 160,
+          "label": "ROUTE",
+          "text": "静脉滴入"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:104640:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms90317/",
+      "text": "老体弱者应在医师指导下服用",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 4,
+          "label": "POP",
+          "text": "老体弱者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:11349:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms11369/",
+      "text": "口服,一次1袋,一天2次,或遵医嘱。用凉开水、果汁或牛奶送服。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24278:dosage:103",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms108342/",
+      "text": "2.治疗用:若患者一般状况较好,除第一次使用100单位外,以后可每日使用1次,每次用200~300单位,加到500ml0.9%氯化钠注射液或5%葡萄糖注射液中稀释进行静脉滴注,7~10天为一个疗程。若患者一般状况较差,除第一次使用100单位外,以后可隔日用200单位进行静脉滴注,一个疗程仍为7~10天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 146,
+          "end": 151,
+          "label": "DURATION",
+          "text": "7~10天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:14351:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms14371/",
+      "text": "1. 柔红霉素口服无效。须避免肌肉注射或鞘内注射。只能静脉注射给药。应先点滴生理盐水?以确保针头在静脉内?然后才在这一通畅的静脉输液管内注射柔红霉素。这项技术可减少药物外渗的危险性及保证在注射完毕后可冲洗静脉。柔红霉素切不可与肝素混合?因这类药物在化学性质上不相配伍?可产生沉淀物?柔红霉素可与其它抗白血病药物联合应用?但切不可用同一针筒来混合这些药物。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 7,
+          "end": 9,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:108109:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms93786/",
+      "text": "1.过敏体质者慎用。\n2.本品活血化瘀,月经过多者慎用。\n3.若出血性溃疡或非确有瘀血者慎用。\n4.本品含有乳香、没药,脾胃虚弱者慎用。\n5.肝肾两虚之痹病者(主要表现为关节肿大、变形,屈伸不利,强直,腰膝i软)慎用。\n6.本品含川乌、草乌有毒,应在医生指导下使用,不可过量服用。\n7.儿童、年老体弱者应在医师指导下服用。\n8.儿童必须在成人监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 31,
+          "end": 44,
+          "label": "COND",
+          "text": "若出血性溃疡或非确有瘀血者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:25161:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms109225/",
+      "text": "孕妇忌服,皮肤破损的外伤者忌外用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 14,
+          "end": 16,
+          "label": "ROUTE",
+          "text": "外用"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:60999:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms62638/",
+      "text": "小儿支气管哮喘治疗可使用本品,对于小儿,通常按下述年龄组的一次口服量,一日2次,早饭后和晚饭后(或就寝前)服用。但可根据年龄及症状适宜地增减。",
+      "extra_relative_to_silver": [
+        {
+          "start": 31,
+          "end": 33,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:93204:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms30857/",
+      "text": "1.妊娠:动物研究表明本药对生殖系统有毒性作用,但目前尚缺乏孕妇使用的资料,对胎儿可能的毒性目前不详。除非使用后可能的好处大于对胎儿/婴儿的危害,否则妊娠期间不宜应用。如妊娠期间服用甲磺酸伊马替尼,必须告诉其对胎儿可能的危害。生育期妇女在服用甲磺酸伊马替尼期间应劝其同时进行有效的避孕。",
+      "extra_relative_to_silver": [
+        {
+          "start": 113,
+          "end": 118,
+          "label": "POP",
+          "text": "生育期妇女"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:99264:dosage:196",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms84897/",
+      "text": "不得使用含有葡萄糖(α-D-葡萄糖)的稀释液。表1为本品的用量指南。肾功能不完全的病人:本品可用于治疗伴有肾功能不全的成年病人的感染。对于肌酐清除率>30mL/min/1.73m2的病人无需调整剂量。对于患有重度肾功能不全(肌酐清除率≤30mL/min/1.73m2)以及终末期肾功能不全(肌酐清除率<10mL/min/1.73m2)的成年患者,需将剂量调整为500mg/日。",
+      "extra_relative_to_silver": [
+        {
+          "start": 34,
+          "end": 43,
+          "label": "POP",
+          "text": "肾功能不完全的病人"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:82223:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms19876/",
+      "text": "【免疫程序和剂量】剂量成人和3岁以上儿童:接种1次,注射0.5ml。6至36个月的儿童:接种1次,注射0.25ml。对以前没有接种过的儿童,应接种2次,间隔四周。 流行性感冒裂解疫苗应于流感季节开始前接种,或根据流行病学的需要使用。每年应按年龄重复注射适当的剂量或更新的抗原组份。注射方法本品用于肌肉或皮下注射。血小板减少症或出血性疾病患者应于皮下接种,因为肌肉注射可能使这些患者发生出血。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 179,
+          "end": 183,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:1124:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms1124/",
+      "text": "口服,不可咀嚼。 (1)消化性溃疡:一次20mg(一次l粒),一日l-2次。每日晨起吞服或早晚各1次,胃溃疡疗程通常为4-8周,十二指肠溃疡疗程通常2-4周。 (2)反流性食管炎:一次20-60mg(一次1-3粒),一日1-2次。晨起吞服或早晚各1次,疗程通常为4-8周。",
+      "extra_relative_to_silver": [
+        {
+          "start": 27,
+          "end": 29,
+          "label": "DOSE",
+          "text": "l粒"
+        },
+        {
+          "start": 131,
+          "end": 135,
+          "label": "DURATION",
+          "text": "4-8周"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24948:dosage:525",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms109012/",
+      "text": "6.肌内注射时,每50万单位青霉素钠溶解于1ml灭菌注射用水,超过50万单位则需加灭菌注射用水2ml,不应以氯化钠注射液为溶剂;静脉滴注时给药速度不能超过每分钟50万单位,以免发生中枢神经系统毒性反应。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 2,
+          "end": 6,
+          "label": "ROUTE",
+          "text": "肌内注射"
+        },
+        {
+          "start": 64,
+          "end": 68,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:105316:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms90993/",
+      "text": "妊娠致畸作用。(妊娠分类B)据报道,用大鼠和家兔进行繁殖研究,以人用静脉滴注每天用药最大剂量的1/9(1mg/kg),1/3(3mg/kg)及1(9mg/kg)倍,给动物(动物以药粒给药),以人用每天口服维持用药的最大剂量之5与50倍,即10与100mg/kg,给予动物,研究结果显示盐酸利托君对繁殖力和胎儿没有影响。",
+      "extra_relative_to_silver": [
+        {
+          "start": 34,
+          "end": 38,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        },
+        {
+          "start": 100,
+          "end": 102,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:8202:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms8202/",
+      "text": "1.每天服用白片与黑片的总量不宜超过8片,每次服用间隔不宜小于6小时。不可超过推荐剂量,若超过剂量,可能出现头晕、嗜睡或精神症状。|2.下列情况者应慎用:咳嗽或其他症状在服药后一周内未改善、加重或复发者;伴随发热、皮疹、红肿或持续头痛者,尤其发热超过三天患者;伴有高血压、心脏病、糖尿病、甲亢、青光眼、前列腺肥大引起排尿困难、肺气肿患者;因吸烟、肺气肿、哮喘引起的慢性咳嗽及痰多粘稠患者。",
+      "extra_relative_to_silver": [
+        {
+          "start": 18,
+          "end": 20,
+          "label": "DOSE",
+          "text": "8片"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:7344:warnings:871",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms7344/",
+      "text": "在这种情况下需立即采取足够的治疗措施,11. 在发生了严重腹泻的患者中,禁忌使用可抑制胃肠蠕动的药物。 12. 重症肌无力患者应慎用莫西沙星,因为可加重症状。 13. 已经证实,喹诺酮类药物能够导致患者光敏反应。但是,在特别设计的临床前和临床研究中,没有观察到莫西沙星的光敏反应。另外,上市以来没有临床证据证明莫西沙星引起光敏反应。尽管如此,仍应14. 建议患者避免在紫外线及日光下过度暴露。",
+      "extra_relative_to_silver": [
+        {
+          "start": 37,
+          "end": 40,
+          "label": "MODAL",
+          "text": "忌使用"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:84741:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms22394/",
+      "text": "1.忌食生冷、油腻食物。\n2.哺乳期妇女慎用。儿童、年老体弱者应在医师指导下服用。\n3.感冒时不宜服用。\n4.高血压、心脏病患者慎用;肝病、糖尿病、肾病等慢性病严重者应在医师指导下服用。服药过程中如有口干咽痛等现象应请医师处理。\n5.严格按照用法用量服用,服药7天症状无缓解,应去医院就诊。本品不宜长期服用。\n6.对本品过敏者禁用,过敏体质者慎用。\n7.本品性状发生改变时禁止使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 98,
+          "end": 107,
+          "label": "COND",
+          "text": "如有口干咽痛等现象"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 98,
+          "end": 108,
+          "label": "COND",
+          "text": "如有口干咽痛等现象应"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:1008:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms1008/",
+      "text": "1、无医生指导,本品不可长期或大剂量服用。?|2、哺乳期妇女慎用。如果哺乳期大剂量定期服用,应考虑提早断奶。|3、只有在医生建议和其它治疗无效时,本品才能用于患发热性疾病的儿童和青少年。如持续呕吐,提示有Reye氏综合征的可能(Reye氏综合征是一种罕见但潜在致命的疾病),应立即给予治疗。|4、对其它物质过敏者(如:皮肤反应、搔痒或荨麻疹)慎用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 38,
+          "end": 45,
+          "label": "COND",
+          "text": "大剂量定期服用"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6579:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms6579/",
+      "text": "每晚睡前口服一次,成年人初始剂量为10mg,根据临床效果,在用药1~2周后可增加到20mg。肾功能不全(GFR50ml/分肾小球滤过率)的病人,初始剂量建议用5.0mg。",
+      "extra_relative_to_silver": [
+        {
+          "start": 79,
+          "end": 84,
+          "label": "DOSE",
+          "text": "5.0mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:39331:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms40970/",
+      "text": "1.本品尚无用于重度及难治性抽动症患儿和抽动症伴发多动症的证据。\n2.本品的临床试验仅支持6周的安全性,服用不宜超过6周。\n3.本品用于4到14岁患儿,尚无4岁以下的患儿用药的安全性和有效性证据。\n4.有少数患儿用药后出现血液中性粒细胞百分数减少,与药物的关系无法确定。\n5.服药期间忌食生冷,辛辣油腻之物。\n6.感冒发热或腹泻者慎用。\n7.过敏体质者慎用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 68,
+          "end": 75,
+          "label": "POP",
+          "text": "4到14岁患儿"
+        },
+        {
+          "start": 78,
+          "end": 85,
+          "label": "POP",
+          "text": "4岁以下的患儿"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:104916:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms90593/",
+      "text": "?1. 慎重给药(下列病人慎重给药)\n(1) 器质性脑功能障碍的病人(有可能增强本药的作用)\n(2) 中度或严重呼吸功能衰竭病人(有可能使症状恶化)\n(3) 心功能障碍的病人(有可能使症状恶化)\n(4) 肝功能、肾功能障碍的病人(有可能影响药代动力学)\n(5) 老年人(参考“老年患者用药”)\n2. 重要注意事项\n(1) 用于神经症病人时,若病人病程长(3年以上),病情严重或其它药物(苯二氮?",
+      "extra_relative_to_silver": [
+        {
+          "start": 26,
+          "end": 34,
+          "label": "POP",
+          "text": "脑功能障碍的病人"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:80963:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms18616/",
+      "text": "1.孕妇及肾阴虚者忌服。\n2.服药期间若遇感冒应暂停服,痊愈后可继续服用;\n3.若出现口干舌燥、便秘等不适现象,可酌减用量或多饮水,症状消失后仍可服用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 19,
+          "end": 23,
+          "label": "COND",
+          "text": "若遇感冒"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 19,
+          "end": 27,
+          "label": "COND",
+          "text": "若遇感冒应暂停服"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:71950:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms73589/",
+      "text": "每日2次,每次50ml,口服",
+      "extra_relative_to_silver": [
+        {
+          "start": 12,
+          "end": 14,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:17955:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms102019/",
+      "text": "1.使用本品时,为防止出现耐药菌,原则上应确定细菌敏感性,给药时间应为治疗疾病所需要的最小期限。|2.使用本品时应遵守规定的用法与用量,给药时间应为治疗疾病所需要的最小期限(参见其他注意事项2)。|3.以下患者应慎重给药|(1) 高度肾功能不全患者(由于持续保持较高血药浓度,应减少给药剂量或间隔服药)(参见药代动力学)。|(2) 有癫痫等痉挛性疾病或这类病史的患者。",
+      "extra_relative_to_silver": [
+        {
+          "start": 115,
+          "end": 124,
+          "label": "POP",
+          "text": "高度肾功能不全患者"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 117,
+          "end": 124,
+          "label": "POP",
+          "text": "肾功能不全患者"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:55046:dosage:360",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms56685/",
+      "text": "通常有效剂量在每日2片-6片之间(以马来酸氟伏沙明计100mg~300mg)。应逐渐增量直至达到有效剂量。成人每日最大剂量为6片(以马来酸氟伏沙明计300mg)。剂量不超过2片(以马来酸氟伏沙明计100mg)者,最好在睡前一次服完。若每日剂量超过3片(以马来酸氟伏沙明计150mg),可分2-3次服。8岁以上儿童和青少年每日最大剂量为4片(以马来酸氟伏沙明计200mg)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 9,
+          "end": 11,
+          "label": "DOSE",
+          "text": "2片"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:45796:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms47435/",
+      "text": "本品供静脉滴注。1. 肾功能正常者。成人:轻度感染一日0.1g(以西索米星计);重度感染一日0.15g,分2-3次给药。小儿:按体重一日2-3mg/kg,分2-3次给药。有条件时,进行血药浓度监测,疗程均不能超过7-10日。2. 肾功能减退者。肾功能减退患者应用本品时,应根据肾功能调整剂量。有条件者应同时监测血药浓度,以调整剂量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 106,
+          "end": 111,
+          "label": "DURATION",
+          "text": "7-10日"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:14351:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms14371/",
+      "text": "对于怀孕妇女?没有足够的控制良好的研究?虽然少数妇女在妊娠的中-末期使用柔红霉素产下正常的婴儿。但是有实验数据表明柔红霉素对胎儿有伤害。一般来讲?建议对于怀孕和哺乳期的病人不要使用柔红霉素;对于必须使用柔红霉素治疗的育龄妇女?应评估其对胎儿的潜在危险并告知病人在治疗期间避免怀孕。如其它抗癌药物一样?柔红霉素对动物有致畸、致突变和致癌作用。因具有致突变作用?柔红霉素能诱发人体精子染色体的损伤?因此?",
+      "extra_relative_to_silver": [
+        {
+          "start": 80,
+          "end": 86,
+          "label": "POP",
+          "text": "哺乳期的病人"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 80,
+          "end": 84,
+          "label": "POP",
+          "text": "哺乳期的"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:42385:dosage:186",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms44024/",
+      "text": "对近期大量服用利尿剂,处于低钠/低血容量,而血压正常或偏低的患者,初始剂量宜用6.25mg每日3次,以后通过测试逐步增加至常用量. 2. 小儿常用量降压与治疗心力衰竭,均开始按体重0.3mg/kg,每日2次,必要时,每隔8~24小时增加0.3mg/kg,求得最低有效量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 39,
+          "end": 45,
+          "label": "DOSE",
+          "text": "6.25mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:7585:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms7585/",
+      "text": "外用滴鼻。一次2-3滴,一日3-4次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 4,
+          "label": "ROUTE",
+          "text": "外用滴鼻"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "外用"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "label": "ROUTE",
+          "text": "滴鼻"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:36423:warnings:181",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms38062/",
+      "text": "本品应在医嘱下使用,有明显反应者可对症处理。5? 警惕极少数患者发生过敏反应的可能性,如发生反应立即停药并采取相应措施。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 43,
+          "end": 47,
+          "label": "COND",
+          "text": "如发生反"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:70223:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms71862/",
+      "text": "12岁以下小孩,不建议使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 7,
+          "label": "POP",
+          "text": "12岁以下小孩"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24760:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms108824/",
+      "text": "1.推荐用量: (1)老年晚期癌症病人的姑息性化疗:按体表面积一次皮下植入0.2g/m2,每10天一次,连用两次后休息10天为一疗程或遵医嘱。 (2)联合化疗:每次按体表面积0.5g/m2植药,每三周重复,二至四次为一疗程或遵医嘱。 (3)体表肿瘤或手术中植药:一次0.2~0.5g/m2或遵医嘱。 2.用法:皮下给药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 33,
+          "end": 37,
+          "label": "ROUTE",
+          "text": "皮下植入"
+        },
+        {
+          "start": 155,
+          "end": 159,
+          "label": "ROUTE",
+          "text": "皮下给药"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62955:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64594/",
+      "text": "溴隐亭应在用餐中服用。A内分泌学适应症月经不调及女性不孕症1.25mg(半片)/次,每天2-3次,如果效果不显著,可逐渐增至2.5mg(1片)/次,每天2-3次。持续治疗至月经周期恢复正常以及/或恢复排卵。如有需要,可连续治疗几个月经周期以防止复发。经前期症状月经周期第十四天开始每天用1.25mg(半片),然后每天增加1.25mg(半片)直至2.5mg(1片)/次,每天二次,并连续服用至月经来潮。",
+      "extra_relative_to_silver": [
+        {
+          "start": 113,
+          "end": 116,
+          "label": "DURATION",
+          "text": "几个月"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:72578:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms74217/",
+      "text": "1.酸中毒,高血氯,肾功能不全者慎用。|2.急性缺血性脑血管病患者慎用。|3.使用本品期间,如出现任何不良事件和(或)不良反应,请咨询医生。|4.同时使用其他药品,请告知医生。|5.请放置于儿童不能够触及的地方。",
+      "extra_relative_to_silver": [
+        {
+          "start": 46,
+          "end": 63,
+          "label": "COND",
+          "text": "如出现任何不良事件和(或)不良反应"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 46,
+          "end": 56,
+          "label": "COND",
+          "text": "如出现任何不良事件和"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:46156:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms47795/",
+      "text": "口服,成人,一日3~4次,一次5片,餐前1小时或睡前空腹服用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:63313:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64952/",
+      "text": "1.成人 0.03%和0.1%他克莫司软膏 在患处皮肤涂上一薄层本品,轻轻擦匀,并完全覆盖,一天两次,持续至特应性皮炎症状和体 征消失后一周。封包疗法可能会促进全身性吸收,其安全性未进行过评价。本品不应采用封包 敷料外用。 2.儿童 0.03%他克莫司软膏 在患处皮肤涂上一薄层本品,轻轻擦匀,并完全覆盖,一天两次,持续至特应性皮炎症状和体 征消失后一周。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 108,
+          "end": 110,
+          "label": "ROUTE",
+          "text": "外用"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:46791:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms48430/",
+      "text": "1、阴道感染:每次2粒(200mg),每天3次,连续口服7天。饭后服用。建议夫妻同时服用。 2、泌尿系统感染:成人:6-12粒(600mg-1200mg)/天,平均连续服用1-2周(根据感染的程度和性质而定)。儿童:10-20mg/kg/天;分2次口服,平均连续使用1-2周(根据感染的程度和性质可适当延长)。 3、消化道阿米巴病:成人:每次4粒(400mg),每天3次;连续口服10天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 28,
+          "end": 30,
+          "label": "DURATION",
+          "text": "7天"
+        },
+        {
+          "start": 190,
+          "end": 193,
+          "label": "DURATION",
+          "text": "10天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:81424:dosage:178",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms19077/",
+      "text": "5. 尽量深吸气,同时用力按压气雾器的基底部,这样就释放一喷,屏住呼吸数秒,然后将气雾器喷嘴从口中取出,缓慢呼气。接着重复进行第二揿吸入过程。6. 重新盖上保护盖。容器内部有压力,请勿用暴力打开容器或将其暴露于50°C以上温度。由于容器不透明,所以不能看到药物是否用完,但振摇液体可显示容器内是否有残存液体。喷嘴应一直保持清洁并可用温水清洗。如用肥皂或清洁剂,喷嘴应用清水彻底冲洗干净。",
+      "extra_relative_to_silver": [
+        {
+          "start": 171,
+          "end": 179,
+          "label": "COND",
+          "text": "如用肥皂或清洁剂"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62656:dosage:327",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64295/",
+      "text": "|6.受药者平躺下,将给药器末端插入阴道底,慢慢推动推进器,将药物全部打入到阴道中。用完后,将推进器拔出给药器管,并将两个部分都用温肥皂水清洗。请勿用清洁剂。然后用清水漂洗干净。请不要将给药器置于热水或开水中。如忘记用药,如果不是在下次用药的那天,则应立即补上。反之,则应跳过本次所忘记的药,继续照常使用。在同一天绝对不能用药两次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 159,
+          "end": 161,
+          "label": "MODAL",
+          "text": "不能"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:36701:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms38340/",
+      "text": "每次1瓶,每2日次,如有沉淀,摇匀后饮用。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 5,
+          "end": 9,
+          "label": "FREQ",
+          "text": "每2日次"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:20195:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms104259/",
+      "text": "1. 动物研究结果表明四环素类药物可通过胎盘,可在胎儿组织中发现而对胎儿的发育产生毒性作用(通常与骨骼发育的延迟有关)。在动物怀孕早期接受治疗可出现胚胎中毒的迹象。|2. 盐酸米诺环素,和其它四环素类抗生素一样,可通过胎盘,孕妇服用后可引致胎儿损害。如果在怀孕期间服用盐酸米诺环素或在服药期间怀孕,应告知患者药物对胎儿的潜在危险。|3. 牙齿发育期间(孕后期)使用四环素类可引起牙齿的永久变色。",
+      "extra_relative_to_silver": [
+        {
+          "start": 132,
+          "end": 148,
+          "label": "COND",
+          "text": "服用盐酸米诺环素或在服药期间怀孕"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:92713:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms30366/",
+      "text": "外用,涂擦患处;一日3~5次,10日一疗程。",
+      "extra_relative_to_silver": [
+        {
+          "start": 15,
+          "end": 18,
+          "label": "DURATION",
+          "text": "10日"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:14475:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms14495/",
+      "text": "米诺地尔溶液对妊娠的作用未知。妊娠期和泌乳期妇女应慎用本品。",
+      "extra_relative_to_silver": [
+        {
+          "start": 19,
+          "end": 24,
+          "label": "POP",
+          "text": "泌乳期妇女"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:77418:warnings:194",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms79057/",
+      "text": "局限性肠炎或抗菌药物相关性结肠炎(头孢菌素很少产生伪膜性肠炎)者以及肾功能减退者应慎用本品。\n3.对诊断的干扰:应用本品时可出现直接Coombs试验阳性反应和尿糖假阳性反应(硫酸铜法);少数患者的碱性磷酸酶?血清丙氨酸氨基转移酶和门冬氨酸氨基转移酶皆可升高。\n4.当每天口服剂量超过4g(无水头孢氨苄)时,应考虑改用注射用头孢菌素类药物。\n5.头孢氨苄主要经肾排出,肾功能减退患者应用本品须减量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 132,
+          "end": 143,
+          "label": "COND",
+          "text": "当每天口服剂量超过4g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70220:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms71859/",
+      "text": "口服。 1.成人(包括老年人)及体重大于或等于30公斤的儿童常用量每次375~750mg,每天服用2次; 2.儿童:体重小于30公斤者,每日按体重50mg/kg,分2次服用。 3.无论成人或儿童,疗程一般为5~14天,必要时可延长,任何由溶血性链球菌所引起的感染,疗程最少10天、以防止急性风湿热或肾小球肾炎之发生。",
+      "extra_relative_to_silver": [
+        {
+          "start": 136,
+          "end": 139,
+          "label": "DURATION",
+          "text": "10天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:36896:warnings:183",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms38535/",
+      "text": "(穿刺方法:用消毒钝头粗针平刺直人2公分。)\n3.若病人并发有神志不清、牙关紧闭、颈项强直、呼吸困难及心力衰竭等中毒症状者,即为危急重症。应迅速送医院密切观察。并将奉品每次内服剂量 。\n增加10-20片及适当缩短服药间隔时间。必要时可配合针灸治疗及其它对症疗法。不能口服药者,可行鼻饲法给药。\n4.如伤口因感染发生溃烂时,应配合外科治疗。",
+      "extra_relative_to_silver": [
+        {
+          "start": 133,
+          "end": 135,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6514:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms6514/",
+      "text": "将药片放在一杯冷水中,全部溶解后立即服用。成人及50kg以上的儿童(15岁以上)一次l~2片,4小时后再次服用,每日最大剂量为6片。儿童:每日最大量为60mg/kg,一般剂量为25~30kg(约8-10岁)儿童每次1片,6小时后可再次服用,每日最多5片;",
+      "extra_relative_to_silver": [
+        {
+          "start": 88,
+          "end": 95,
+          "label": "DOSE",
+          "text": "25~30kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62925:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64564/",
+      "text": "局部注射,其用量以盐酸普鲁卡因计,按用途分别如下:浸润麻醉和封闭疗法:注射范围较大的一般用0.25%-0.5%溶液,注射范围较小的用1%溶液,每毫升药液中一般加入肾上腺素量为0.002~0.004mg,总量不得超过0.5mg(10支),盐酸普鲁卡因的每次用量不得过1g(25支)。阻滞麻醉:1%-2%溶液,每次用量不得超过1g(25支)。成人处方限量:一次量以盐酸普鲁卡因计不得超过1g(25支)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 132,
+          "end": 134,
+          "label": "DOSE",
+          "text": "1g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:37047:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms38686/",
+      "text": "1.本品必须在对癌症化学治疗有经验的专科医师的特别观察下使用,对可能出现的并发症必须具有明确的诊断和适当处理的设施与条件。 |2.由于可能发生严重的骨髓抑制,出现中性粒细胞减少,可导致患者感染甚至死亡,因此,治疗期间要监测外周血常规,并密切观察患者有无感染、出血倾向的临床症状,如有异常作减药、停药等适当处理。",
+      "extra_relative_to_silver": [
+        {
+          "start": 139,
+          "end": 146,
+          "label": "COND",
+          "text": "如有异常作减药"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:43369:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms45008/",
+      "text": "过敏体质禁用;严重心、肾功能不全者禁用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 7,
+          "end": 17,
+          "label": "POP",
+          "text": "严重心、肾功能不全者"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 11,
+          "end": 17,
+          "label": "POP",
+          "text": "肾功能不全者"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:74466:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms76105/",
+      "text": "1.忌食生冷、油腻食物。\n2.不宜在服药期间同时服用温补性中药。\n3.经期慎用,哺乳期妇女禁用,儿童、年老体弱者应在医师指导下服用。\n4.高血压、心脏病、肝病、糖尿病、肾病等慢性病严重者应在医师指导下服用。\n5.服药3天症状无缓解,应去医院就诊。\n6.对散痛舒胶囊过敏者禁用,过敏体质者者慎用。\n7.散痛舒胶囊性状发生改变时禁止使用。\n8.儿童必须在成人监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 138,
+          "end": 144,
+          "label": "POP",
+          "text": "过敏体质者者"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 138,
+          "end": 143,
+          "label": "POP",
+          "text": "过敏体质者"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:45657:warnings:555",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms47296/",
+      "text": "肌肉注射后尿中香草杏仁酸最初排出增加40%,第二天减少,长期给药排出锐减。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 4,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:80963:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms18616/",
+      "text": "1.及肾阳虚者忌服。 2.服药期间若恿感冒应暂停服,痊愈后可继续服用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 17,
+          "end": 21,
+          "label": "COND",
+          "text": "若恿感冒"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 17,
+          "end": 25,
+          "label": "COND",
+          "text": "若恿感冒应暂停服"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:24278:warnings:199",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms108342/",
+      "text": "严重高血压应控制在180/110mmHg以下才能应用,若舒张压偏高应使用5%葡萄糖溶液作稀释液,而不用0.9%氯化钠注射液。糖尿病患者则应用0.9%氯化钠注射液作稀释液,而不用5%葡萄糖溶液。\n5.两个疗程之间应间隔5~7天。\n6.使用时应检查药液有无浑浊,沉淀现象,若有上述现象不得使用。\n7.当药品性状发生改变时禁止使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 27,
+          "end": 47,
+          "label": "COND",
+          "text": "若舒张压偏高应使用5%葡萄糖溶液作稀释液"
+        },
+        {
+          "start": 134,
+          "end": 140,
+          "label": "COND",
+          "text": "若有上述现象"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 27,
+          "end": 33,
+          "label": "COND",
+          "text": "若舒张压偏高"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:56026:dosage:202",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms57665/",
+      "text": "(6)滴虫病,一次0.2g,一日4次,疗程7日;可同时用栓剂,每晚0.5g置入阴道内,连用7~10日。 \n(7)厌氧菌感染,口服每日0.6~1.2g,分3次服,7~10日为一疗程。 \n2.小儿常用量: \n(1)阿米巴病,每日按体重35~50mg/kg,分3次口服,10日为一疗程。 \n(2)贾第虫病,每日按体重15~25mg/kg,分3次口服,连服10日;",
+      "extra_relative_to_silver": [
+        {
+          "start": 66,
+          "end": 74,
+          "label": "DOSE",
+          "text": "0.6~1.2g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:42573:dosage:1186",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms44212/",
+      "text": "然而,当出现纤维蛋白环时,应再给予50至100 AxaIU/kg的剂量。15. 与溶栓剂联用或同时与缂皮冠状动脉介入治疗(PCI)联用,治疗急性S段抬高型心肌梗死:在初始静脉注射给予3000 AxaIU后的15分钟内皮下给药100 AxaIU/kg,随后每隔12小时皮下注射一次100 AxaIU/kg(最初两次皮下注射剂量最大为10000AxaIU)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 156,
+          "end": 160,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:10637:warnings:200",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms10657/",
+      "text": "6.容器如有破裂或液体出现混浊应丢弃不用,插入输液器前进针处应消毒。\n7.本品一旦封口开启,应在4小时内使用,任何未用完之药液均不可再用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 4,
+          "end": 15,
+          "label": "COND",
+          "text": "如有破裂或液体出现混浊"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 4,
+          "end": 20,
+          "label": "COND",
+          "text": "如有破裂或液体出现混浊应丢弃不用"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:71410:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms73049/",
+      "text": "外用。不同皮肤病选用不同浓度的制剂: 1? 治疗脂溢性皮炎和银屑病,采用 2~10%浓度,每日外涂1~2次。对于较厚的痂皮,涂药后可封包过夜。2? 治疗浅部真菌病,采用3~6%浓度。对甲癣可用15%浓度,每日外涂1~2次。3? 治疗疣,采用5~15%浓度,用药前将病变部位清洁,并浸在热水中5分钟,组织松软后用刀片削除其上较厚角层,将药涂于皮损上,周围邻近正常皮肤涂一薄层凡士林保护,每日1~2次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 104,
+          "end": 106,
+          "label": "ROUTE",
+          "text": "外涂"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:5622:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms5622/",
+      "text": "1. 下列情况应谨慎用药:肾功能不全或曾有此病史的患者、肝功能不全患者、消化道溃疡或曾有此病史患者慎用。2. 在服用本药时,要明确了解类风湿关节炎的治疗方法,在使用同时要注意患者的病情和出现的副作用。3. 由于本品不具有抗炎镇痛作用,所以要同时使用抗炎镇痛药。在连续服用本药6个月仍没有效果时,要停止服用。4. 本品用于发病比较早期的类风湿关节炎患者疗效较好。",
+      "extra_relative_to_silver": [
+        {
+          "start": 137,
+          "end": 140,
+          "label": "DURATION",
+          "text": "6个月"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6479:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms6479/",
+      "text": "口服,儿童,一次1袋,一天2-3次,必须在成人监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:50371:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms52010/",
+      "text": "1.静脉滴注。在疗程中宜定期测定患者的血峰、谷浓度、并按此调整剂量。处理严重感染时宜给予首次冲击量,以保证药物在组织和体液中迅速达到有效浓度,剂量应按标准体重(去除过多脂肪)计算。 2.本品可股内注射或静肪注射,7~10天为一疗程: (1)肾功能正常的病人用药量按体重一日2~3mg/kg,分2~4次给药,严重感染病人按体重日4~5mg/kg,临床症状改善后应降至每日3mg/kg。",
+      "extra_relative_to_silver": [
+        {
+          "start": 101,
+          "end": 105,
+          "label": "ROUTE",
+          "text": "静肪注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:77745:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms79384/",
+      "text": "对于有或无癫痫发作或癫痫病史的患者。包括本品在内的抗癫痫药物应逐渐停药以使发作频率增加的可能性减至最低。在临床试验中,成人癫痫患者每周减量50-100mg/日。预防偏头疼剂量达100mg/日时,成人每周减量25-50mg/日。在儿童临床试验中,本品应在2-8周内逐渐停药。临床上如需快速停药,建议进行适当监测。原形托吡酯及其代谢产物的主要排泄途径为经肾脏清除。",
+      "extra_relative_to_silver": [
+        {
+          "start": 139,
+          "end": 143,
+          "label": "COND",
+          "text": "如需快速"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 61,
+          "end": 65,
+          "label": "POP",
+          "text": "癫痫患者"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:93204:warnings:187",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms30857/",
+      "text": "|4.对这些患者用本药要谨慎。|5.肝功能衰竭患者甲磺酸伊马替尼的量可能会增加,有肝功损害者慎用本药。|6.有关本药安全性和有效性的长期临床资料尚有限。临床前研究表明,甲磺酸伊马替尼不易通过血脑屏障。|7.尚未在人体进行过研究。甲磺酸伊马替尼治疗第1个月宜每周查1次全血象,第2个月每2周查1次,以后则视需要而定(如每2-3个月查1次)。|8.若发生严重中性粒细胞或血小板减少,应调整剂量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 41,
+          "end": 46,
+          "label": "POP",
+          "text": "肝功损害者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:35412:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms37051/",
+      "text": "1. 本药在有关组织和阴道内均不被吸收。2. 如其他类似药物一样,孕妇只有在极为需要的情况下,在医生的指导和观察下方可使用。3. 长期用药有可能造成过敏,如有类似问题发生暂时停药,并进行一定的治疗。4. 置于儿童触及不到之处。",
+      "extra_relative_to_silver": [
+        {
+          "start": 77,
+          "end": 85,
+          "label": "COND",
+          "text": "如有类似问题发生"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:105396:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms91073/",
+      "text": "1、用药前需做过敏试验,皮试划痕法系用0.03%溶液1滴,滴于前臂屈面皮肤上,用针在其上刺扎一下(单刺)或多下(多刺),至少量出血程度。皮内注射法系用0.03mg/ml溶液0.03~0.05ml皮内注射。均观察20分钟,单刺者局部红晕直径10mm以上或丘疹直径>7mm以上,多刺和皮内注射者红晕直径15mm以上或丘疹直径10mm以上为阳性。皮试阳性者禁用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 97,
+          "end": 101,
+          "label": "ROUTE",
+          "text": "皮内注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:63313:dosage:179",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64952/",
+      "text": "封包疗法可能会促进全身性吸收,其安全性未进行过评价。本品不应采用封 包敷料外用。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 37,
+          "end": 39,
+          "label": "ROUTE",
+          "text": "外用"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:36408:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms38047/",
+      "text": "口服,三岁以下小儿一次半分袋,一日2次;三岁至六岁一次1袋,一日2次;七岁至十二岁一次1袋,一日3次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 11,
+          "end": 14,
+          "label": "DOSE",
+          "text": "半分袋"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:78003:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms79642/",
+      "text": "替加环素的推荐给药方案为首剂100mg,然后,每12小时50mg。替加环素的静脉输注(IV)时间应该每12小时给药一次,每次约30~60min。本品治疗复杂性皮肤软组织感染或复杂性腹腔内感染的推荐疗程为5~14天。治疗疗程应该根据感染的严重程度及部位、患者的临床和细菌学进展情况而定。本品无需根据年龄、性别或种族调整剂量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 63,
+          "end": 71,
+          "label": "DOSE",
+          "text": "30~60min"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:17383:warnings:545",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms101447/",
+      "text": "这种治疗需持续到最后一次稀便结束后12小时,中途不得更改剂量,本药有导致麻 痹性肠梗阻的危险。故所有患者以此剂量用药一方面不得少于12小时,但也不得连续使用超过48小时。\n(3)除抗腹泻治疗外,当腹泻合并严重的中性粒细胞减少症(粒细胞计数<500/mm3)时,应用广谱抗菌素预防性治疗。\n(4)除抗腹泻治疗外,当出现以下症状时应住院治疗腹泻:\n(5)腹泻同时伴有发热;\n(6)严重腹泻(需静脉补液);",
+      "extra_relative_to_silver": [
+        {
+          "start": 155,
+          "end": 163,
+          "label": "COND",
+          "text": "当出现以下症状时"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 155,
+          "end": 171,
+          "label": "COND",
+          "text": "当出现以下症状时应住院治疗腹泻:"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:46609:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms48248/",
+      "text": "老年人的心、肾潜在代偿功能减退,应适当减少用量和减慢静脉注射速度。",
+      "extra_relative_to_silver": [
+        {
+          "start": 26,
+          "end": 30,
+          "label": "ROUTE",
+          "text": "静脉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:113849:dosage:185",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms99546/",
+      "text": "(4) 口腔念珠菌病:剂量100mg,一日一次,15日,像一些免疫缺陷病人如白血病,爱滋病或器官移植病人,伊曲康唑的口服生物利用度可能会降低,因此剂量可加倍 。 \n(5) 真菌性角膜炎:剂量200mg,一日一次,疗程21日 。\n(6) 甲真菌病:\n1)冲击治疗:每次200mg,每天二次,连用一周为一个冲击疗程。对于指甲感染,推荐采用两个冲击疗程,每个疗程间隔3周;",
+      "extra_relative_to_silver": [
+        {
+          "start": 146,
+          "end": 148,
+          "label": "DURATION",
+          "text": "一周"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 58,
+          "end": 60,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:63193:dosage:360",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64832/",
+      "text": "3~12岁的儿科患者:开始剂量应该为10~15mg/kg/d,每日3次,在大约3天达到有效剂量。在5岁以上的患者加巴喷丁的有效剂量为25~35mg/kg/d,每日三次。3~4岁的儿科患者的有效剂量是40mg/kg/d,每日三次。如有必要,剂量可增为50mg/kg/d。长期临床研究表明剂量增加到50mg/kg/d耐受性良好。两次服药之间的间隔时间最长不能超过12小时。",
+      "extra_relative_to_silver": [
+        {
+          "start": 18,
+          "end": 28,
+          "label": "DOSE",
+          "text": "10~15mg/kg"
+        },
+        {
+          "start": 124,
+          "end": 131,
+          "label": "DOSE",
+          "text": "50mg/kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:22657:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms106721/",
+      "text": "1.静脉推注,一次25~50mg加10%葡萄糖注射液20ml,于5~10分钟内缓慢推注,如降压效果不理想可于15分钟后重复一次,直至产生理想的降压效果。总剂量不应超过200mg,一般推注后5分钟内出现最大作用,约维持6小时。",
+      "extra_relative_to_silver": [
+        {
+          "start": 9,
+          "end": 16,
+          "label": "DOSE",
+          "text": "25~50mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:68702:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms70341/",
+      "text": "1.为避免药物经鼻粘膜吸收,滴眼后应压迫泪囊部2~3分钟。2.如出现口干、颜面潮红等阿托品样毒性反应应即停用,必要时予拟胆碱类药物解毒。3.出现眼压升高及过敏症状时应停用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 31,
+          "end": 50,
+          "label": "COND",
+          "text": "如出现口干、颜面潮红等阿托品样毒性反应"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:78003:warnings:177",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms79642/",
+      "text": "(见[孕妇及哺乳期妇女用药])在牙齿形成期间(妊娠后半期、婴儿期以及8岁以下儿童期)使用本品可导致牙齿永久性褪色(黄色-灰色-棕色)。大鼠本品研究结果显示大鼠应用本品后出现骨骼变色。牙齿形成期间替加环素可能与牙齿永久变色有关,因此,此时不可使用本品,除非其它药物无效或禁忌使用。几乎所有抗菌药物使用过程中均有伪膜性结肠炎报道,严重程度从轻度到危及生命。",
+      "extra_relative_to_silver": [
+        {
+          "start": 135,
+          "end": 138,
+          "label": "MODAL",
+          "text": "忌使用"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:39448:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms41087/",
+      "text": "1.本品与支气管扩张剂、类固醇、抗组织胺类药物不同,对已发生的发作及症状不能迅速减轻,必须对患者充分说明。\n2.应用本品过程中,若出现支气管哮喘大发作应给予支气管扩张剂或类固醇药物。\n3.长期应用类固醇疗法的患者改用本品时,类固醇减量过程应密切观察,缓慢进行。\n4.应用本品而减少类固醇维持量的患者,停用本品时,可能引起原疾病的复发。\n5.使用本品无效的患者不可长期继续使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 64,
+          "end": 90,
+          "label": "COND",
+          "text": "若出现支气管哮喘大发作应给予支气管扩张剂或类固醇药物"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 64,
+          "end": 75,
+          "label": "COND",
+          "text": "若出现支气管哮喘大发作"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:21333:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms105397/",
+      "text": "1.在上臂、大腿、臀部及腹部皮下注射,注射部位需轮流交替,同样的注射部位每月不能重复;注意不要损伤血管,不要按摩注射部位。|2.通常1天2次注射,早晨给予一天总剂量的2/3,晚上给予一天总剂量的1/3,每次注射剂量不得超过50iu。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 111,
+          "end": 115,
+          "label": "DOSE",
+          "text": "50iu"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:3324:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms3324/",
+      "text": "1.忌生冷、油腻食物。\n2.孕妇慎用。儿童、经期及哺乳期妇女、年老休弱者应在医师指导下服用。\n3.心脏病、肝病、糖尿病、肾病等慢性病严重者应在医师指导下服用。\n4.3天症状无缓解,应去医院就诊。\n5.对本品过敏者禁用,过敏休质者慎用。\n6.本品性状发生改变时禁止使用。\n7.儿童必须在成人监护下使用。\n8.请将本品放在儿童不能接触的地方。\n9.如正在使用其他药品,使用本品前请咨询医师或药师。",
+      "extra_relative_to_silver": [
+        {
+          "start": 31,
+          "end": 36,
+          "label": "POP",
+          "text": "年老休弱者"
+        },
+        {
+          "start": 109,
+          "end": 114,
+          "label": "POP",
+          "text": "过敏休质者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:50179:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms51818/",
+      "text": "1.参照用量用法。 2.国外在108例2-17岁接受催吐性化疗或全身麻醉手术患儿中进行了4项开放非对照药代动力学研究,静脉注射甲磺酸多拉司琼注射液0.6.1.2.1.8和2.4mg/kg,口服剂量0.6.1.2和1.8mg/kg。所有患儿对甲磺酸多拉司琼注射液有很好的耐受性,接受肿瘤化疗患儿的效果与成人一致。没有用于儿童术后恶心和呕吐的有效性研究资料。 尚无2岁以下患儿使用本品的经验。",
+      "extra_relative_to_silver": [
+        {
+          "start": 59,
+          "end": 63,
+          "label": "ROUTE",
+          "text": "静脉注射"
+        },
+        {
+          "start": 180,
+          "end": 186,
+          "label": "POP",
+          "text": "2岁以下患儿"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:61186:warnings:469",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms62825/",
+      "text": "|8.老年人、衰弱和营养不良的病人应慎用本品,注意选择合适的初始剂量和维持剂量,以免发生低血糖。 |9.与某些经肾小管排泄的药同时服用时,可干扰和影响二甲双胍的分布,应引起注意。 |10.在进行血管造影等检查时,可能会导致急性肾功能改变,需暂停服用本品48小时,待肾功能检查显示正常后,重新使用。 |11.手术期间(饮食与液体摄入不受限制的小手术除外),应暂停服药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 126,
+          "end": 130,
+          "label": "DURATION",
+          "text": "48小时"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:46791:dosage:194",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms48430/",
+      "text": "儿童:每次10mg/kg/次;每天2次,连续服用10天。 4、消化道贾第虫病:成人:每次4粒(400mg),每天2-3次;连续口服7天。儿童:每次15mg/kg/次;每天2次,连续服用10天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 65,
+          "end": 67,
+          "label": "DURATION",
+          "text": "7天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:104916:warnings:197",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms90593/",
+      "text": "类药物)无效的难治型焦虑患者,本药可能也难以产生疗效。当1天用药剂量达60mg仍未见明显疗效时,应及时与医师联系,不得随意长期应用。\n(2) 本药用于伴有严重焦虑症状的病人,难以产生疗效时,应慎重观察症状。\n(3) 本药与苯二氮?类药物无交叉依赖性,若立即将苯二氮?类药物换为本药时,有可能出现苯二氮?类药物的戒断现象,加重症状,故在需要停用苯二氮?类药物时,须缓慢减量,充分观察。",
+      "extra_relative_to_silver": [
+        {
+          "start": 125,
+          "end": 141,
+          "label": "COND",
+          "text": "若立即将苯二氮?类药物换为本药时"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 125,
+          "end": 132,
+          "label": "COND",
+          "text": "若立即将苯二氮"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:18271:dosage:552",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms102335/",
+      "text": "|(2)小儿常用量 随个体而异,一次给药总量不得超过4.0~4.5mg/kg,常用0.25%~0.5%溶液,特殊情况才用1.0%溶液。 |2.抗心律失常: |(1)常用量:| 1静脉注射1~1.5mg/kg体重(一般用50~100mg)作首次负荷量静注2~3分钟,必要时每5分钟后重复静脉注射1~2次,但1小时之内的总量不得超过300mg。",
+      "extra_relative_to_silver": [
+        {
+          "start": 26,
+          "end": 38,
+          "label": "DOSE",
+          "text": "4.0~4.5mg/kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:46566:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms48205/",
+      "text": "老年患者口服本品以治疗缺铁性贫血,必要时可适当增加剂量,因为胃液分泌减少,胃酸缺乏,铁自肠黏膜吸收减少。治疗一月仍无效者,宜改用注射铁剂。",
+      "extra_relative_to_silver": [
+        {
+          "start": 4,
+          "end": 6,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:68922:storage:0",
+      "field": "storage",
+      "source_url": "https://www.yaozs.com/sms70561/",
+      "text": "置阴凉干燥处,禁止阳光直射。",
+      "extra_relative_to_silver": [
+        {
+          "start": 7,
+          "end": 9,
+          "label": "MODAL",
+          "text": "禁止"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:43852:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms45491/",
+      "text": "静脉滴注,每次滴注时间不少于60分钟。 \n1. 社区获得性肺炎:成人用量为每次0.5g,每日一次,至少连续用药2天。继之可改为口服阿奇霉素口服制剂0.5g/天。7~10天为一个疗程,转为口服治疗时间应由医生根据临床治疗反应确定。 \n2. 盆腔炎:成人用量为每次0..g,每日一次,用药1天或2天后,可改为口服0.25g/天,7天为一个疗程,转为口服治疗时间应由医生根据临床治疗反应确定。",
+      "extra_relative_to_silver": [
+        {
+          "start": 130,
+          "end": 134,
+          "label": "DOSE",
+          "text": "0..g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:96889:warnings:157",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms82522/",
+      "text": "为判断疗效,应在治疗前采用新式的X-射线对比成像仪和/或回声深度记录仪检查结石的大小,并在治疗开始后定期检查,如每6个月1次。 |4.对按推荐剂量治疗半年后结石大小未减小的患者,建议检查结石形成指数。如果胆汁的指数超过1.0表明无法达到理想效果,应终止治疗。 |5.在X-射线检查胆结石消失后应继续治疗3或4个月。中断治疗3或4周会导致胆汁回复到过饱和状态,使总治疗时间延长。",
+      "extra_relative_to_silver": [
+        {
+          "start": 56,
+          "end": 62,
+          "label": "FREQ",
+          "text": "每6个月1次"
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "label": "DURATION",
+          "text": "3或4个月"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70854:dosage:181",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms72493/",
+      "text": "如果3月后临床症状和体征以及生化参数(GH和IGF-1)尚未完全控制(GH>2.5ug/L)时,剂量应当增至30mg,每隔4周给药1次。如GH≤(smallerthanorequalto)2.5ug/L,则继续使用20mg治疗,每4周给药1次。如果使用20mg治疗3月后,GH的浓度持续低于1ug/L,IGF-1的浓度正常以及临床上肢端肥大症的可逆的症状和体征消失,本品的剂量可降至10mg。",
+      "extra_relative_to_silver": [
+        {
+          "start": 54,
+          "end": 58,
+          "label": "DOSE",
+          "text": "30mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:82858:dosage:182",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms20511/",
+      "text": "无医嘱不可改变本药的剂量,也不宜终止服药。如需停药时,应逐渐停用,不可突然中断。缺血性心脏病患者尤需特别注意。 3.慢性稳定性心力衰竭的治疗: 慢性稳定性心力衰竭患者,6周内无急性心力衰竭发作且近2周内基础治疗没有改变。在接受比索洛尔治疗前首先接受合适剂量的ACEI(或若ACEI不耐受可按受其它血管扩张药物治疗)、利尿剂及选择性使用强心甙类药物的治疗。",
+      "extra_relative_to_silver": [
+        {
+          "start": 135,
+          "end": 157,
+          "label": "COND",
+          "text": "若ACEI不耐受可按受其它血管扩张药物治疗)"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 135,
+          "end": 176,
+          "label": "COND",
+          "text": "若ACEI不耐受可按受其它血管扩张药物治疗)、利尿剂及选择性使用强心甙类药物的治疗"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:43409:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms45048/",
+      "text": "成人剂量口服:维持量,每日2~24g(无水考来烯胺,1/2~6袋),用于止痒为16g(无水考来烯胺,4袋),分3次于饭前服或与饮料拌匀服用。|小儿剂量口服:用于降血脂,初始剂量,每日4g(无水考来烯胺,1袋),分2次服用,维持剂量为每日2~24g(无水考来烯胺,1/2~6袋),分2次或多次服用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 139,
+          "end": 142,
+          "label": "FREQ",
+          "text": "分2次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:17383:warnings:187",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms101447/",
+      "text": "3.本品不能静脉推注,静脉滴注时间亦不得少于30分钟或超过90分钟。\n4.关于迟发性腹泻:患者必须了解,在使用本品24小时后及在下周期化疗前任何时间均有发生迟发性腹泻的危险。静脉滴注本品后发生首次稀便的中位时间是第5天,一旦发生应马上通知医生并立即开始适当的治疗。既往接受过腹部/盆腔放疗的患者基础白细胞升高及行为状态评分>2的患者,其腹泻的危险性增加。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 57,
+          "end": 61,
+          "label": "DURATION",
+          "text": "24小时"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:71347:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms72986/",
+      "text": "1、孕妇忌服。|2、一日用量不得超过16粒。|3、饮食宜清淡。|4、不宜在服药期间同时服用滋补性中成药。|5、有高血压、心脏病、肝病、糖尿病、肾病等慢性病严重者、孕妇或正在接受其他治疗的患者,均应在|医师指导下服用。|6、服药一天后症状未改善,并出现其他严重症状时应去医院就诊。|7、按照用法用量服用,小儿、年老体虚者应在医师指导下服用。 |8、药品性状发生改变时禁止使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 97,
+          "end": 105,
+          "label": "MODAL",
+          "text": "应在|医师指导下"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:32075:dosage:199",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms33714/",
+      "text": "口服剂量间静注剂量。眼科:单疱角膜炎应用0.05%滴眼液,每1―2小时滴眼一次,晚间加眼膏一次或单用眼膏每日4―6次,溃疡疗合,实质层浸润消失后,再减量为每天四次,维持用药两周以上,在用药期间必须合并应用抗菌素,防止细菌及真菌混合感染。",
+      "extra_relative_to_silver": [
+        {
+          "start": 5,
+          "end": 7,
+          "label": "ROUTE",
+          "text": "静注"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:85908:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms23561/",
+      "text": "直肠用药,塞于肛门内约2cm处,每晚一粒。儿童或体重50Kg以下患者及体质弱者药量酌减。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "直肠"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6473:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms6473/",
+      "text": "若夫妻双方有滴虫病,女方用本品治疗时,男方应同时口服甲硝唑片治疗,以防止交叉感染。",
+      "extra_relative_to_silver": [
+        {
+          "start": 24,
+          "end": 26,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:58887:dosage:175",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms60526/",
+      "text": "5. 通常选取在腹壁,大腿做诺和灵R的皮下注射,有时也用臀肌或三角肌做注射区域。 6. 从腹壁皮下给药比从其它注射部位给药吸收更快。 7. 将皮肤捏起注射会减少误作肌肉注射的危险。 8. 只有可溶性人胰岛素注射液可从静脉给药,而且必须由医务人员操作。",
+      "extra_relative_to_silver": [
+        {
+          "start": 47,
+          "end": 51,
+          "label": "ROUTE",
+          "text": "皮下给药"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 82,
+          "end": 86,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:64793:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms66432/",
+      "text": "1、青霉素过敏患者,对本品可能有过敏反应。|2、白细胞计数和分类、血红蛋白、血小板和尿常规等检查应在服药初6个月内每2周检查1次,以后每月1次。|3、肝功能检查应每6个月1次,以便早期发现中毒性肝病和胆汗潴留。|4、Wilson病患者初次应用本品时应在服药当天留24小时尿测尿酮,以后每3个月如法测定1次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 81,
+          "end": 87,
+          "label": "FREQ",
+          "text": "每6个月1次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:3636:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms3636/",
+      "text": "1.治疗胃溃疡、十二指肠溃疡、反流性食管炎:每日早晨吞服20mg(治疗十二指肠溃疡应于睡前服用,以减少空腹时十二指肠疼痛症状)。胃内食物充盈时,可减少吸收,故应餐前或空腹口服。本品治疗十二指肠溃疡疗程通常为2-4周,治疗胃溃疡及反流性食管炎疗程为4-8周。 |2.治疗卓-艾综合征:首次剂量为60mg,每晨1次,然后按不同病情调节日剂量为20~120mg,其疗程示临床情况而定。",
+      "extra_relative_to_silver": [
+        {
+          "start": 103,
+          "end": 107,
+          "label": "DURATION",
+          "text": "2-4周"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:71410:dosage:199",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms73049/",
+      "text": "4? 治疗鸡眼或胼胝,采用10~15%浓度,用药前将病变部位清洁,并浸在热水中15~30分钟,邻近正常皮肤涂凡士林保护,然后将药涂上,每日1次,直至病变去除。但在14日内不能超过5次用药。5? 25~60%软膏具有腐蚀作用,需在医师指导下用药,避免接触周围正常皮肤。",
+      "extra_relative_to_silver": [
+        {
+          "start": 112,
+          "end": 119,
+          "label": "MODAL",
+          "text": "需在医师指导下"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:68754:warnings:351",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms70393/",
+      "text": "|4、速发型过敏反应:在服用异丙托溴铵或硫酸沙丁胺醇后,可出现速发型过敏反应(较罕见),可表现为荨麻疹、血管性水肿、皮疹、支气管痉挛、过敏及口咽部水肿。|5、贮藏条件:本品的内容物在压力状态下贮藏。不能刺破。不要在接近热源或明火处使用或贮藏本品。暴露温度在120°F以上时会发生爆炸。不要将容器扔进火中或焚烧炉中。置于儿童接触不到的地方。",
+      "extra_relative_to_silver": [
+        {
+          "start": 159,
+          "end": 161,
+          "label": "POP",
+          "text": "儿童"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:748:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms748/",
+      "text": "肌内注射,用前加灭菌注射用水1ml溶解;或溶于250ml 0.9%氯化钠注射液静脉慢速单独滴注。一次1支,一日1~2次,15-30日为一疗程,或遵医嘱。",
+      "extra_relative_to_silver": [
+        {
+          "start": 44,
+          "end": 47,
+          "label": "ROUTE",
+          "text": "独滴注"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:58887:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms60526/",
+      "text": "老年患者治疗的主要目的是消除症状和避免低血糖反应。通常选取在腹壁、大腿做诺和灵R的皮下注射,有时也用臀肌或三角肌做注射区域。在医生指导下,可做肌肉注射。",
+      "extra_relative_to_silver": [
+        {
+          "start": 41,
+          "end": 45,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        },
+        {
+          "start": 71,
+          "end": 75,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:36138:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms37777/",
+      "text": "1.症状性低血压: |症状性低血压在无并发症的高血压病人中很少见到。在接受捷赐瑞治疗的高血压病人中,如存在低血容量的情况,例如:利尿剂治疗、低盐饮食、透析、腹泻及呕吐时(参考副作用),症状性低血压更易发生。患有充血性心力衰竭的病人,无论是否伴有肾功能不全,都有曾发生症状性低血压的报道。严重心力衰竭患者证状性低血压发病机会更高。在使用大剂量利尿剂、低钠血症或肾功能不全时表现更明显。",
+      "extra_relative_to_silver": [
+        {
+          "start": 50,
+          "end": 60,
+          "label": "COND",
+          "text": "如存在低血容量的情况"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:2080:dosage:289",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms2080/",
+      "text": "4.对于肾功能不全患者,推荐的用量见下表:肌酐清除率( ml/min) 推荐用量 (1)40~90 一次3.375g,每6小时1次,一日总量12g/1.5g (2)20~40 一次2.25g ,每6小时1 次,一日总量8g /1.0g (3)<20 一次2.25g,每8小时1次,一日总量6g/0.75g (4)对于血液透析患者,一次最大剂量为2.25g,每8小时1次,",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 70,
+          "end": 73,
+          "label": "DOSE",
+          "text": "12g"
+        },
+        {
+          "start": 144,
+          "end": 146,
+          "label": "DOSE",
+          "text": "6g"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:42675:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms44314/",
+      "text": "1. 本品适用与2岁以上儿童,其中12岁以上儿童用法用量同成人。 2. 6―11岁儿童:片剂 一日一次 5mg/片口服。 3. 2―5岁儿童:常用量为一日一次2.5mg口服。 4. 2岁以下儿童:本品的安全性有待进一步验证。儿童用药的不良反应请详见(不良反应)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 57,
+          "end": 59,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 84,
+          "end": 86,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:65819:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms67458/",
+      "text": "1.使用本品不得超过1天,症状未缓解,请咨询医师或药师。\n2.严重心衰、心律失常、严重肺功能不全患者慎用。\n3.儿童、老年人、孕妇及哺乳期妇女应在医师指导下使用。\n4.如服用过量或出现严重不良反应,应立即就医。\n5.对本品过敏者禁用,过敏体质者慎用。\n6.本品性状发生改变时禁止使用。\n7.请将本品放在儿童不能接触的地方。\n8.儿童必须在成人监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 41,
+          "end": 50,
+          "label": "POP",
+          "text": "严重肺功能不全患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:58757:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms60396/",
+      "text": "1.肌注:每次2~4mg,每日2次。静脉滴注:每次4~8mg,用0.9%氯化钠注射液或葡萄糖注射液100ml稀释后静脉滴注,每日1~2次。 2.动脉注射:每次4mg,用10ml0.9%氯化钠注射液稀释后缓慢注射(2分钟)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 73,
+          "end": 76,
+          "label": "ROUTE",
+          "text": "脉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:14445:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms14465/",
+      "text": "大鼠和家兔口服50mg/Kg/日加替沙星未发现致畸作用。而大鼠口服150mg/Kg/日可导致胎鼠骨骼/颅面畸形或延迟骨化,前房肥大,体重减轻。围产期口服200mg/Kg/日,出现流产,胎鼠围产期死亡率增加。由于缺乏妊娠妇女使用加替沙星的研究资料,孕妇使用本品应咨询医生,权衡利弊后方可使用。加替沙星能在大鼠的乳汁中分泌,是否经人乳汁中分泌尚不清楚,哺乳期妇女应慎重。",
+      "extra_relative_to_silver": [
+        {
+          "start": 7,
+          "end": 14,
+          "label": "DOSE",
+          "text": "50mg/Kg"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "label": "DOSE",
+          "text": "200mg/Kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:44544:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms46183/",
+      "text": "1.按规定剂量使用康宁乐类固醇用量很小,不太可能对全身产生影响。|2.当然长期局部过量使用也会出现异常情况。如:乏力、头晕等,出现这些情况应该与医生联系。如果出现持续的局部刺激症状和过敏反应,应该立即停药并采取相应治疗。|3.患有结核病、消化道溃疡和糖尿病的病人若无医嘱不能使用皮质类固醇类药物。",
+      "extra_relative_to_silver": [
+        {
+          "start": 131,
+          "end": 135,
+          "label": "COND",
+          "text": "若无医嘱"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:81621:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms19274/",
+      "text": "1. 交叉过敏反应:对其他拟交感胺类药,如肾上腺素、异丙肾上腺素等过敏者,及对一种磺胺药呈过敏现象的患者对本品也可能过敏。2. 下列反应持续存在时应注意:头痛、焦虑不安、心动过速、眩晕、多汗。|3. 对呋噻米、砜类、噻嗪类利尿药、磺脲类、碳酸酐酶抑制剂呈现过敏的患者,对本品亦可过敏。|4. 本品短期内反复用药,作用可逐渐减弱产生快速耐受现象,故一日内用药不超过3次。|5. 运动员慎用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 10,
+          "end": 36,
+          "label": "POP",
+          "text": "对其他拟交感胺类药,如肾上腺素、异丙肾上腺素等过敏者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:105316:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms90993/",
+      "text": "诊断为早产并适用本品,最初用静脉滴注随后口服维持治疗,密切监测子宫收缩和副作用,以确定最佳用量。静脉滴注结束前30分钟开始口服治疗,最初24小时口服剂量为每2小时1片(10mg),此后每4-6小时1-2片(10-20mg),每日总剂量不超过12片(120mg)。每天常用维持剂量在80-120mg(8-12片)之间,平均分次给药。只要医生认为有必要延长妊娠时间,可继续口服用药。或遵医嘱。",
+      "extra_relative_to_silver": [
+        {
+          "start": 81,
+          "end": 83,
+          "label": "DOSE",
+          "text": "1片"
+        },
+        {
+          "start": 140,
+          "end": 148,
+          "label": "DOSE",
+          "text": "80-120mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:114229:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms99926/",
+      "text": "1.常用量:成人每次肌注5-10mg,小儿0.1-0.2mg/kg,每日1-2次。2.抗休克及有机磷中毒:静注,成人每次10-40mg,小儿每次0.3-2mg/kg。必要时每隔10-30分钟重复给药,也可增加剂量。病情好转后应逐渐延长给药间隔,至停药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 21,
+          "end": 33,
+          "label": "DOSE",
+          "text": "0.1-0.2mg/kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:8659:dosage:326",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms8659/",
+      "text": "|2.对需要加强治疗效果的患者,可以增加布地奈德气雾剂的剂量,因为与服用口服激素的治疗相比,前者的全身性副作用发生率较小。|3.非激素依赖的患者:一般在十天内达到治疗作用。对支气管分泌黏液过多的患者,开始时可同时给予一个短期(约2周)口服激素的治疗。|4.激素依赖的患者:在开始由口服激素改用布地奈德气雾剂时,患者应处于相对稳定期,大剂量布地奈德气雾剂应与以前口服激素合用十天左右。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 36,
+          "end": 38,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:58997:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms60636/",
+      "text": "1.明显的甲状腺功能亢进和失代偿性心功能不全的患者禁用。|2.妊娠或急性盆腔炎症时,禁行子宫输卵管造影。|3.急性胰腺炎时,禁行内窥镜逆行性胰胆管造影(ERCP)。|4.泛影葡胺注射液不能用于脊髓造影,脑室造影或脑池造影,因它可能诱发神经中毒症状。",
+      "extra_relative_to_silver": [
+        {
+          "start": 42,
+          "end": 44,
+          "label": "MODAL",
+          "text": "禁行"
+        },
+        {
+          "start": 62,
+          "end": 64,
+          "label": "MODAL",
+          "text": "禁行"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:82909:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms20562/",
+      "text": "下列情况应禁用:乳腺癌、生殖器官癌、阴道有不规则出血者、肝功能异常或近期有肝病或黄疸史、深部静脉血栓、脑血管意外、高血压、心血管并糖尿并高脂血并精神抑郁症及40岁以上妇女。",
+      "extra_relative_to_silver": [
+        {
+          "start": 78,
+          "end": 85,
+          "label": "POP",
+          "text": "40岁以上妇女"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:36138:warnings:382",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms37777/",
+      "text": "这种情况是预料之中的,不须停止治疗。如产生症状性低血压,可能需要减少捷赐瑞的用量或停止治疗。 |2.急性心肌梗塞时的低血压: |急性心肌梗塞病人在用血管扩张剂治疗后有进一步血液动力学恶化的危险时,不能用捷赐瑞治疗。这些病人收缩压常为100mmHg或更低或为心源性休克。在心梗发生后的三天内,若收缩压为120mmHg或更低,应该减少用量。",
+      "extra_relative_to_silver": [
+        {
+          "start": 18,
+          "end": 27,
+          "label": "COND",
+          "text": "如产生症状性低血压"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:80863:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms18516/",
+      "text": "快速静注:1次200-400mg,在15-20秒钟内注完。抢救高血压危象时,可在0.5-3小时内再注射1次,1日总量不超过1200mg。儿童剂量:每千克体重5mg。临用时将本品溶于专用溶剂内,病人卧位快速静注。症状缓解后再改以口服降压药维持。",
+      "extra_relative_to_silver": [
+        {
+          "start": 61,
+          "end": 67,
+          "label": "DOSE",
+          "text": "1200mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:73871:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms75510/",
+      "text": "1.静脉滴注: 成人每日500~1000mg,分2次给药,每次静滴20分钟以上。疗程3~7天。\n2.治疗拉沙热、流行性出血热等严重病例时,成人首剂静滴2g,继以每8小时0.5~lg,共10天。小儿每日10~15mg/kg,分2次给药,每次静滴20分钟以上。疗程3-7天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 75,
+          "end": 77,
+          "label": "DOSE",
+          "text": "2g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:63032:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64671/",
+      "text": "口服.一次用量:?2?岁?0.4g?(?1?片),?3?―?5?岁?0.6?克(?1?片半),?6?―?8?岁?0.8?克(?2?片),?9?―?13?岁?1.0?―?1.2?克(?2?片半―?3?片),?14?岁以上儿童及成人?1.2?―?1.6?克(?3?―?4?片),一日?3?次.",
+      "extra_relative_to_silver": [
+        {
+          "start": 103,
+          "end": 111,
+          "label": "POP",
+          "text": "14?岁以上儿童"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 109,
+          "end": 111,
+          "label": "POP",
+          "text": "儿童"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:32610:storage:0",
+      "field": "storage",
+      "source_url": "https://www.yaozs.com/sms34249/",
+      "text": "常温、密封、避光、干燥处存放,不得与有毒有害物质放在一起。",
+      "extra_relative_to_silver": [
+        {
+          "start": 15,
+          "end": 17,
+          "label": "MODAL",
+          "text": "不得"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6352:dosage:162",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms6352/",
+      "text": "2.作为苯二氮卓类药物过量时中枢作用的特效逆转剂:推荐的首次静脉注射剂量为0.3毫克。如果在60秒内未达到所需的清醒程度,可重复使用直至患者清醒或达总量2毫克。如果再度出现昏睡,可以每小时静脉滴注0.1-0.4毫克药物,滴注的速度应根据所要求的清醒程度进行个体调整。在重症监护情况下,对大剂量和/或长时间使用苯二氮卓类药物的病人只要缓慢给药并根据个体情况调整剂量并不会引起戒断症状。",
+      "extra_relative_to_silver": [
+        {
+          "start": 30,
+          "end": 34,
+          "label": "ROUTE",
+          "text": "静脉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6524:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms6524/",
+      "text": "恩替卡韦对妊娠妇女影响的研究尚不充分。只有当对胎儿潜在的风险利益作出充分的权衡后,方可使用本品。目前尚无资料提示本品能影响HBV的母婴传播,因此,应采取适当的干预措施以防止新生儿感染HBV。恩替卡韦可从大鼠乳汁分泌。但人乳中是否有分泌仍不清楚,所以不推荐服用本品的母亲哺乳。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 117,
+          "end": 121,
+          "label": "MODAL",
+          "text": "仍不清楚"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:25389:warnings:162",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms109453/",
+      "text": "以下情况可能需增加胰岛素的剂量:疾病、情绪干扰、正在使用口服升血糖药、避孕药、肾上腺皮质激素、甲状腺激素替代治疗等会引起血糖上升的药。以下情况可能需减少胰岛素的剂量:肝肾功能受损的患者,正在使用口服降血糖药、水杨酸制剂、磺胺类药物。",
+      "extra_relative_to_silver": [
+        {
+          "start": 28,
+          "end": 30,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:107488:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms93165/",
+      "text": "剂量过大可出现阿托品样中毒症状,可用1%毛果芸香碱解救,每次0.25~0.5ml,皮下注射,每15分钟一次,直至症状缓解。",
+      "extra_relative_to_silver": [
+        {
+          "start": 41,
+          "end": 45,
+          "label": "ROUTE",
+          "text": "皮下注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:114047:dosage:725",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms99744/",
+      "text": "肾功能不全的患者:本品仅有少量经由肾脏排出,故轻、中度肾功能受损患者无需减少剂量,但严重肾衰患者(血清肌酐>5mg/ml)应减少给药剂量。 骨髓功能不全的患者:对因以往化疗、放疗、老年或骨髓浸润而造成骨髓造血功能不良的病人,可用小剂量(即常规剂量的60-75mg/m2体表面积,高剂量的105-120mg/m2体表面积治疗。每个疗程的总量分2-3次使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 73,
+          "end": 79,
+          "label": "POP",
+          "text": "能不全的患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70588:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms72227/",
+      "text": "本品口服给药1. 剂量(1) 应用本品治疗通常应使用最低有效剂量,不得超过最大治疗剂量。(2) 成人常用剂量 : 10 mg/片/日。(3) 本品应在临睡前或上床后服用。(4) 老年患者或肝功能不全的患者 :剂量应减半即为5 mg。(5) 每日剂量不得超过10 mg。(6) 由于缺乏相应的临床研究资料,本品不应用于儿童。(7) 根据患者的症状,本品可连续使用或按需使用。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 57,
+          "end": 62,
+          "label": "DOSE",
+          "text": "10 mg"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:70854:warnings:563",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms72493/",
+      "text": "如果开瓶时安瓿破损,丢弃并使用包装中的备用安瓿。给5毫升注射器(包装内)安装上针头。将1支安瓿内的溶剂吸入注射器,并调整至2毫升。将针头从本品小瓶的橡皮塞中心插入。小心地将溶剂沿小瓶内壁注入小瓶,抽出小瓶内多余的空气。不要晃动小瓶直到本品粉末完全被溶剂浸湿(大约2-5分钟)。一旦完全浸湿,轻旋小瓶直到形成均一悬浮液。不要猛烈地摇动小瓶。不要倒置药瓶,避免形成絮状凝结物,否则不可使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 51,
+          "end": 53,
+          "label": "ROUTE",
+          "text": "吸入"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62949:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64588/",
+      "text": "用10%葡萄糖注射液稀释后缓慢注射,每分钟不超过5ml。成人用于低钙血症,一次1g(1支),需要时可重复;用于高镁血症,一次1~2g(1~2支);用于氟中毒解救,静脉注射本品1g(1支),1小时后重复,如有搐搦可静注本品3g(3支);加有皮肤组织氟化物损伤,每平方厘米受损面积应用10%葡萄糖酸钙50mg。小儿用于低钙血症,按体重25mg/kg(2.2mg钙)缓慢静注。",
+      "extra_relative_to_silver": [
+        {
+          "start": 101,
+          "end": 105,
+          "label": "COND",
+          "text": "如有搐搦"
+        },
+        {
+          "start": 106,
+          "end": 108,
+          "label": "ROUTE",
+          "text": "静注"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 101,
+          "end": 112,
+          "label": "COND",
+          "text": "如有搐搦可静注本品3g"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:73990:contraindications:0",
+      "field": "contraindications",
+      "source_url": "https://www.yaozs.com/sms75629/",
+      "text": "皮肤如有过敏现象可停用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 2,
+          "end": 8,
+          "label": "COND",
+          "text": "如有过敏现象"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:24291:dosage:361",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms108355/",
+      "text": "|(6)布鲁菌病,每日1~2g,分2次肌内注射,与四环素合用,疗程3周或3周以上。|2.小儿常用量肌内注射,按体重每日15~25mg/kg,分2次给药;治疗结核病,按体重20mg/kg,一日1次,每日最大剂量不超过1g,与其他抗结核药合用。|3. 肾功能减退患者:按肾功能正常者链霉素的正常剂量为每日1次,15mg/kg肌内注射。肌酐清除率>50~90ml/min,每24小时给予正常剂量的50%;",
+      "extra_relative_to_silver": [
+        {
+          "start": 33,
+          "end": 35,
+          "label": "DURATION",
+          "text": "3周"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 33,
+          "end": 38,
+          "label": "DURATION",
+          "text": "3周或3周"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:46768:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms48407/",
+      "text": "成人:治疗精神病时常用的初始剂量为每次50-100毫克,每天3次;严重病例日剂量可达800毫克。治疗焦虑和紧张,日剂量为30-200毫克,老年人使用利达新时应减少剂量。儿童:治疗行为问题可分次服用,日剂量为每公斤体重1毫克(不有推荐用于2岁以下儿童)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 114,
+          "end": 118,
+          "label": "MODAL",
+          "text": "推荐用于"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:99264:dosage:384",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms84897/",
+      "text": "尚无伴有肾功能不全的儿童患者的资料。接受血液透析的病人:对接受血液透析的患者,若在血液透析前6小时内按推荐剂量500mg/日给予本品时,建议血液透析结束后补充输注本品150mg。如果给予本品至少6小时后才开始接受血液透析,则无需调整剂量。尚无有关接受腹膜透析或血液过滤病人使用厄他培南的资料。尚无接受血液透析的儿童患者的资料。当只检测了血清肌酐值时,可采用下列公式来估算肌酐清除率。",
+      "extra_relative_to_silver": [
+        {
+          "start": 39,
+          "end": 55,
+          "label": "COND",
+          "text": "若在血液透析前6小时内按推荐剂量"
+        },
+        {
+          "start": 55,
+          "end": 60,
+          "label": "DOSE",
+          "text": "500mg"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 39,
+          "end": 67,
+          "label": "COND",
+          "text": "若在血液透析前6小时内按推荐剂量500mg/日给予本品时"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:73802:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms75441/",
+      "text": "1.用温开水送服,一次0.3~0.5g(重症者0.8g),一日3次,每隔4小时服一次,初服者若无副作用,可如法连服多次;|2.小儿二岁至五岁一次0.03~0.05g,五岁以上一次0.05~0.08g。|3.跌打损伤较重者,可先用酒送服1粒保险子。瘀血肿痛者,用酒调和药粉,外擦患处。",
+      "extra_relative_to_silver": [
+        {
+          "start": 34,
+          "end": 42,
+          "label": "FREQ",
+          "text": "每隔4小时服一次"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:717:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms717/",
+      "text": "将本品以薄层涂于患处,依症状每日1-2次,并缓和地摩擦,如有需要,患处以有孔纱布遮盖。对慢性皮肤病不应突然停止治疗,涂量需逐步地减少,并以缓和剂替代或改用轻效的皮质固醇。|儿童:不能连续使用超过两周:两岁以下儿童使用不能超过7天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 112,
+          "end": 114,
+          "label": "DURATION",
+          "text": "7天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:65819:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms67458/",
+      "text": "老年患者如有青光眼及前列腺肥大等疾患忌用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 4,
+          "end": 18,
+          "label": "COND",
+          "text": "如有青光眼及前列腺肥大等疾患"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:15137:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms15157/",
+      "text": "1.饮食宜清淡,忌烟、酒及辛辣、生泠、油腻食物。\n2.不宜在服药期间同时服用滋补性中药。\n3.胃阴虚者不宜用,其表现为口干欲饮,大便干结、小便短少。\n4.有高血压、心脏病、肝病、肾病等慢性病严重者应在医师指导下服用。\n5.服药37天症状来缓解,应去医院就诊。\n6.儿童、年老体弱者应在医师指导下服用。\n7.对本品过敏者禁用,过敏体质者慎用。\n8.本品性状发生改变时禁止使用。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 113,
+          "end": 116,
+          "label": "DURATION",
+          "text": "37天"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:16535:elderly:0",
+      "field": "elderly",
+      "source_url": "https://www.yaozs.com/sms100599/",
+      "text": "老年患者(≥65岁)伐地那非的清除率减少,起始剂量考虑为5mg。",
+      "extra_relative_to_silver": [
+        {
+          "start": 28,
+          "end": 31,
+          "label": "DOSE",
+          "text": "5mg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:70208:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms71847/",
+      "text": "1.本品作用机制与林可霉素相同,细菌对本品与林可霉素有完全交叉耐药性,对林可霉素高度过敏的患者,也不适宜使用本品。\n2.一般胃肠道不适,可不影响治疗,但本品有可能引起假膜性结肠炎,应予高度重视,如出现剧烈腹痛、频繁腹泻、伴水样或血样便等症状,应停止用药,严重时应输液,处理无效则需服用万古霉素,口服0.125~0.5g,每日4次进行治疗。",
+      "extra_relative_to_silver": [
+        {
+          "start": 149,
+          "end": 159,
+          "label": "DOSE",
+          "text": "0.125~0.5g"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:31881:warnings:922",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms33520/",
+      "text": "还可能出现肌红蛋白尿症(横纹肌溶解症)和急性肾衰。在这种情况下,应当停用包括利培酮在内的所有抗精神病药物。在末次注射本品之后,血浆中的利培酮可以存在(至少)6周。脑血管病不良事件(CAE)在老年痴呆患者(平均年龄85岁,范围73―97岁)的安慰剂对照研究中,发现口服利培酮组脑血管方面不良事件的发生率比较高,包括脑血管意外和短暂性脑缺血发作。高血糖罕见高血糖及原有糖尿病加重的报告。",
+      "extra_relative_to_silver": [
+        {
+          "start": 95,
+          "end": 101,
+          "label": "POP",
+          "text": "老年痴呆患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:35733:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms37372/",
+      "text": "1. 本品不得用于1 型糖尿病患者或治疗糖尿病酮症酸中毒。\n2. 功能不全患者用药:本品可通过肾脏排泄。为了使肾功能不全患者的本品血浆浓度与肾功能正常患者相似,在中度和重度肾功能不全患者以及需要血液透析或腹膜透析的终末期肾病患者中,建议减少本品的剂量。(参见用法用量,肾功能不全患者。)",
+      "extra_relative_to_silver": [
+        {
+          "start": 33,
+          "end": 39,
+          "label": "POP",
+          "text": "功能不全患者"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:82269:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms19922/",
+      "text": "口服。小儿一日1-3片或遵医嘱。",
+      "extra_relative_to_silver": [
+        {
+          "start": 0,
+          "end": 2,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:31738:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms33377/",
+      "text": "1.成人常用量:\n(1)治疗细菌性感染,一次甲氧苄啶160mg和磺胺甲恶唑800mg,每12小时服用1次。\n(2)治疗卡氏肺孢子虫肺炎,一次甲氧苄啶3.75~5mg/kg,磺胺甲恶唑18.75~25mg/kg,每6小时服用1次。\n(3)成人预防用药:初予甲氧苄啶160mg和磺胺甲恶唑800mg,一日2次,继以相同剂量一日服1次,或一周服3次。 \n2.小儿常用量:2月以下婴儿禁用:",
+      "extra_relative_to_silver": [
+        {
+          "start": 75,
+          "end": 85,
+          "label": "DOSE",
+          "text": ".75~5mg/kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:46072:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms47711/",
+      "text": "1.使用本品3-5天后,如果症状未改善,请咨询医师。|2.本品只宜经鼻吸入。|3.本品挥发性强,使用完毕,请将外套旋紧。|4.本品不适用于儿童。|5.孕妇、哺乳期妇女慎用。|6.对本品过敏者禁用,过敏体质者慎用。|7.本品性状发生改变时禁止使用。|8.请将本品放在儿童不能接触的地方。|9.如正在使用其他药品,使用本品前请咨询医师或药师。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 6,
+          "end": 10,
+          "label": "DURATION",
+          "text": "3-5天"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:7179:warnings:298",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms7179/",
+      "text": "氯吡格雷延长出血时间,患有出血性疾病(特别是胃肠?眼内疾病)的患者慎用。应告诉患者,当他们服用氯吡格雷(单用或与阿司匹林合用)时止血时间可能比往常长,同时病人应向医生报告异常出血情况(部位和出血时间)。在安排任何手术前和服用任何新药前,病人应告知医生,他们正在服用氯吡格雷。应用氯吡格雷后极少出现血栓性血小板减少性紫癜(TTP),有时在用药后短时间内出现。其特征为血小板减少?",
+      "extra_relative_to_silver": [
+        {
+          "start": 42,
+          "end": 51,
+          "label": "COND",
+          "text": "当他们服用氯吡格雷"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:105316:warnings:190",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms90993/",
+      "text": "3.避免用于心脏病或潜在心脏病人。 \n4.在延长输液期间,密切监测有糖尿病人或排钾利尿病人的生化指标变化。因本品可以升高血糖及降低血钾,故糖尿病患者及使用排钾利尿剂的病人慎用。停药后24小时内转为正常。 \n5.本品治疗后曾有孕妇发生肺水肿的报告,原因包括患有心脏病、持续性心动过速(超过140次/分)、子痫以及与皮质类固醇并用,因此要严密监测患者,避免体液过多。如发生肺水肿立即停止用药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 181,
+          "end": 187,
+          "label": "COND",
+          "text": "如发生肺水肿"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 181,
+          "end": 193,
+          "label": "COND",
+          "text": "如发生肺水肿立即停止用药"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:55046:dosage:180",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms56685/",
+      "text": "建议每日总量大于100mg时,应分两次给药。如果两次给药剂量不等,应在睡前服用较大一次剂量。 (3)世界卫生组织要求,患者自一次抑郁发作康复后,应继续服用抗抑郁制剂至少6个月。 (4)马来酸氟伏沙明用于预防抑郁症复发的推荐剂量为每日2片(以马来酸氟伏沙明计100 mg)。 2.强迫症 (1)推荐起始剂量为每日1片(以马来酸氟伏沙明计50mg).服用3-4天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 84,
+          "end": 87,
+          "label": "DURATION",
+          "text": "6个月"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:36358:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms37997/",
+      "text": "1.长期使用眼用糖皮质激素可能会发生以下现象:眼压增高、视神经受损、再度感染与角膜穿孔。 |2.长期使用可能导致角膜真菌感染或产生耐药菌种,如果发生二重感染,应给予适当治疗。 |3.与其它氨基糖苷类可能会发生交叉过敏; 如发生过敏应中断使用并进行适当治疗; |4.本品仅供滴眼应用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 110,
+          "end": 115,
+          "label": "COND",
+          "text": "如发生过敏"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 110,
+          "end": 127,
+          "label": "COND",
+          "text": "如发生过敏应中断使用并进行适当治疗"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:44428:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms46067/",
+      "text": "口服: 1.成人和大于12岁儿童,每次2包,一日三次。 2.7―12岁儿童,每次1.5包,一日三次。 3.1―7岁儿童,每次1包,一日三次。 4.3个月―1岁儿童,每次半包,一日三次。 5.严重感染时,剂量可加倍或遵医嘱。 6.未经重新检查,连续治疗期不超过14天。",
+      "extra_relative_to_silver": [
+        {
+          "start": 71,
+          "end": 76,
+          "label": "POP",
+          "text": "4.3个月"
+        },
+        {
+          "start": 129,
+          "end": 132,
+          "label": "DURATION",
+          "text": "14天"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:16420:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms100484/",
+      "text": "孕妇及哺乳期妇女服用本药的安全性尚未建立。1. 在动物实验中,本品用量至16omg/kg/日时未见出现致畸作用,临床上未发现任何增加畸形危险性的证据,但对于孕妇或可能妊娠的妇女,只有在治疗的益处大于危害时才可谨慎使用。2. 在鼠动物试验中,本品可透过母乳(主要以代谢产物排泄:2.5mg/kg用量口服及静脉给药后,母乳中药物最高浓度分别为40ng/ml,800ng/ml)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 148,
+          "end": 150,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:113849:warnings:1091",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms99546/",
+      "text": "8. 患有危及生命的系统性真菌感染的患者 根据本品的药代动力学特性,不建议使用本品做为患有危及生命的系统性真菌感染患者的起始治疗。\n9. 艾滋病患者 对于患有孢子丝菌病?芽生菌病?组织胞浆菌病或隐球菌病(脑膜及非脑膜部位)等系统性真菌病的艾滋病患者和被认为有感染复发危险的患者,医生应评价是否需要进行维持治疗。\n10. 神经病变 当发生可能由本品导致的神经系统症状时应终止治疗。",
+      "extra_relative_to_silver": [],
+      "missing_relative_to_silver": [
+        {
+          "start": 165,
+          "end": 168,
+          "label": "COND",
+          "text": "当发生"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:22730:warnings:197",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms106794/",
+      "text": "不建议在PCI后使用肝素。在依替巴肽输注时最好及早除去套管。在除去套管前,建议持续给予肝素3-4小时,以达到aPTT <45 秒或 ACT < 150 秒。\n3.患者应尽量减少脉管以及其他外伤,如动脉和静脉穿刺,肌肉注射,以及尿道管,经鼻气管插管和经鼻胃管的使用。当需要进行静脉内处理时,应避免不可压迫的部位(如锁骨下静脉或颈静脉)。",
+      "extra_relative_to_silver": [
+        {
+          "start": 106,
+          "end": 110,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:25820:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms109884/",
+      "text": "儿童:口服给药:治疗出血,每次按体重10mg/kg给药,每天3次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 3,
+          "end": 5,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:105309:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms90986/",
+      "text": "利培酮口崩片服用时置于舌上,几十秒钟内将自行崩解并随唾液吞咽入胃,无需用水即可吞服(也可以用水吞服)。由使用其它抗精神病药改用本品者:开始使用时,应渐停原先使用的抗精神病药。若患者原来使用的是抗精神病药的长效注射剂,则在原定下一次注射时开始使用本品替换该药治疗。对已用的抗帕金森氏症药物是否需要继续使用则应定期地进行再评定。 成人:每日1次或每日2次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 11,
+          "end": 13,
+          "label": "ROUTE",
+          "text": "舌上"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:94104:pregnancy:0",
+      "field": "pregnancy",
+      "source_url": "https://www.yaozs.com/sms31757/",
+      "text": "妊娠 妊娠期禁用格列美脲片。妊娠期病人应换成使用胰岛素。对计划怀孕的病人,应通知她们的医生。 哺乳 由于磺脲类衍生物,如格列美脲可从乳汁中排出,哺乳妇女禁用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 14,
+          "end": 19,
+          "label": "POP",
+          "text": "妊娠期病人"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 14,
+          "end": 17,
+          "label": "POP",
+          "text": "妊娠期"
+        }
+      ]
+    },
+    {
+      "id": "mnbvc:99264:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms84897/",
+      "text": "1. 在接受β-内酰胺类抗生素治疗的患者中,已有严重的和偶发的致死性过敏反应的报道。有对多种过敏原过敏的既往史的患者发生这些反应的可能性比较大。曾有报道指出,有青霉素过敏史的患者使用另一种β-内酰胺类抗生素治疗时发生了严重的过敏反应。开始本品治疗以前,必须向患者仔细询问有关对青霉素、头孢菌素、其它β-内酰胺类抗生素以及其它过敏原过敏的情况。如果发生对本品的过敏反应,须立即停药。",
+      "extra_relative_to_silver": [
+        {
+          "start": 137,
+          "end": 170,
+          "label": "POP",
+          "text": "对青霉素、头孢菌素、其它β-内酰胺类抗生素以及其它过敏原过敏的情况"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:6352:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms6352/",
+      "text": "可用5%的葡萄糖水、乳酸林格氏液或普通生理盐水稀释后注射,稀释后应在24小时内使用。1.终止用苯二氮卓类药物诱导及维持的全身麻醉:推荐的初始剂量为15秒内静脉注射0.2毫克。如果首次注射后60秒内清醒程度未达到要求,则追加给药0.1毫克,必要时可间隔60秒后再追加给药一次,直至最大总量1毫克,通常剂量为0.3-0.6毫克。",
+      "extra_relative_to_silver": [
+        {
+          "start": 81,
+          "end": 86,
+          "label": "DOSE",
+          "text": "0.2毫克"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:114281:children:0",
+      "field": "children",
+      "source_url": "https://www.yaozs.com/sms99978/",
+      "text": "本品在小儿中应用尚缺乏研究。",
+      "extra_relative_to_silver": [
+        {
+          "start": 8,
+          "end": 13,
+          "label": "MODAL",
+          "text": "尚缺乏研究"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:97120:warnings:318",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms82753/",
+      "text": "必须告知患者药粉误入眼内可能引起或加重窄角型青光眼、眼睛疼痛或不适、短暂视力模糊、视觉晕轮或彩色影像并伴有结膜充血引起的红眼和角膜水肿的症状。如果出现窄角型青光眼的征象,应停止使用噻托溴铵并立即去看医生。|8、口干,是由抗胆碱能治疗引起的,长期可引起龋齿。|9、噻托溴铵的使用不得超过一天一次。|10、本胶囊仅供吸入,不能口服。|11、未进行对驾驶和操作机器能力影响的研究。",
+      "extra_relative_to_silver": [
+        {
+          "start": 161,
+          "end": 163,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:62997:dosage:0",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms64636/",
+      "text": "肌内注射。一次0.133-0.266kg,一日1-2次。||静脉注射。每次0.133-0.266g,一日1-2次。",
+      "extra_relative_to_silver": [
+        {
+          "start": 7,
+          "end": 20,
+          "label": "DOSE",
+          "text": "0.133-0.266kg"
+        }
+      ],
+      "missing_relative_to_silver": []
+    },
+    {
+      "id": "mnbvc:74460:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms76099/",
+      "text": "1.部分患者服药后大便次数稍有增加属正常现象。\n2.孕妇忌服。\n3.服用后出现胃脘不适,食欲减少,或大便溏软者,应减量或停服。\n4.感冒时,不宜服用本药。\n5.切忌以手挤压患处。\n6.不宜滥用化妆品及外涂药物,必要时应在医师或药师指导下使用。\n7.按照用法、用量服用时,如出现不良反应,应停药,并向医生咨询。\n8.服用四周后仍未见效者,应到医院进一步诊治。",
+      "extra_relative_to_silver": [
+        {
+          "start": 108,
+          "end": 118,
+          "label": "MODAL",
+          "text": "应在医师或药师指导下"
+        }
+      ],
+      "missing_relative_to_silver": []
+    }
+  ],
+  "purpose": "Training/validation diagnosis only; CPU FP32 results are not used as a matched GPU benchmark.",
+  "limitation": "References are silver. Differences can reflect model errors or rule omissions; no human adjudication performed."
+}

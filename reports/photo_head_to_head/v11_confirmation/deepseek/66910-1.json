@@ -1,0 +1,29 @@
+{
+  "id": "5e065333-df2f-4b2d-86c2-7db95e720ebe",
+  "object": "chat.completion",
+  "created": 1796281842,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"20毫升\",\"evidence\":\"[用法用量]口服，一次20毫升，一日2～3次。\"},{\"label\":\"FREQ\",\"text\":\"一日2～3次\",\"evidence\":\"[用法用量]口服，一次20毫升，一日2～3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 67,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "e4564d6e98f2d5a9e64d0a6fdf55663cd4013f9eb864e7e58c39bbbb77a924db"
+}

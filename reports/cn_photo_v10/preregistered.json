@@ -1,0 +1,32 @@
+{
+  "version": "V10",
+  "cohort": 11,
+  "sources": {
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "data/processed/cn_photo_v10/train.jsonl": "2b9d9a43c505ba38fe160d4a719e4ecbd5ffa5a0d21fd52a46f7b0824558124f",
+    "src/yaomingbai/photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "scripts/evaluate_photo_corpus.py": "acbf488763051226d4148cd5af1eb1a6a56ca00a54620cfa59e00beca0b6364d",
+    "scripts/prepare_photo_corpus.py": "b951775579713931e7e1cecfa379cc501d7fcbf5b028c36a0e27dccd8afb4e67",
+    "scripts/collect_photo_corpus.py": "f6a152e10c1d7571ca5b6d84a214722ba22b366f6890685c6818aef148e0aba2",
+    "src/yaomingbai/predict.py": "001c6e364275b825ab6c89774a832b8166807530e1d3a3ab9abf386392415846",
+    "src/yaomingbai/ner.py": "f1eb94b1f41774091fbcf6ae28af48ec634987c1476ad433bfde6751e0d3910b",
+    "src/yaomingbai/photo_scopes.py": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "src/yaomingbai/train.py": "49e0941577637539dabd46eb5c048bb39a73070a1db7875ab06a589d9818c78d",
+    "scripts/prepare_photo_v10_training.py": "d9c04620d3731c99fa0933b29f5d22b0cb24f03f9a735c5462ff8b4ccdefed44",
+    "models/yaomingbai-cn-photo-v10/run_config.json": "d34a2bbb029cdb94743fe27824e3d9b2959692f856d6c48483617ba9988de9d5",
+    "data/processed/cn_photo_v10/photo_examples.json": "c9f29012d8c738c7e54ee363de79bb2c753dc422bdfdc0e5f0eecebc6f716b64",
+    "src/yaomingbai/photo_noise.py": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750",
+    "scripts/prepare_photo_v9_training.py": "97b76e62f25efe9d17a11e6991b1518d4944948b05a0a77c785163423f4261d6"
+  },
+  "device": "cpu",
+  "target": 0.95,
+  "selection": "highest cohort 9 validation entity F1; no further model selection on cohort 11",
+  "modes": [
+    "base",
+    "pure",
+    "v10"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "rule": "At least two of three members agree on start, end and type.",
+  "gate": "Validation entity micro F1 strictly greater than every member.",
+  "passed": false,
+  "validation": {
+    "metrics": {
+      "precision": 0.9884765040407064,
+      "recall": 0.9957786823458465,
+      "f1": 0.992114156965828,
+      "support": 13266,
+      "predicted": 13364,
+      "tp": 13210,
+      "fp": 154,
+      "fn": 56,
+      "macro_f1": 0.9843993791532988,
+      "token_accuracy": 0.9969711718703753,
+      "sentence_exact_match": 0.9566666666666667,
+      "sentence_count": 3600,
+      "character_count": 304078,
+      "per_type": {
+        "COND": {
+          "precision": 0.9560117302052786,
+          "recall": 0.9702380952380952,
+          "f1": 0.9630723781388478,
+          "support": 672,
+          "predicted": 682,
+          "tp": 652,
+          "fp": 30,
+          "fn": 20
+        },
+        "DOSE": {
+          "precision": 0.9828101644245142,
+          "recall": 0.9954579863739591,
+          "f1": 0.9890936442271532,
+          "support": 1321,
+          "predicted": 1338,
+          "tp": 1315,
+          "fp": 23,
+          "fn": 6
+        },
+        "DURATION": {
+          "precision": 0.9592875318066157,
+          "recall": 0.9869109947643979,
+          "f1": 0.9729032258064516,
+          "support": 382,
+          "predicted": 393,
+          "tp": 377,
+          "fp": 16,
+          "fn": 5
+        },
+        "FREQ": {
+          "precision": 0.9961508852963818,
+          "recall": 1.0,
+          "f1": 0.9980717315850366,
+          "support": 1294,
+          "predicted": 1299,
+          "tp": 1294,
+          "fp": 5,
+          "fn": 0
+        },
+        "MODAL": {
+          "precision": 0.9977000919963201,
+          "recall": 0.9995391705069124,
+          "f1": 0.9986187845303869,
+          "support": 4340,
+          "predicted": 4348,
+          "tp": 4338,
+          "fp": 10,
+          "fn": 2
+        },
+        "POP": {
+          "precision": 0.99462890625,
+          "recall": 0.9987742093650405,
+          "f1": 0.9966972477064221,
+          "support": 4079,
+          "predicted": 4096,
+          "tp": 4074,
+          "fp": 22,
+          "fn": 5
+        },
+        "ROUTE": {
+          "precision": 0.9602649006622517,
+          "recall": 0.9847198641765704,
+          "f1": 0.972338642078793,
+          "support": 1178,
+          "predicted": 1208,
+          "tp": 1160,
+          "fp": 48,
+          "fn": 18
+        }
+      }
+    },
+    "members": [
+      {
+        "model_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+        "micro_f1": 0.9901435370835363
+      },
+      {
+        "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38",
+        "micro_f1": 0.9917789706820827
+      },
+      {
+        "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1",
+        "micro_f1": 0.9926020503961847
+      }
+    ]
+  }
+}

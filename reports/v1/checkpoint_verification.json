@@ -1,0 +1,3139 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-10-19T13:18:37.223777+00:00",
+  "device": "cpu",
+  "torch_version": "2.9.0+cu128",
+  "python_version": "3.12.14",
+  "seconds": 2.769805500000075,
+  "artifacts": {
+    "model.pt": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\model.pt",
+      "sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+      "bytes": 406839737
+    },
+    "base_model.safetensors": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\base\\bert-base-chinese\\model.safetensors",
+      "sha256": "3404a1ffd8da507042e8161013ba2a4fc49858b4e3f8fbf5ce5724f94883aec3",
+      "bytes": 411553788
+    },
+    "ner_config.json": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\ner_config.json",
+      "sha256": "4be1e3b557fdddf9231e56a564d58daaa5fc2e9aa3f09475cc8072d1b51f052e",
+      "bytes": 2944
+    },
+    "labels.json": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\labels.json",
+      "sha256": "f30642618fd57cfbe518412ff503099d6c016ab1f9c1affe998bde10b5c7a79d",
+      "bytes": 375
+    },
+    "tokenizer.json": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\tokenizer.json",
+      "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "bytes": 439125
+    },
+    "tokenizer_config.json": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\tokenizer_config.json",
+      "sha256": "42a16d6d6e24ee14d4b42a81e86cbc74a8c8e8565d770905c2b07c0798235570",
+      "bytes": 1278
+    },
+    "vocab.txt": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best\\vocab.txt",
+      "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+      "bytes": 109540
+    }
+  },
+  "encoder_weight_comparison": {
+    "all_saved_encoder_parameters_matched": true,
+    "all_original_encoder_parameters_present": true,
+    "encoder_parameter_tensors_checked": 197,
+    "encoder_parameter_tensors_changed": 197,
+    "all_encoder_parameter_tensors_changed": true,
+    "encoder_parameter_elements_checked": 101677056,
+    "encoder_parameter_elements_changed": 101676984,
+    "global_delta_l2": 9.458707740784316,
+    "global_base_l2": 429.3459618515795,
+    "global_relative_delta_l2": 0.022030503559397854,
+    "ignored_base_non_encoder_parameters": [
+      "bert.pooler.dense.bias",
+      "bert.pooler.dense.weight",
+      "cls.predictions.bias",
+      "cls.predictions.transform.LayerNorm.beta",
+      "cls.predictions.transform.LayerNorm.gamma",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ],
+    "normalization": "Drop optional bert. prefix; legacy LayerNorm .gamma/.beta map to .weight/.bias, as in HF BERT loading",
+    "per_tensor": [
+      {
+        "checkpoint_parameter": "encoder.embeddings.LayerNorm.bias",
+        "base_parameter": "bert.embeddings.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02444530198750787,
+        "base_l2": 2.971224753244868,
+        "relative_delta_l2": 0.00822734865843158,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.embeddings.LayerNorm.weight",
+        "base_parameter": "bert.embeddings.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.03339043772734855,
+        "base_l2": 24.78426420367979,
+        "relative_delta_l2": 0.0013472434546752039,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.embeddings.position_embeddings.weight",
+        "base_parameter": "bert.embeddings.position_embeddings.weight",
+        "shape": [
+          512,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 393216,
+        "changed_elements": 393216,
+        "changed": true,
+        "delta_l2": 0.43977891231257066,
+        "base_l2": 13.552130476949335,
+        "relative_delta_l2": 0.03245090600777388,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.embeddings.token_type_embeddings.weight",
+        "base_parameter": "bert.embeddings.token_type_embeddings.weight",
+        "shape": [
+          2,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 1536,
+        "changed_elements": 1536,
+        "changed": true,
+        "delta_l2": 0.025022436796855858,
+        "base_l2": 1.1886617703438667,
+        "relative_delta_l2": 0.02105093090494291,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.embeddings.word_embeddings.weight",
+        "base_parameter": "bert.embeddings.word_embeddings.weight",
+        "shape": [
+          21128,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 16226304,
+        "changed_elements": 16226302,
+        "changed": true,
+        "delta_l2": 1.2710009567920193,
+        "base_l2": 218.7359026968319,
+        "relative_delta_l2": 0.005810664555391382,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.0.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01780024215751833,
+        "base_l2": 6.710784175664535,
+        "relative_delta_l2": 0.0026524831810368363,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.0.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.03105367301503864,
+        "base_l2": 23.14108539610139,
+        "relative_delta_l2": 0.0013419281111278513,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.0.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.018506120826768245,
+        "base_l2": 1.6039337200162893,
+        "relative_delta_l2": 0.011537958580096626,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.0.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7927044708420842,
+        "base_l2": 23.271639355617427,
+        "relative_delta_l2": 0.03406311256068589,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.0.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.028519952518696486,
+        "base_l2": 0.11485149385540518,
+        "relative_delta_l2": 0.24832025741521752,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.0.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8699875634178875,
+        "base_l2": 32.545096374248345,
+        "relative_delta_l2": 0.026731755635736095,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.0.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02654313545308307,
+        "base_l2": 6.434114411315729,
+        "relative_delta_l2": 0.004125375110893496,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.0.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.8849292413857419,
+        "base_l2": 32.284500803135764,
+        "relative_delta_l2": 0.027410343024408465,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.0.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01928434673886083,
+        "base_l2": 1.6398990968406582,
+        "relative_delta_l2": 0.011759471528469661,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.0.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8141718449494763,
+        "base_l2": 22.691115868672615,
+        "relative_delta_l2": 0.035880643757741464,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.0.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.056407818935714636,
+        "base_l2": 5.402854804088255,
+        "relative_delta_l2": 0.010440372910453142,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.0.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359295,
+        "changed": true,
+        "delta_l2": 1.8204066188373242,
+        "base_l2": 54.5830402269644,
+        "relative_delta_l2": 0.0333511400476742,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.0.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015449618310082382,
+        "base_l2": 2.07291815541168,
+        "relative_delta_l2": 0.0074530768471242894,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.0.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02995508308629705,
+        "base_l2": 25.1935074752223,
+        "relative_delta_l2": 0.0011890001071013132,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.0.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.017112740248726426,
+        "base_l2": 1.9918251867944947,
+        "relative_delta_l2": 0.008591487025157305,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.0.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.0.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.6727599122900134,
+        "base_l2": 55.22978787739109,
+        "relative_delta_l2": 0.030287277510525724,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.1.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015473574422187069,
+        "base_l2": 3.482420104354151,
+        "relative_delta_l2": 0.004443339389994934,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.1.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.029062111861384084,
+        "base_l2": 24.453973525396783,
+        "relative_delta_l2": 0.0011884412907866076,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.1.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015863109984006838,
+        "base_l2": 2.04529021001526,
+        "relative_delta_l2": 0.0077559213388541486,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.1.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7802233147981287,
+        "base_l2": 22.392330450717427,
+        "relative_delta_l2": 0.03484332800979771,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.1.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.03531083933278828,
+        "base_l2": 0.18470014620853842,
+        "relative_delta_l2": 0.1911792711464346,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.1.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8459133884193459,
+        "base_l2": 32.67219844909717,
+        "relative_delta_l2": 0.025890923432571183,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.1.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.023057727249100244,
+        "base_l2": 5.033551252067183,
+        "relative_delta_l2": 0.0045808070871694966,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.1.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8494606752221494,
+        "base_l2": 32.23495138692002,
+        "relative_delta_l2": 0.02635216244088506,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.1.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015337910847996664,
+        "base_l2": 1.0879823528460622,
+        "relative_delta_l2": 0.014097573189375816,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.1.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7883763633601867,
+        "base_l2": 23.14974318905932,
+        "relative_delta_l2": 0.03405551227595376,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.1.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.057139869056328826,
+        "base_l2": 4.426141551171309,
+        "relative_delta_l2": 0.012909634361153149,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.1.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.8566873561296453,
+        "base_l2": 56.3332033379377,
+        "relative_delta_l2": 0.032959023206820835,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.1.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014470142072974222,
+        "base_l2": 1.5334552032002084,
+        "relative_delta_l2": 0.00943629917768455,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.1.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.029699693175807257,
+        "base_l2": 26.425130779995587,
+        "relative_delta_l2": 0.0011239184934626922,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.1.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01639963552072385,
+        "base_l2": 2.0123344752249737,
+        "relative_delta_l2": 0.008149557502805499,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.1.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.1.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359293,
+        "changed": true,
+        "delta_l2": 1.7043322650131922,
+        "base_l2": 54.092513143315045,
+        "relative_delta_l2": 0.031507729369084046,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.10.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014835877452867996,
+        "base_l2": 1.8250150302209112,
+        "relative_delta_l2": 0.008129180969579285,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.10.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02428334904737588,
+        "base_l2": 24.211755950014496,
+        "relative_delta_l2": 0.0010029569560138136,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.10.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014314344850326217,
+        "base_l2": 1.8754342278399156,
+        "relative_delta_l2": 0.007632549645216387,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.10.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.5183318779844657,
+        "base_l2": 24.46961328644539,
+        "relative_delta_l2": 0.021182675505198464,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.10.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02289636886136468,
+        "base_l2": 0.18243362438416172,
+        "relative_delta_l2": 0.12550520189825526,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.10.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.6462303942510519,
+        "base_l2": 34.0062752885632,
+        "relative_delta_l2": 0.019003268919262923,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.10.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.016519313906035123,
+        "base_l2": 4.661318150160682,
+        "relative_delta_l2": 0.003543914698348938,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.10.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.6658728284606008,
+        "base_l2": 34.585883705702315,
+        "relative_delta_l2": 0.019252734269467737,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.10.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013599452807258262,
+        "base_l2": 0.9953445994924248,
+        "relative_delta_l2": 0.013663059822892787,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.10.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.4946407306546978,
+        "base_l2": 27.11124142236238,
+        "relative_delta_l2": 0.01824485728811737,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.10.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.04557845019908032,
+        "base_l2": 3.125943799900539,
+        "relative_delta_l2": 0.014580700459339842,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.10.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359295,
+        "changed": true,
+        "delta_l2": 1.5615964467471308,
+        "base_l2": 58.31089527317675,
+        "relative_delta_l2": 0.026780525996579436,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.10.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01883407483794761,
+        "base_l2": 2.1745656924493293,
+        "relative_delta_l2": 0.008661074210516853,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.10.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.023713531892299796,
+        "base_l2": 26.798868777610974,
+        "relative_delta_l2": 0.000884870629767447,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.10.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.016352233520589156,
+        "base_l2": 1.6516041201662497,
+        "relative_delta_l2": 0.009900819040668868,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.10.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.10.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.2076598059763004,
+        "base_l2": 57.6179971805489,
+        "relative_delta_l2": 0.02095976717469088,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.11.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.018938132327403524,
+        "base_l2": 2.3925780885363026,
+        "relative_delta_l2": 0.007915366448494571,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.11.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02752400043348694,
+        "base_l2": 24.08947076219242,
+        "relative_delta_l2": 0.0011425738948439206,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.11.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.020236068371488114,
+        "base_l2": 1.357268869804574,
+        "relative_delta_l2": 0.014909402861646564,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.11.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.5783664817744123,
+        "base_l2": 28.834410682906125,
+        "relative_delta_l2": 0.02005820365585917,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.11.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.027193199058652653,
+        "base_l2": 0.17165155979069058,
+        "relative_delta_l2": 0.15842092604233626,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.11.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.6527745005570449,
+        "base_l2": 33.48334976320542,
+        "relative_delta_l2": 0.019495495676910245,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.11.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.016382432047069285,
+        "base_l2": 5.093114682552719,
+        "relative_delta_l2": 0.003216584166696645,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.11.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.6821394389418364,
+        "base_l2": 34.430169903359136,
+        "relative_delta_l2": 0.019812258866468282,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.11.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.018732547703388724,
+        "base_l2": 0.6502217336677211,
+        "relative_delta_l2": 0.028809476419257168,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.11.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.5315786770603591,
+        "base_l2": 30.994713680851564,
+        "relative_delta_l2": 0.01715062389457615,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.11.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.047664020581023835,
+        "base_l2": 4.128046903859085,
+        "relative_delta_l2": 0.011546385419328776,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.11.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.6203078260339483,
+        "base_l2": 58.07396862423295,
+        "relative_delta_l2": 0.0279007594007934,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.11.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.05507689485682856,
+        "base_l2": 4.162411652980178,
+        "relative_delta_l2": 0.013231967294103393,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.11.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.07479323657510069,
+        "base_l2": 22.52416447645461,
+        "relative_delta_l2": 0.003320577624678819,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.11.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02135440482158816,
+        "base_l2": 1.2686401519993986,
+        "relative_delta_l2": 0.01683251534166978,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.11.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.11.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.4263671803103481,
+        "base_l2": 54.87180313618272,
+        "relative_delta_l2": 0.025994538155969492,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.2.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015503959863565439,
+        "base_l2": 2.4069742294145313,
+        "relative_delta_l2": 0.006441265417011381,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.2.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02881121695636997,
+        "base_l2": 24.45757122973017,
+        "relative_delta_l2": 0.0011780080976048673,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.2.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014944869234250037,
+        "base_l2": 2.3624956519149873,
+        "relative_delta_l2": 0.006325882217872466,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.2.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8124207754625807,
+        "base_l2": 22.44790918516734,
+        "relative_delta_l2": 0.03619137839346727,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.2.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.033345186904519646,
+        "base_l2": 0.17624829898220767,
+        "relative_delta_l2": 0.18919437575897316,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.2.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.871997043222937,
+        "base_l2": 33.70471974174101,
+        "relative_delta_l2": 0.025871659812172473,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.2.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.025499362250714013,
+        "base_l2": 3.7929338782700133,
+        "relative_delta_l2": 0.006722859683054762,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.2.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8833944076043397,
+        "base_l2": 33.719772298009815,
+        "relative_delta_l2": 0.026198113077308023,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.2.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.015580623180633503,
+        "base_l2": 0.8465071049874843,
+        "relative_delta_l2": 0.0184057795721205,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.2.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.8224683180291193,
+        "base_l2": 23.632060471342907,
+        "relative_delta_l2": 0.03480307267436431,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.2.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.05459002166223232,
+        "base_l2": 4.007650560319422,
+        "relative_delta_l2": 0.013621452479599751,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.2.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359296,
+        "changed": true,
+        "delta_l2": 1.852072668419539,
+        "base_l2": 58.290057209506145,
+        "relative_delta_l2": 0.03177338910069721,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.2.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012902475289366533,
+        "base_l2": 1.516384542751009,
+        "relative_delta_l2": 0.00850870931852088,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.2.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.029294833826028793,
+        "base_l2": 25.48956974333751,
+        "relative_delta_l2": 0.0011492871053143574,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.2.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.0143768381834604,
+        "base_l2": 2.1951729188385265,
+        "relative_delta_l2": 0.006549296440422213,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.2.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.2.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359296,
+        "changed": true,
+        "delta_l2": 1.6875477650221697,
+        "base_l2": 55.14463780985766,
+        "relative_delta_l2": 0.03060220960813897,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.3.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014022854744236455,
+        "base_l2": 2.2947742309108907,
+        "relative_delta_l2": 0.006110777502791725,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.3.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.028858048262050674,
+        "base_l2": 24.32682098135179,
+        "relative_delta_l2": 0.0011862646699366262,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.3.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013999356021575213,
+        "base_l2": 1.7708446935258904,
+        "relative_delta_l2": 0.007905467979634848,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.3.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589821,
+        "changed": true,
+        "delta_l2": 0.7402310340424622,
+        "base_l2": 23.201967220351342,
+        "relative_delta_l2": 0.031903804837426754,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.3.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.03938256542806515,
+        "base_l2": 0.1607550026112478,
+        "relative_delta_l2": 0.2449850069257478,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.3.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.8427262918775686,
+        "base_l2": 31.9789512345865,
+        "relative_delta_l2": 0.026352530628525644,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.3.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024228450001795254,
+        "base_l2": 3.2030188904000965,
+        "relative_delta_l2": 0.007564254483297419,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.3.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.867482355445009,
+        "base_l2": 32.13955380063899,
+        "relative_delta_l2": 0.026991113841405037,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.3.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014747094215098374,
+        "base_l2": 0.7213662996281346,
+        "relative_delta_l2": 0.020443281343612146,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.3.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7443336419785537,
+        "base_l2": 24.86136812473965,
+        "relative_delta_l2": 0.029939367706713786,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.3.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.055110766838815356,
+        "base_l2": 3.773177693218799,
+        "relative_delta_l2": 0.014605929357067149,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.3.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359295,
+        "changed": true,
+        "delta_l2": 1.8136052545819523,
+        "base_l2": 58.02569195115072,
+        "relative_delta_l2": 0.031255211159028434,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.3.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012014681251204144,
+        "base_l2": 1.2561072049637365,
+        "relative_delta_l2": 0.009565012606986044,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.3.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.028212376361000324,
+        "base_l2": 26.340984343046486,
+        "relative_delta_l2": 0.0010710448779583232,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.3.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012344954441922436,
+        "base_l2": 1.9755857182256855,
+        "relative_delta_l2": 0.006248756674050922,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.3.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.3.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359295,
+        "changed": true,
+        "delta_l2": 1.5716202092483114,
+        "base_l2": 55.03266361183005,
+        "relative_delta_l2": 0.028557952788432164,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.4.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013833245367265701,
+        "base_l2": 2.120722179413934,
+        "relative_delta_l2": 0.006522893711183115,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.4.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 767,
+        "changed": true,
+        "delta_l2": 0.027778740751936155,
+        "base_l2": 23.952262215877674,
+        "relative_delta_l2": 0.0011597543689849034,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.4.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013836073942284723,
+        "base_l2": 1.7190302211934803,
+        "relative_delta_l2": 0.008048767131434535,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.4.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.704360740202438,
+        "base_l2": 25.739422497693106,
+        "relative_delta_l2": 0.027365056083350988,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.4.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.037337232317701995,
+        "base_l2": 0.15854099453694365,
+        "relative_delta_l2": 0.23550522328155052,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.4.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.828091945864586,
+        "base_l2": 32.92455497410985,
+        "relative_delta_l2": 0.02515119631884939,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.4.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.022264615463095043,
+        "base_l2": 3.2573336688812002,
+        "relative_delta_l2": 0.0068352271294154195,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.4.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.836477480709509,
+        "base_l2": 33.22884400823905,
+        "relative_delta_l2": 0.025173234449627723,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.4.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01377983648811091,
+        "base_l2": 0.5011856703699961,
+        "relative_delta_l2": 0.027494474209404395,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.4.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.6988419704932108,
+        "base_l2": 27.984140449014507,
+        "relative_delta_l2": 0.02497278670275618,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.4.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.05181525862072329,
+        "base_l2": 3.8449854032762842,
+        "relative_delta_l2": 0.013476061203398037,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.4.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.7900028684153575,
+        "base_l2": 58.621271117559985,
+        "relative_delta_l2": 0.030535040170412864,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.4.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012606688674172,
+        "base_l2": 1.228163758903527,
+        "relative_delta_l2": 0.010264664286647676,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.4.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.026263442426303747,
+        "base_l2": 27.45858457137166,
+        "relative_delta_l2": 0.0009564747359077653,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.4.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012837625711539336,
+        "base_l2": 2.0654329931926876,
+        "relative_delta_l2": 0.0062154646284096095,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.4.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.4.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.4734840755613767,
+        "base_l2": 54.733118320855425,
+        "relative_delta_l2": 0.026921252082213677,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.5.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014206417465306405,
+        "base_l2": 2.339900247808893,
+        "relative_delta_l2": 0.006071377392523225,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.5.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02751475870253541,
+        "base_l2": 23.845285049815608,
+        "relative_delta_l2": 0.001153886759795651,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.5.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01388169031900094,
+        "base_l2": 1.3654837448354615,
+        "relative_delta_l2": 0.010166133702802636,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.5.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7586247343539643,
+        "base_l2": 24.925548586432765,
+        "relative_delta_l2": 0.03043562839643544,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.5.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.03133443931873387,
+        "base_l2": 0.1826812787164391,
+        "relative_delta_l2": 0.17152518057075627,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.5.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8626224623877753,
+        "base_l2": 34.587026105547814,
+        "relative_delta_l2": 0.024940636982067946,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.5.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.021802053990586254,
+        "base_l2": 3.057528057959984,
+        "relative_delta_l2": 0.007130614528238482,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.5.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8666847217668292,
+        "base_l2": 35.202809392066364,
+        "relative_delta_l2": 0.02461976009114072,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.5.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.014405989935468108,
+        "base_l2": 0.5924220929219839,
+        "relative_delta_l2": 0.02431710448949316,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.5.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7515711634211334,
+        "base_l2": 27.571065391984845,
+        "relative_delta_l2": 0.027259416810190507,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.5.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.05103656790986397,
+        "base_l2": 4.107132815522171,
+        "relative_delta_l2": 0.012426325176770624,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.5.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.7565149300695015,
+        "base_l2": 58.61947548089655,
+        "relative_delta_l2": 0.029964698859203043,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.5.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011533214924307601,
+        "base_l2": 1.3927841657851723,
+        "relative_delta_l2": 0.008280690725548155,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.5.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.025620709674404465,
+        "base_l2": 27.5961361721761,
+        "relative_delta_l2": 0.0009284165549319414,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.5.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012097915358955531,
+        "base_l2": 2.144240806592733,
+        "relative_delta_l2": 0.005642050707065641,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.5.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.5.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359295,
+        "changed": true,
+        "delta_l2": 1.435904779962084,
+        "base_l2": 54.99003232851016,
+        "relative_delta_l2": 0.026112091940299228,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.6.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013001750966275372,
+        "base_l2": 2.6550479956311284,
+        "relative_delta_l2": 0.0048969928180845335,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.6.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02434766908964919,
+        "base_l2": 24.08776760625438,
+        "relative_delta_l2": 0.0010107897704612248,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.6.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012830964063409967,
+        "base_l2": 1.6811379661877774,
+        "relative_delta_l2": 0.007632308782191164,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.6.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.8196358486258062,
+        "base_l2": 24.98131362075961,
+        "relative_delta_l2": 0.03280995791769269,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.6.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.032714390441036585,
+        "base_l2": 0.1569325450116435,
+        "relative_delta_l2": 0.20846147902979184,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.6.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.8920549513441259,
+        "base_l2": 35.80337701623706,
+        "relative_delta_l2": 0.02491538580116544,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.6.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02324868892492629,
+        "base_l2": 3.262255670477223,
+        "relative_delta_l2": 0.007126568630203446,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.6.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589822,
+        "changed": true,
+        "delta_l2": 0.879871465639826,
+        "base_l2": 37.370405412773025,
+        "relative_delta_l2": 0.023544605843079512,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.6.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013145613072576834,
+        "base_l2": 0.7120892753860725,
+        "relative_delta_l2": 0.01846062499038438,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.6.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.7929947044730817,
+        "base_l2": 27.28845148648104,
+        "relative_delta_l2": 0.029059717986047645,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.6.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.04836894451644477,
+        "base_l2": 4.328412976210944,
+        "relative_delta_l2": 0.011174752682399204,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.6.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359293,
+        "changed": true,
+        "delta_l2": 1.6888971838395912,
+        "base_l2": 59.0266511969624,
+        "relative_delta_l2": 0.028612451318032837,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.6.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011225776950008197,
+        "base_l2": 1.4620577640746517,
+        "relative_delta_l2": 0.007678066644044726,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.6.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024380565340781972,
+        "base_l2": 26.73327623481901,
+        "relative_delta_l2": 0.0009119931701086182,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.6.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011604456228911425,
+        "base_l2": 2.1440042485276773,
+        "relative_delta_l2": 0.005412515500788021,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.6.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.6.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.4061886102120003,
+        "base_l2": 55.714345769258614,
+        "relative_delta_l2": 0.02523925554175474,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.7.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012404536130054183,
+        "base_l2": 2.5507376546009866,
+        "relative_delta_l2": 0.00486311718795504,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.7.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024322666319774047,
+        "base_l2": 23.212894151835748,
+        "relative_delta_l2": 0.0010478084361510145,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.7.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012126915685978935,
+        "base_l2": 1.71499587099721,
+        "relative_delta_l2": 0.007071104887808015,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.7.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.697775183560695,
+        "base_l2": 25.85913239507113,
+        "relative_delta_l2": 0.026983704360231908,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.7.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.029019073117389615,
+        "base_l2": 0.16455047053381686,
+        "relative_delta_l2": 0.17635363194799183,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.7.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.8349174305901551,
+        "base_l2": 34.443844336096085,
+        "relative_delta_l2": 0.024239960628180734,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.7.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024316601936317368,
+        "base_l2": 3.83372002295071,
+        "relative_delta_l2": 0.006342821539065219,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.7.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.8413203794725134,
+        "base_l2": 35.477246750838994,
+        "relative_delta_l2": 0.023714365023340407,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.7.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012094505451127974,
+        "base_l2": 0.9385891765400213,
+        "relative_delta_l2": 0.012885835201842716,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.7.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.6716664580847175,
+        "base_l2": 27.952262177540042,
+        "relative_delta_l2": 0.02402905545957597,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.7.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.04533092297596236,
+        "base_l2": 4.050691106658945,
+        "relative_delta_l2": 0.011190910830362428,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.7.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359296,
+        "changed": true,
+        "delta_l2": 1.6101149905206025,
+        "base_l2": 56.78933171399415,
+        "relative_delta_l2": 0.028352420109987567,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.7.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.010402106655256883,
+        "base_l2": 1.2271960422020756,
+        "relative_delta_l2": 0.008476320243497025,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.7.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02307057472471671,
+        "base_l2": 26.5826922428437,
+        "relative_delta_l2": 0.0008678795403399186,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.7.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011216623449786557,
+        "base_l2": 2.363603162072386,
+        "relative_delta_l2": 0.004745561196470867,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.7.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.7.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359293,
+        "changed": true,
+        "delta_l2": 1.263914560769856,
+        "base_l2": 54.330540298604085,
+        "relative_delta_l2": 0.023263427049009668,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.8.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012301907078472368,
+        "base_l2": 2.144262732049625,
+        "relative_delta_l2": 0.005737126749721295,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.8.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.023794012660273048,
+        "base_l2": 22.490561702643742,
+        "relative_delta_l2": 0.0010579554648239883,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.8.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012177271722881636,
+        "base_l2": 1.6896975068139772,
+        "relative_delta_l2": 0.007206776167790287,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.8.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.625351279292461,
+        "base_l2": 26.646043946653865,
+        "relative_delta_l2": 0.023468822634400515,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.8.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024285352791950068,
+        "base_l2": 0.1581874767526951,
+        "relative_delta_l2": 0.15352260046423877,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.8.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7751193552191699,
+        "base_l2": 33.72505340836394,
+        "relative_delta_l2": 0.02298348784903443,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.8.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.021945625348344957,
+        "base_l2": 3.845972540986441,
+        "relative_delta_l2": 0.00570613157386615,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.8.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.7858517799496479,
+        "base_l2": 34.49851157671829,
+        "relative_delta_l2": 0.022779295222695603,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.8.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01254671300567974,
+        "base_l2": 0.9022265722415466,
+        "relative_delta_l2": 0.013906388252906278,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.8.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.6060370022821607,
+        "base_l2": 28.85221958443975,
+        "relative_delta_l2": 0.021004865865120535,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.8.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.0427251205258554,
+        "base_l2": 3.8186024392492133,
+        "relative_delta_l2": 0.011188679943926217,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.8.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.561628242418394,
+        "base_l2": 56.55880807053281,
+        "relative_delta_l2": 0.02761069930029172,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.8.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011451269741575771,
+        "base_l2": 1.2167841301672364,
+        "relative_delta_l2": 0.009411093930031693,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.8.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.023468690912037706,
+        "base_l2": 26.742948571811308,
+        "relative_delta_l2": 0.0008775655701920293,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.8.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.011877287422815033,
+        "base_l2": 2.21291457689207,
+        "relative_delta_l2": 0.005367259787992404,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.8.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.8.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359292,
+        "changed": true,
+        "delta_l2": 1.1445898304710012,
+        "base_l2": 55.39921649927171,
+        "relative_delta_l2": 0.020660758451088352,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.9.attention.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.013136871582445893,
+        "base_l2": 1.7178427645503216,
+        "relative_delta_l2": 0.0076473073400781955,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.9.attention.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.023770522843794845,
+        "base_l2": 22.6060574476711,
+        "relative_delta_l2": 0.00105151121104683,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.9.attention.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01301642782605672,
+        "base_l2": 1.7389873391444817,
+        "relative_delta_l2": 0.007485061870812888,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.9.attention.output.dense.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.5603198338531615,
+        "base_l2": 24.714851890411257,
+        "relative_delta_l2": 0.022671381416230603,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.key.bias",
+        "base_parameter": "bert.encoder.layer.9.attention.self.key.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.02391469144628354,
+        "base_l2": 0.16806830476333642,
+        "relative_delta_l2": 0.1422915015413451,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.key.weight",
+        "base_parameter": "bert.encoder.layer.9.attention.self.key.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589823,
+        "changed": true,
+        "delta_l2": 0.6891660376537015,
+        "base_l2": 33.51289141283078,
+        "relative_delta_l2": 0.020564207043915247,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.query.bias",
+        "base_parameter": "bert.encoder.layer.9.attention.self.query.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.017795466005692765,
+        "base_l2": 3.890942688001402,
+        "relative_delta_l2": 0.004573561584592108,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.query.weight",
+        "base_parameter": "bert.encoder.layer.9.attention.self.query.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.6999154314266118,
+        "base_l2": 34.060534005696276,
+        "relative_delta_l2": 0.020549162009895622,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.value.bias",
+        "base_parameter": "bert.encoder.layer.9.attention.self.value.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012361548128977481,
+        "base_l2": 0.7326959061550037,
+        "relative_delta_l2": 0.016871321410607643,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.attention.self.value.weight",
+        "base_parameter": "bert.encoder.layer.9.attention.self.value.weight",
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 589824,
+        "changed_elements": 589824,
+        "changed": true,
+        "delta_l2": 0.5439136804741266,
+        "base_l2": 27.445002333536387,
+        "relative_delta_l2": 0.019818314236741453,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.intermediate.dense.bias",
+        "base_parameter": "bert.encoder.layer.9.intermediate.dense.bias",
+        "shape": [
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 3072,
+        "changed_elements": 3072,
+        "changed": true,
+        "delta_l2": 0.04325333107553192,
+        "base_l2": 3.537449058319512,
+        "relative_delta_l2": 0.012227266135128373,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.intermediate.dense.weight",
+        "base_parameter": "bert.encoder.layer.9.intermediate.dense.weight",
+        "shape": [
+          3072,
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.5313630482933152,
+        "base_l2": 56.90939930503513,
+        "relative_delta_l2": 0.026908789532027723,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.output.LayerNorm.bias",
+        "base_parameter": "bert.encoder.layer.9.output.LayerNorm.beta",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.012958369368219655,
+        "base_l2": 1.3982896406410812,
+        "relative_delta_l2": 0.009267299843742362,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.output.LayerNorm.weight",
+        "base_parameter": "bert.encoder.layer.9.output.LayerNorm.gamma",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.024110117099458074,
+        "base_l2": 26.766835310175974,
+        "relative_delta_l2": 0.0009007458976777919,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.output.dense.bias",
+        "base_parameter": "bert.encoder.layer.9.output.dense.bias",
+        "shape": [
+          768
+        ],
+        "dtype": "torch.float32",
+        "numel": 768,
+        "changed_elements": 768,
+        "changed": true,
+        "delta_l2": 0.01297813329015008,
+        "base_l2": 2.011194844340297,
+        "relative_delta_l2": 0.00645294677771865,
+        "zero_base_norm": false
+      },
+      {
+        "checkpoint_parameter": "encoder.encoder.layer.9.output.dense.weight",
+        "base_parameter": "bert.encoder.layer.9.output.dense.weight",
+        "shape": [
+          768,
+          3072
+        ],
+        "dtype": "torch.float32",
+        "numel": 2359296,
+        "changed_elements": 2359294,
+        "changed": true,
+        "delta_l2": 1.1327822751502379,
+        "base_l2": 56.64071580636107,
+        "relative_delta_l2": 0.01999943431193396,
+        "zero_base_norm": false
+      }
+    ]
+  },
+  "inference_checks": [
+    {
+      "id": "fictional-short",
+      "characters": 63,
+      "entities": 7,
+      "windows_used": 1,
+      "raw_window_bio_legal": true,
+      "decoded_lengths_match_character_masks": true,
+      "finite_active_emissions": true,
+      "entity_offsets_and_text_exact": true,
+      "merged_entities_nonoverlapping": true,
+      "merged_bio_legal": true,
+      "raw_windows_checked": 1,
+      "raw_window_character_counts": [
+        63
+      ]
+    },
+    {
+      "id": "fictional-long",
+      "characters": 716,
+      "entities": 128,
+      "windows_used": 4,
+      "raw_window_bio_legal": true,
+      "decoded_lengths_match_character_masks": true,
+      "finite_active_emissions": true,
+      "entity_offsets_and_text_exact": true,
+      "merged_entities_nonoverlapping": true,
+      "merged_bio_legal": true,
+      "raw_windows_checked": 4,
+      "raw_window_character_counts": [
+        245,
+        248,
+        254,
+        113
+      ]
+    }
+  ],
+  "scope_note": "Verifies actual encoder weight updates and inference mechanics; fictional demos are not gold labels and do not establish clinical correctness or extraction accuracy."
+}

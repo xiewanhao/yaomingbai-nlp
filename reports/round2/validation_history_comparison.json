@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-05T17:35:26.246669+00:00",
+  "new_best_epoch": 2,
+  "new_best_validation_f1": 0.9917789706820827,
+  "v1_historical_validation_f1": 0.9901435370835363,
+  "difference_percentage_points": 0.1635433598546343,
+  "per_type": {
+    "COND": {
+      "v1_historical_f1": 0.961000735835173,
+      "new_validation_f1": 0.9574780058651027,
+      "difference_percentage_points": -0.3522729970070304
+    },
+    "DOSE": {
+      "v1_historical_f1": 0.9835698282300225,
+      "new_validation_f1": 0.9909570459683497,
+      "difference_percentage_points": 0.7387217738327179
+    },
+    "DURATION": {
+      "v1_historical_f1": 0.962962962962963,
+      "new_validation_f1": 0.9703989703989704,
+      "difference_percentage_points": 0.7436007436007364
+    },
+    "FREQ": {
+      "v1_historical_f1": 0.9973004242190513,
+      "new_validation_f1": 0.9961508852963818,
+      "difference_percentage_points": -0.11495389226694464
+    },
+    "MODAL": {
+      "v1_historical_f1": 0.9980448533640023,
+      "new_validation_f1": 0.9985038554494188,
+      "difference_percentage_points": 0.045900208541649334
+    },
+    "POP": {
+      "v1_historical_f1": 0.9952328566189953,
+      "new_validation_f1": 0.996695630889732,
+      "difference_percentage_points": 0.14627742707367108
+    },
+    "ROUTE": {
+      "v1_historical_f1": 0.9690893901420217,
+      "new_validation_f1": 0.9731768650461022,
+      "difference_percentage_points": 0.4087474904080568
+    }
+  },
+  "scope": "Provisional validation comparison to historical v1; final matched-batch re-evaluation is queued. No test metrics or external-model superiority claim."
+}

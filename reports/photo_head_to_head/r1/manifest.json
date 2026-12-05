@@ -1,0 +1,740 @@
+[
+  {
+    "id": "2331-0",
+    "file": "2331-0.jpeg",
+    "drug": "前列通片",
+    "pid": 2331,
+    "page": "https://www.jianke.com/product/2331.html",
+    "url": "https://img.tianditao.com/mall/product/202605/048e18e50cdb4b89b41cb0a31e6f5f48.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "b8a4ba7c3b1135808a850c31a8b5caaffe13af8863523a3a5880c01c0fdd803a"
+  },
+  {
+    "id": "2331-1",
+    "file": "2331-1.jpeg",
+    "drug": "前列通片",
+    "pid": 2331,
+    "page": "https://www.jianke.com/product/2331.html",
+    "url": "https://img.tianditao.com/mall/product/202312/cf0ccb0f3b64465c9a073b4fdbcf7ac4.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "2d8b135ffcfdb293b075af04c0565e1377ca38687db7167784102397c8bfef79"
+  },
+  {
+    "id": "2331-2",
+    "file": "2331-2.jpeg",
+    "drug": "前列通片",
+    "pid": 2331,
+    "page": "https://www.jianke.com/product/2331.html",
+    "url": "https://img.tianditao.com/mall/product/202312/d5f039751cf84243964b5c3f779aa1bd.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "0bbcfffcd31bcaba4e4d2841e4f8e73d6ef6461142b53fb0e46e013b307f44ed"
+  },
+  {
+    "id": "2331-3",
+    "file": "2331-3.jpeg",
+    "drug": "前列通片",
+    "pid": 2331,
+    "page": "https://www.jianke.com/product/2331.html",
+    "url": "https://img.tianditao.com/mall/product/202312/ec15bbd251414830b57f3abebd9cd007.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "951c44b99392c332004c3913fa8a067c87da07118cc27d34593e1201d85ec7bd"
+  },
+  {
+    "id": "75355-0",
+    "file": "75355-0.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/mall/product/202605/cc330c5f601e4abb8992d60fdfdf0404.jpg",
+    "sha256": "6842dababd98faaf6c4a3066510604c9878c8662ae01369cf8bd85b92b9bfec8"
+  },
+  {
+    "id": "75355-1",
+    "file": "75355-1.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/upload/prodimage/201610/2016102515318477.jpg",
+    "sha256": "1985182a50e074aa4a0eeffd41f48de97ee184d04d58e11a0660fe368d4e4e6b"
+  },
+  {
+    "id": "75355-2",
+    "file": "75355-2.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/upload/prodimage/201610/2016102515310961.jpg",
+    "sha256": "55b5a967c8339d04e395fc9724540e6e50cdcfe0a7f764f080fcdb1f570a1908"
+  },
+  {
+    "id": "75355-3",
+    "file": "75355-3.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/upload/prodimage/201610/20161025153121899.jpg",
+    "sha256": "d5afe976ca705dae34fa06b226e2301895dff3f1c7550b55e63fb42182c196c1"
+  },
+  {
+    "id": "75355-4",
+    "file": "75355-4.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/mall/product/202208/4996cbc9555347b98f80184b8ec4c482.jpg",
+    "sha256": "8d8f062772a89e58c735667aa98aa1e6dae46b2182334497c4c5b6ae8ccb35fc"
+  },
+  {
+    "id": "75355-5",
+    "file": "75355-5.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/mall/product/202208/ba9edad2fcf74290929e6ddccfa057e8.jpg",
+    "sha256": "04525a08de61bad92a37735635c00166c77f620b297a6b8a5c8abd19f840ff72"
+  },
+  {
+    "id": "75355-6",
+    "file": "75355-6.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/mall/product/202208/fab8c601cf4340169c0ab199f0d91cea.jpg",
+    "sha256": "d98cff0c21697d7b3ed0047a037307333b737355ca897b6b16537b4cb014019e"
+  },
+  {
+    "id": "75355-7",
+    "file": "75355-7.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/upload/prodimage/201610/20161025153130445.jpg",
+    "sha256": "981b926ffadc64a33b0f7ed6e9cf4447d4fdd2f065a7ce377829b2a01540c9ac"
+  },
+  {
+    "id": "3223-0",
+    "file": "3223-0.jpeg",
+    "drug": "维胺酯胶囊",
+    "pid": 3223,
+    "page": "https://www.jianke.com/product/3223.html",
+    "url": "https://img.tianditao.com/mall/product/202406/0cf1da00aea74375a4e0792d4efd8f4b.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "1a4251743b77abc8b00d61a5ed89f579d3f49a42635c54f8598160899ccb1014"
+  },
+  {
+    "id": "3223-1",
+    "file": "3223-1.jpeg",
+    "drug": "维胺酯胶囊",
+    "pid": 3223,
+    "page": "https://www.jianke.com/product/3223.html",
+    "url": "https://img.tianditao.com/mall/product/202406/25bf68e505aa40c0a636b26215b90c87.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "9ea10ee03a9542ad87bd69d82da73b9229b3e818c3764b1a74e3ac4e8c04b58b"
+  },
+  {
+    "id": "3223-2",
+    "file": "3223-2.jpeg",
+    "drug": "维胺酯胶囊",
+    "pid": 3223,
+    "page": "https://www.jianke.com/product/3223.html",
+    "url": "https://img.tianditao.com/mall/product/202406/26cb683c85ae483a90323218daf3ce12.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "76231a26611d51ccade2dc492056a2394bf4eb5e2627c2b7b10cede8bcb5b83d"
+  },
+  {
+    "id": "3223-3",
+    "file": "3223-3.jpeg",
+    "drug": "维胺酯胶囊",
+    "pid": 3223,
+    "page": "https://www.jianke.com/product/3223.html",
+    "url": "https://img.tianditao.com/mall/product/202406/592b7074ac5b46d6b60099a90a751a59.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f8a714ffa6afae0647d0107cbbaef861252abf3874ca2cfbb790720cf23f9940"
+  },
+  {
+    "id": "900696-0",
+    "file": "900696-0.png",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/f5830ff9c0bc436f999f410d1dd175c7.png",
+    "sha256": "54c12729b36581c4722f2314411fb15567dd8b421f03a4c44189cc6904034d8b"
+  },
+  {
+    "id": "900696-1",
+    "file": "900696-1.png",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/97b6227989fe452e82484cbe0e3e2d0e.png",
+    "sha256": "bcd57165981c4b16f8607b70b31f17075b1c13444e157fe630583e55b3c01db1"
+  },
+  {
+    "id": "900696-2",
+    "file": "900696-2.jpeg",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/c9273c7ab6534109827109f7ba6e31b6.jpg",
+    "sha256": "465227ffabd3b042130549206777bfbafb8c78367859803201e0fdd4e38c182b"
+  },
+  {
+    "id": "900696-3",
+    "file": "900696-3.jpeg",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/2f075f7aa53540e8b352e436bd9b013e.jpg",
+    "sha256": "b919cd8319f11e12810dcb8622328714d56efc73ac41f8408880ec5ff29604bb"
+  },
+  {
+    "id": "900696-4",
+    "file": "900696-4.jpeg",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/21e5a9bb35c94ef7a66a3a6fe60ce944.jpg",
+    "sha256": "834fe817baf2c55da0b9b416f585db18f58d2c8efe395fb639ad39353987bf36"
+  },
+  {
+    "id": "900696-5",
+    "file": "900696-5.jpeg",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/107424408528442f84279c637755500e.jpg",
+    "sha256": "3f0cb5a36d04edf2d480714067d5ebb91b8e140d1d8ae02c73d844da16093585"
+  },
+  {
+    "id": "900696-6",
+    "file": "900696-6.jpeg",
+    "drug": "Orgie斗牛XXXL男士赋活修护膏-加强款",
+    "pid": 900696,
+    "page": "https://www.jianke.com/product/900696.html",
+    "url": "https://image.jianke.com/mall/product/202507/a1acc3f79b9a488790defdf8757625e6.jpg",
+    "sha256": "73d680a7f4d97e67ca09a2f314d3420d57dee6d86c95f2625fc5aa835131d556"
+  },
+  {
+    "id": "889862-0",
+    "file": "889862-0.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202606/0e42dc36ef384e76ad57c858ae923690.jpg",
+    "sha256": "50dde18b34f6306d15dac70bc860005c8e79cdde625a49cfc17d1c8274a1517f"
+  },
+  {
+    "id": "889862-1",
+    "file": "889862-1.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202602/b5ee35c577c84b84b1688f8228099712.jpg",
+    "sha256": "60e2ce6ba4d2af7ca459f5c9c5a3c2a3c491afd7b7f957277f6ce93e0608bc68"
+  },
+  {
+    "id": "889862-2",
+    "file": "889862-2.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202606/8d827e65eb7042c0a38ef13e19a1169e.jpg",
+    "sha256": "3f37041a712bda544bcec4d82ee254650fd9d6b55f2730c1a140e1499e051090"
+  },
+  {
+    "id": "889862-3",
+    "file": "889862-3.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202602/9dd95cc1a8d54020b9ea2c9c181ff8c9.jpg",
+    "sha256": "5db132d8c710cc7f42a402e36d37b3101b02fb961a6bdbfcff6f5c93d7484712"
+  },
+  {
+    "id": "889862-4",
+    "file": "889862-4.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202602/fb4953a3150a4f8ba286455d7f158b53.jpg",
+    "sha256": "caf48955b758e0b7046948a9249ab570ed0d5a377f1064b4a26bcd2b9731795a"
+  },
+  {
+    "id": "889862-5",
+    "file": "889862-5.png",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202602/aabba052754f4df8b4f12293e1e3498e.png",
+    "sha256": "8c66892cd99efd32ade2530f0958dee77a0ab25475a7c3a6b2d0f5156f5cc9cc"
+  },
+  {
+    "id": "889862-6",
+    "file": "889862-6.jpeg",
+    "drug": "男士修护膏精华液",
+    "pid": 889862,
+    "page": "https://www.jianke.com/product/889862.html",
+    "url": "https://image.jianke.com/mall/product/202602/6fcbdad02f304e168223bea2cd7de28a.jpg",
+    "sha256": "3e63639f9c6c222d423869e183a64f3e7613eac99083953a98f4a85bda1a2128"
+  },
+  {
+    "id": "1765-0",
+    "file": "1765-0.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202606/a6e92320cdae4675add3aa832bcfe988.jpg",
+    "sha256": "7d907b705207db5d838b77b57ec425b18d7c49fa6a0ba501ce3ca91e59dcfd4d"
+  },
+  {
+    "id": "1765-1",
+    "file": "1765-1.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202412/c9845e756bf64eb5ad04036887e3e5c6.jpg",
+    "sha256": "0435d06dbc5679b81183e15628e1acd90c71e0f03570d86311e00e941d35a069"
+  },
+  {
+    "id": "1765-2",
+    "file": "1765-2.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202412/0a04f341e96442da9c24e18a952d739f.jpg",
+    "sha256": "3cc88b23ab6b0a672293707a2c2d63fb39d3a95854d20c43c2387bf0c1593957"
+  },
+  {
+    "id": "1765-3",
+    "file": "1765-3.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202412/989439310f014e889ef5c4a7d70fca31.jpg",
+    "sha256": "60ca6fee674c5ad4c6c8eb5249f219f399a1784972e25001705aa490d4634cf3"
+  },
+  {
+    "id": "1765-4",
+    "file": "1765-4.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202412/f772070461104483b4a19be9fbbbc586.jpg",
+    "sha256": "de25b779d4b9d6b969592bff6ada3f40d0cf09be017c40dff68ea2a7a752a833"
+  },
+  {
+    "id": "50509-0",
+    "file": "50509-0.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202608/d47eafb2469b4a328d8390fd5b7a1e73.jpg",
+    "sha256": "1b229024b74779626b1b0ecfddacbc609f88b1d8c9ebe2a7fa51c713c0a06e01"
+  },
+  {
+    "id": "50509-1",
+    "file": "50509-1.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/2153da0333d64c7fb6e0b390fc7a7d63.jpg",
+    "sha256": "ae72d00404d4ca26afa50f2d389c3723bcb34c3b48fb1e27eabe7718d612de29"
+  },
+  {
+    "id": "50509-2",
+    "file": "50509-2.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/e48cf16abacc4779a128fbd0d255563f.jpg",
+    "sha256": "ae72d00404d4ca26afa50f2d389c3723bcb34c3b48fb1e27eabe7718d612de29"
+  },
+  {
+    "id": "50509-3",
+    "file": "50509-3.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/2f403fafbcd44d12b8f84aeac5536a48.jpg",
+    "sha256": "b2630b399c24f5f187eb47689cce3e0a0a0a20962afaf7b05771d3f95c3f2a7f"
+  },
+  {
+    "id": "50509-4",
+    "file": "50509-4.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/8592d0f89ccb40a5a508c11d09a5e288.jpg",
+    "sha256": "13f911f703493b29c706e222df639fb5bc5406abf6801ad727071b2a63775b38"
+  },
+  {
+    "id": "50509-5",
+    "file": "50509-5.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/3025fb69d1f14f869382d37c75a43a89.jpg",
+    "sha256": "83a6db784b8c8744fa004ecbc4aa58e6dc2fcf367f52df5c0878b891774ef6fb"
+  },
+  {
+    "id": "6904-0",
+    "file": "6904-0.jpeg",
+    "drug": "阿德福韦酯片",
+    "pid": 6904,
+    "page": "https://www.jianke.com/product/6904.html",
+    "url": "https://img.tianditao.com/mall/product/202606/c2a7a763e1c34d7384b3f20f9e5dd8b9.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "cb7fc2a7d2a4ce46d51caa7c55f32deb4ff1931967a7097e3f7fc836b1f6b026"
+  },
+  {
+    "id": "6904-1",
+    "file": "6904-1.jpeg",
+    "drug": "阿德福韦酯片",
+    "pid": 6904,
+    "page": "https://www.jianke.com/product/6904.html",
+    "url": "https://img.tianditao.com/mall/product/202006/b3cb7938da17439bbdd57b8551b26e9a.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "1341177853bf50ccdc6e3a18c52d064327481ece989615070ae524f9a3056e03"
+  },
+  {
+    "id": "6904-2",
+    "file": "6904-2.jpeg",
+    "drug": "阿德福韦酯片",
+    "pid": 6904,
+    "page": "https://www.jianke.com/product/6904.html",
+    "url": "https://img.tianditao.com/mall/product/202006/fa006b2173174b3197da078e3a7d1349.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f85d3c091e329012b596a119c192d5dce358cab10abd361b6885800dd9c099ee"
+  },
+  {
+    "id": "196-0",
+    "file": "196-0.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202605/7e000a312d77486d98d23cfa1e5089b6.jpg",
+    "sha256": "e13e4c24e4d00f8dd3c7f897a0da833b7b90ab1a0826da6daf321d74fc31e5a2"
+  },
+  {
+    "id": "196-1",
+    "file": "196-1.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202305/31ccac54b18346b89cad5fcd8a958fd0.jpg",
+    "sha256": "e28225a22990896ac73bfd42e7638b1a8669e9e26c442f4e27169e39e6b79b24"
+  },
+  {
+    "id": "196-2",
+    "file": "196-2.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202403/e473a8ef916c426082efb0060ce0fcf6.jpg",
+    "sha256": "c98989ecde13b58d10189332bfa4a44dbf1dafdfbfd82d6e6de3546d8f7b94dc"
+  },
+  {
+    "id": "196-3",
+    "file": "196-3.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202403/0ecba14619ec4b30bb46bbac2f7affba.jpg",
+    "sha256": "a1cd122782ef0ef40551a4146773e4e54061d282e90ec8468dab05eba1a46524"
+  },
+  {
+    "id": "196-4",
+    "file": "196-4.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202403/d4d9a8494e1141dfac08b23587670c14.jpg",
+    "sha256": "56b989f6c7e4c666c6eed0c575dd82299d2a03810643664e34c6648fccdc1b27"
+  },
+  {
+    "id": "196-5",
+    "file": "196-5.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202403/77351b38b35c494a963a071be5d314fd.jpg",
+    "sha256": "36342c0609d76bc48f2534e15a60ea812c028853218a2bf251018e1bafad1abd"
+  },
+  {
+    "id": "196-6",
+    "file": "196-6.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202305/b0524d757c75424fb5b92297cab758dc.jpg",
+    "sha256": "f9f8b0b16a077572efbf00b4400bc6592517ae5a5978f9d132ee4ab80307e8ca"
+  },
+  {
+    "id": "196-7",
+    "file": "196-7.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202305/8c3c311a3a3646c9be0f3f973dbf63a0.jpg",
+    "sha256": "26da1a707bb23d973fc2c15c83bfcd78fa342519eab7b8d71a51cf9682247676"
+  },
+  {
+    "id": "623-0",
+    "file": "623-0.jpeg",
+    "drug": "葡萄糖酸氯己定软膏",
+    "pid": 623,
+    "page": "https://www.jianke.com/product/623.html",
+    "url": "https://image.jianke.com/mall/product/202107/c8b4a6600cc24b05be1a5c25e3a5779d.jpg",
+    "sha256": "2184201bc1175a143556bc943f89fa93b1b5cec8b4b9cef402b8c9ded7a74910"
+  },
+  {
+    "id": "623-1",
+    "file": "623-1.jpeg",
+    "drug": "葡萄糖酸氯己定软膏",
+    "pid": 623,
+    "page": "https://www.jianke.com/product/623.html",
+    "url": "https://image.jianke.com/mall/product/202107/d5d453e58091479ba494e2027a7964ed.jpg",
+    "sha256": "0f38b61c7e9f72b76cb8400be59c4f8257739057197431d9478dd204c8410cd0"
+  },
+  {
+    "id": "166527-0",
+    "file": "166527-0.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202605/e8af072adc2a4bba92dd3a40271c79fb.jpg",
+    "sha256": "46c471026d808d60e1653b80f09d88a690db9bc7112b2969f06d44cb95f500dc"
+  },
+  {
+    "id": "166527-1",
+    "file": "166527-1.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/664c3a1ae51b40e9980fc45ea459fa2e.jpg",
+    "sha256": "3854ee597370782687d469ea46c707468630f88e7d55aa717aa034153288b1a8"
+  },
+  {
+    "id": "166527-2",
+    "file": "166527-2.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/b638e4b229fd4beb8ed6e31aa0743e4b.jpg",
+    "sha256": "7556a40d43f17c9f3fa818f420982be038b640607a830683f82541285df0859c"
+  },
+  {
+    "id": "166527-3",
+    "file": "166527-3.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/13ee3a39b41b40b9b227e38c807b8b6e.jpg",
+    "sha256": "90a549822901660bcf65d541eab534b490a08c6fe8b5f523187fa42bd660f091"
+  },
+  {
+    "id": "166527-4",
+    "file": "166527-4.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/595ae54660f94fac918c889ae8184323.jpg",
+    "sha256": "7ad031dad7622c72b6e09ca63ca3877865cd64486f18d6b4586fbb78de2b54f1"
+  },
+  {
+    "id": "166527-5",
+    "file": "166527-5.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/546668e2110a4b3cb345bd3ca15133bf.jpg",
+    "sha256": "655e631aa971b30652ae89a9a859289300132060040677f7ff3a4c8924dfee6b"
+  },
+  {
+    "id": "11267-0",
+    "file": "11267-0.jpeg",
+    "drug": "脑立清丸",
+    "pid": 11267,
+    "page": "https://www.jianke.com/product/11267.html",
+    "url": "https://image.jianke.com/mall/product/202607/ea10b1343f0b49df91050fdc12b0164d.jpg",
+    "sha256": "1ef3fed46d89ced8fc529722221a0b6835f6fb686f9e0fed3c4264f8e2a1c037"
+  },
+  {
+    "id": "11267-1",
+    "file": "11267-1.jpeg",
+    "drug": "脑立清丸",
+    "pid": 11267,
+    "page": "https://www.jianke.com/product/11267.html",
+    "url": "https://image.jianke.com/upload/prodimage/201606/201667164078.jpg",
+    "sha256": "9d6f3bc6141e7b38f3e9692a92f1afca9c33ebce3b44427b39468c5525612b83"
+  },
+  {
+    "id": "11267-2",
+    "file": "11267-2.jpeg",
+    "drug": "脑立清丸",
+    "pid": 11267,
+    "page": "https://www.jianke.com/product/11267.html",
+    "url": "https://image.jianke.com/upload/prodimage/201606/20166716349359.jpg",
+    "sha256": "bef3f7554b9b31bc3eda12e8a4c12655f134310b183d6159189684d191add76c"
+  },
+  {
+    "id": "11267-3",
+    "file": "11267-3.jpeg",
+    "drug": "脑立清丸",
+    "pid": 11267,
+    "page": "https://www.jianke.com/product/11267.html",
+    "url": "https://image.jianke.com/upload/prodimage/201606/20166716354656.jpg",
+    "sha256": "0ea2875f5f0489b20e6f9181fc9e3290b50ba5073a2bbb5218c55c44a02fc968"
+  },
+  {
+    "id": "183108-0",
+    "file": "183108-0.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/product/202608/304b4f1ff14c4a549dec78fb297139c7.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f456ac64160e1a6ee7a9709ca1c0e86266bb675a5f31ccede9901d37c601e376"
+  },
+  {
+    "id": "183108-1",
+    "file": "183108-1.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/watermark/202311/dcc173f0080c4e5caf28dd52a81433d8.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "7021665701d7628b53d904260daadb701b13b169894da7100be4ebf92b5bd296"
+  },
+  {
+    "id": "183108-2",
+    "file": "183108-2.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/watermark/202311/74d9d70cf818462eaffb4f538d438612.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "02471d629073b4238c372b680d06d7b3a8ce5dbe620612e4389ca6676e78e333"
+  },
+  {
+    "id": "183108-3",
+    "file": "183108-3.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/product/202208/470002f3d2b74717b6465cdc16d75db8.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "e87928f783b72e207c92633958a8025147baf46b92393d936decb9959f40099c"
+  },
+  {
+    "id": "183108-4",
+    "file": "183108-4.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/watermark/202311/6b7dc223fc35464697859a2fd78b8ca9.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f138c71d63fcda92dfd800c8219422102aaf55e5654a11718178d88bee0a7645"
+  },
+  {
+    "id": "53745-0",
+    "file": "53745-0.jpeg",
+    "drug": "转移因子口服溶液",
+    "pid": 53745,
+    "page": "https://www.jianke.com/product/53745.html",
+    "url": "https://img.tianditao.com/mall/product/202605/8c99f2c8a2b0449ab7c0dceb4d6e97ef.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "25c8b8f8111d359d66cbb6f337b10ff78c083a1acde859d4b602958aae686a03"
+  },
+  {
+    "id": "53745-1",
+    "file": "53745-1.jpeg",
+    "drug": "转移因子口服溶液",
+    "pid": 53745,
+    "page": "https://www.jianke.com/product/53745.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/201621415832228.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "1d84776ff2c3c0f4ad25c9e9cf775bd79886895c7528df9180be6c0c1e1cc231"
+  },
+  {
+    "id": "53745-2",
+    "file": "53745-2.jpeg",
+    "drug": "转移因子口服溶液",
+    "pid": 53745,
+    "page": "https://www.jianke.com/product/53745.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/4e2d78f37bd2433cad15bde491903c21.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "13227818cc70ba0d9e96b3d348e813f18cf786fd8875917d515e70f880d5d88d"
+  },
+  {
+    "id": "903833-0",
+    "file": "903833-0.jpeg",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202605/7512b549af0240a3bf17ca0d6a4cb947.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "b5758e206d295d6366dea8af7b0531a4ba3af3a2bf92b73b71b10c2a6367b1d4"
+  },
+  {
+    "id": "903833-1",
+    "file": "903833-1.png",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/6932f82f4dce42dda763b170844484c0.png?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "bdfab8e812f500af51f7bee0d5fad1cfd21049030769e250908828d126e7a7ed"
+  },
+  {
+    "id": "903833-2",
+    "file": "903833-2.png",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/ada5757df41349f7a007a168e44a1b7e.png?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "c6c1c1724fd562a91f591f2632aeee487e378f0045be0e4fcef86ec99d69d391"
+  },
+  {
+    "id": "903833-3",
+    "file": "903833-3.png",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/111f42253a7246c8906c11b025fd7761.png?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "84d30285d2e80830e8805522ec17e50828f6a381b70bef35ad65168523ac4111"
+  },
+  {
+    "id": "903833-4",
+    "file": "903833-4.jpeg",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/ae25c01c67f742ee9ca6391ec6d095ed.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "d162eed889657cb35081e49e842678072ae497d1570bb3b6ca37beeb2ad9d5c2"
+  },
+  {
+    "id": "903833-5",
+    "file": "903833-5.jpeg",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/4bcaa2c9086140eb85e1afca8cf8f598.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "79dc409c8de1924e2de31fad64d91e1eecb5824bcbbef2e77655d127b179d0c4"
+  },
+  {
+    "id": "903833-6",
+    "file": "903833-6.jpeg",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/d753b72deeb64d9db140628c5971bb7d.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "0f7a9573df000ef1ec52e8396989c914e6a683372e6fe7d671a99d83273e677a"
+  },
+  {
+    "id": "18378-0",
+    "file": "18378-0.jpeg",
+    "drug": "枸橼酸莫沙必利片",
+    "pid": 18378,
+    "page": "https://www.jianke.com/product/18378.html",
+    "url": "https://img.tianditao.com/upload/prodimage/201601/2016129163218509.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "b98a5ec391c22d5affd95b199dcb21c2d7d392521b0b00a46cd1209b58300702"
+  },
+  {
+    "id": "18378-1",
+    "file": "18378-1.jpeg",
+    "drug": "枸橼酸莫沙必利片",
+    "pid": 18378,
+    "page": "https://www.jianke.com/product/18378.html",
+    "url": "https://img.tianditao.com/upload/prodimage/201601/2016129163219587.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f0fd2f84effa92563c16d4bd7a0f5f445cb5e6dbc649010291884693739a64d5"
+  },
+  {
+    "id": "18378-2",
+    "file": "18378-2.jpeg",
+    "drug": "枸橼酸莫沙必利片",
+    "pid": 18378,
+    "page": "https://www.jianke.com/product/18378.html",
+    "url": "https://img.tianditao.com/upload/prodimage/201601/2016129163217931.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "9f59062dbd32bb5f56f5835b044cf99d0a96217542695b929f401f33c145182c"
+  }
+]

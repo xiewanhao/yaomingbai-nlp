@@ -1,0 +1,56 @@
+{
+  "by_field": {
+    "local": {
+      "DOSE": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 1
+      },
+      "FREQ": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 1
+      },
+      "DURATION": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "deepseek": {
+      "DOSE": {
+        "tp": 22,
+        "fp": 2,
+        "fn": 4
+      },
+      "FREQ": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 1
+      },
+      "DURATION": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "distinct_instructions": {
+    "local": {
+      "tp": 39,
+      "fn": 1,
+      "fp": 0,
+      "exact": 15
+    },
+    "deepseek": {
+      "tp": 39,
+      "fn": 1,
+      "fp": 2,
+      "exact": 14
+    }
+  },
+  "repeated_layout": [
+    "3504-4"
+  ],
+  "notes": "Merge the four instructions printed twice in prose and table. Keep doses applying to different age groups as separate reference items, even when the number is identical."
+}

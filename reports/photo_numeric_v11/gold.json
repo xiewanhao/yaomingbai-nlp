@@ -1,0 +1,203 @@
+[
+  {
+    "id": "4418-1",
+    "drug": "复方铝酸铋片",
+    "pid": 4418,
+    "file": "4418-1.jpeg",
+    "url": "https://image.jianke.com/mall/product/202506/ca99ab01ef244d6e837d6a58e141ab2f.jpg",
+    "page": "https://www.jianke.com/product/4418.html",
+    "sha256": "3627dcb33a4f037afa95fc74f843aaa9dc76dbdd09e6d2cf0e4cac1c0c35f788",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "160366-1",
+    "drug": "苯甲酸利扎曲普坦片",
+    "pid": 160366,
+    "file": "160366-1.jpeg",
+    "url": "https://img.tianditao.com/mall/product/202504/d69580ee774240caa31c2a21105f4e95.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/160366.html",
+    "sha256": "97a30c18922aae7ac44894e42f3f73c577db47c7829e71b66b5c8e7b1f6156ac",
+    "entities": []
+  },
+  {
+    "id": "2310-3",
+    "drug": "木香顺气丸",
+    "pid": 2310,
+    "file": "2310-3.jpeg",
+    "url": "https://image.jianke.com/upload/prodimage/201610/201610219659181.jpg",
+    "page": "https://www.jianke.com/product/2310.html",
+    "sha256": "747592b428def29234cfd302d1b418e5d8826009f5b24829ab6e15bc5b192210",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "6~9克"
+      },
+      {
+        "label": "DOSE",
+        "text": "1袋~1袋半"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      }
+    ]
+  },
+  {
+    "id": "5915-1",
+    "drug": "藿香正气滴丸",
+    "pid": 5915,
+    "file": "5915-1.jpeg",
+    "url": "https://image.jianke.com/mall/product/202311/e9a50d51a8964f2f8cffe5ad0cb41b57.jpg",
+    "page": "https://www.jianke.com/product/5915.html",
+    "sha256": "ce3d86b24cf044b97abfc2e305aa6c9b4b26debbc3421b8fb10f8d42fdd3251f",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "2561-1",
+    "drug": "养血生发胶囊",
+    "pid": 2561,
+    "file": "2561-1.jpeg",
+    "url": "https://img.tianditao.com/mall/product/202312/62517cf8f52341bda28cda6529a298ef.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/2561.html",
+    "sha256": "d967e4d087624b0396cbab6a7d5a0473f3315f4a331e0a403e311ca15a01c3d1",
+    "entities": []
+  },
+  {
+    "id": "51574-9",
+    "drug": "气血康口服液",
+    "pid": 51574,
+    "file": "51574-9.jpeg",
+    "url": "https://image.jianke.com/upload/prodimage/201702/2017215154447824.jpg",
+    "page": "https://www.jianke.com/product/51574.html",
+    "sha256": "3c9c7deeca5935db38e0d5ffd95f61a1cb3f3d8e9a10652cfe65d7f4b011e473",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10~30毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日1~2次"
+      }
+    ]
+  },
+  {
+    "id": "2818-5",
+    "drug": "脑心舒口服液",
+    "pid": 2818,
+    "file": "2818-5.jpeg",
+    "url": "https://image.jianke.com/mall/product/202208/4a0adb615e604e56bd585221987460a9.jpg",
+    "page": "https://www.jianke.com/product/2818.html",
+    "sha256": "b19fe38d331d144f9042c3f1e553a6871ff4e169732b56df3561e83196eea915",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "1支"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "27163-1",
+    "drug": "雌二醇片/雌二醇地屈孕酮片复合包装",
+    "pid": 27163,
+    "file": "27163-1.jpeg",
+    "url": "https://img.tianditao.com/mall/product/202504/0c709a1f160845d79ea7cd673e40b392.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/27163.html",
+    "sha256": "f7d5b6533fa3bee398b2e23c768887e7faa5f90ea5cf1eafec9c5d62a9967da4",
+    "entities": []
+  },
+  {
+    "id": "2559-5",
+    "drug": "养血安神片",
+    "pid": 2559,
+    "file": "2559-5.jpeg",
+    "url": "https://image.jianke.com/mall/product/202203/8b03b940fc1246498e3ba21e30ee55ef.jpg",
+    "page": "https://www.jianke.com/product/2559.html",
+    "sha256": "ce539b81f5e00be563a439769315baa5fd2a306ebccfaf3009743bf14f9a6bea",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "994-4",
+    "drug": "银黄含片",
+    "pid": 994,
+    "file": "994-4.jpeg",
+    "url": "https://image.jianke.com/upload/prodimage/201603/2016323101419947.jpg",
+    "page": "https://www.jianke.com/product/994.html",
+    "sha256": "5c66077c3681503ce6e329556ed3875c203bf8e7be5c22dbc241af3616db9632",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2片"
+      },
+      {
+        "label": "DOSE",
+        "text": "10~20片"
+      }
+    ]
+  },
+  {
+    "id": "7002-1",
+    "drug": "维生素B12片",
+    "pid": 7002,
+    "file": "7002-1.jpeg",
+    "url": "https://img.tianditao.com/mall/product/202601/d6086d73c882447a955c95549bb13238.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/7002.html",
+    "sha256": "062466c89c6c6cc70c21f8dc11e57a9057892cb37be0daff2561c28e5c80a72a",
+    "entities": []
+  },
+  {
+    "id": "14286-1",
+    "drug": "盐酸坦索罗辛缓释胶囊",
+    "pid": 14286,
+    "file": "14286-1.jpeg",
+    "url": "https://img.tianditao.com/mall/watermark/202309/2016324161034822.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/14286.html",
+    "sha256": "da94f5d320a1b39cc48a5bb324613b75e589c063da757302a3e85b3fbf1a602c",
+    "entities": []
+  },
+  {
+    "id": "604-5",
+    "drug": "复方醋酸地塞米松乳膏",
+    "pid": 604,
+    "file": "604-5.jpeg",
+    "url": "https://image.jianke.com/mall/product/202507/d43ce42adbc7452898e8c9f15bfac808.jpg",
+    "page": "https://www.jianke.com/product/604.html",
+    "sha256": "6c11da3390689fbd2c75ce19b5275e819c1a7c81859f822ef82e59ee620b8788",
+    "entities": []
+  }
+]

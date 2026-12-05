@@ -1,0 +1,41 @@
+{
+  "text": "口服，一次2片，一日3次。儿童慎用。",
+  "entities": [
+    {
+      "start": 0,
+      "end": 2,
+      "label": "ROUTE",
+      "text": "口服"
+    },
+    {
+      "start": 5,
+      "end": 7,
+      "label": "DOSE",
+      "text": "2片"
+    },
+    {
+      "start": 8,
+      "end": 12,
+      "label": "FREQ",
+      "text": "一日3次"
+    },
+    {
+      "start": 13,
+      "end": 15,
+      "label": "POP",
+      "text": "儿童"
+    },
+    {
+      "start": 15,
+      "end": 17,
+      "label": "MODAL",
+      "text": "慎用"
+    }
+  ],
+  "windows_used": 1,
+  "window_overlap_characters": 48,
+  "offset_convention": "python_unicode_character_half_open",
+  "decoder": "softmax",
+  "window_merge_note": null,
+  "entities_touching_internal_window_edge": 0
+}

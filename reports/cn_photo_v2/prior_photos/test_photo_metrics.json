@@ -1,0 +1,101 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v2\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v1",
+  "photo_refinement": true,
+  "device": "cuda",
+  "photos": 15,
+  "regions": 27,
+  "strict": {
+    "tp": 31,
+    "fp": 2,
+    "fn": 1,
+    "support": 32,
+    "predicted": 33,
+    "precision": 0.9393939393939394,
+    "recall": 0.96875,
+    "f1": 0.9538461538461539
+  },
+  "normalized_content": {
+    "tp": 31,
+    "fp": 2,
+    "fn": 1,
+    "support": 32,
+    "predicted": 33,
+    "precision": 0.9393939393939394,
+    "recall": 0.96875,
+    "f1": 0.9538461538461539
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "support": 6,
+      "predicted": 7,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231
+    },
+    "FREQ": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "support": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "support": 7,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "predicted": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "POP": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 1,
+      "support": 11,
+      "predicted": 11,
+      "precision": 0.9090909090909091,
+      "recall": 0.9090909090909091,
+      "f1": 0.9090909090909091
+    },
+    "COND": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

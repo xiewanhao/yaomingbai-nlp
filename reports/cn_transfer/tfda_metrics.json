@@ -1,0 +1,350 @@
+{
+  "baseline": {
+    "precision": 0.7391304347826086,
+    "recall": 0.3434343434343434,
+    "f1": 0.4689655172413793,
+    "support": 99,
+    "predicted": 46,
+    "tp": 34,
+    "fp": 12,
+    "fn": 65,
+    "macro_f1": 0.4640007051771758,
+    "token_accuracy": 0.7316433566433567,
+    "sentence_exact_match": 0.2608695652173913,
+    "sentence_count": 46,
+    "character_count": 1144,
+    "per_type": {
+      "COND": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "predicted": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "DOSE": {
+        "precision": 0.9230769230769231,
+        "recall": 0.46153846153846156,
+        "f1": 0.6153846153846155,
+        "support": 26,
+        "predicted": 13,
+        "tp": 12,
+        "fp": 1,
+        "fn": 14
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1,
+        "predicted": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "FREQ": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 20,
+        "predicted": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 15
+      },
+      "MODAL": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "support": 10,
+        "predicted": 7,
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "POP": {
+        "precision": 0.5,
+        "recall": 0.34615384615384615,
+        "f1": 0.40909090909090906,
+        "support": 26,
+        "predicted": 18,
+        "tp": 9,
+        "fp": 9,
+        "fn": 17
+      },
+      "ROUTE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      }
+    }
+  },
+  "baseline_t2s": {
+    "precision": 0.7209302325581395,
+    "recall": 0.31313131313131315,
+    "f1": 0.4366197183098592,
+    "support": 99,
+    "predicted": 43,
+    "tp": 31,
+    "fp": 12,
+    "fn": 68,
+    "macro_f1": 0.4475171886936593,
+    "token_accuracy": 0.7263986013986014,
+    "sentence_exact_match": 0.2391304347826087,
+    "sentence_count": 46,
+    "character_count": 1144,
+    "per_type": {
+      "COND": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "predicted": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "DOSE": {
+        "precision": 0.9,
+        "recall": 0.34615384615384615,
+        "f1": 0.5,
+        "support": 26,
+        "predicted": 10,
+        "tp": 9,
+        "fp": 1,
+        "fn": 17
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1,
+        "predicted": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "FREQ": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 20,
+        "predicted": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 15
+      },
+      "MODAL": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "support": 10,
+        "predicted": 7,
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "POP": {
+        "precision": 0.5,
+        "recall": 0.34615384615384615,
+        "f1": 0.40909090909090906,
+        "support": 26,
+        "predicted": 18,
+        "tp": 9,
+        "fp": 9,
+        "fn": 17
+      },
+      "ROUTE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12
+      }
+    }
+  },
+  "adapted": {
+    "precision": 0.7636363636363637,
+    "recall": 0.42424242424242425,
+    "f1": 0.5454545454545455,
+    "support": 99,
+    "predicted": 55,
+    "tp": 42,
+    "fp": 13,
+    "fn": 57,
+    "macro_f1": 0.5300646904529837,
+    "token_accuracy": 0.7622377622377622,
+    "sentence_exact_match": 0.2826086956521739,
+    "sentence_count": 46,
+    "character_count": 1144,
+    "per_type": {
+      "COND": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "predicted": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "DOSE": {
+        "precision": 0.9375,
+        "recall": 0.5769230769230769,
+        "f1": 0.7142857142857143,
+        "support": 26,
+        "predicted": 16,
+        "tp": 15,
+        "fp": 1,
+        "fn": 11
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1,
+        "predicted": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "FREQ": {
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "support": 20,
+        "predicted": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 11
+      },
+      "MODAL": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "support": 10,
+        "predicted": 7,
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "POP": {
+        "precision": 0.5,
+        "recall": 0.34615384615384615,
+        "f1": 0.40909090909090906,
+        "support": 26,
+        "predicted": 18,
+        "tp": 9,
+        "fp": 9,
+        "fn": 17
+      },
+      "ROUTE": {
+        "precision": 0.5,
+        "recall": 0.08333333333333333,
+        "f1": 0.14285714285714285,
+        "support": 12,
+        "predicted": 2,
+        "tp": 1,
+        "fp": 1,
+        "fn": 11
+      }
+    }
+  },
+  "adapted_t2s": {
+    "precision": 0.7346938775510204,
+    "recall": 0.36363636363636365,
+    "f1": 0.48648648648648646,
+    "support": 99,
+    "predicted": 49,
+    "tp": 36,
+    "fp": 13,
+    "fn": 63,
+    "macro_f1": 0.4848357880812242,
+    "token_accuracy": 0.7508741258741258,
+    "sentence_exact_match": 0.2608695652173913,
+    "sentence_count": 46,
+    "character_count": 1144,
+    "per_type": {
+      "COND": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "predicted": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "DOSE": {
+        "precision": 0.9090909090909091,
+        "recall": 0.38461538461538464,
+        "f1": 0.5405405405405405,
+        "support": 26,
+        "predicted": 11,
+        "tp": 10,
+        "fp": 1,
+        "fn": 16
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1,
+        "predicted": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "FREQ": {
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "support": 20,
+        "predicted": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 11
+      },
+      "MODAL": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "support": 10,
+        "predicted": 7,
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "POP": {
+        "precision": 0.5,
+        "recall": 0.34615384615384615,
+        "f1": 0.40909090909090906,
+        "support": 26,
+        "predicted": 18,
+        "tp": 9,
+        "fp": 9,
+        "fn": 17
+      },
+      "ROUTE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12,
+        "predicted": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 12
+      }
+    }
+  }
+}

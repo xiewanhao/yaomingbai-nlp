@@ -1,0 +1,29 @@
+{
+  "id": "1cd9041c-12d5-4eeb-ae64-b8cc4a9af80f",
+  "object": "chat.completion",
+  "created": 1796229401,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1～2片\",\"evidence\":\"【用法用量】口服，成人，一次1～2片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 34,
+    "total_tokens": 772,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "da8c88d4094dd88e359a32960d9eddbf750f765f9b483856cd934616c9f9ec2e"
+}

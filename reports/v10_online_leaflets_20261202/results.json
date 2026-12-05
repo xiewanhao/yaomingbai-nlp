@@ -1,0 +1,515 @@
+{
+  "reference_sha256": "a6f00affa02d9497fade9104f13de5614c93fec3cfa71adc120151018d777409",
+  "pages": 10,
+  "lines": 22,
+  "overall": {
+    "tp": 28,
+    "fp": 5,
+    "fn": 22,
+    "precision": 0.8484848484848485,
+    "recall": 0.56,
+    "f1": 0.6746987951807228
+  },
+  "by_drug": {
+    "盐酸多巴酚丁胺注射液": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6
+    },
+    "注射用盐酸罗沙替丁醋酸酯": {
+      "tp": 8,
+      "fp": 2,
+      "fn": 4,
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1": 0.7272727272727273
+    },
+    "通宣理肺丸": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "盐酸倍他司汀片": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.6363636363636364,
+      "f1": 0.7777777777777778
+    },
+    "藿香正气丸": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "琥珀酸美托洛尔缓释片": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 11,
+      "precision": 0.5,
+      "recall": 0.15384615384615385,
+      "f1": 0.23529411764705882
+    }
+  },
+  "by_label": {
+    "POP": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 7,
+      "precision": 0.875,
+      "recall": 0.5,
+      "f1": 0.6363636363636364
+    },
+    "COND": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DOSE": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846154
+    },
+    "ROUTE": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "f1": 0.7692307692307693
+    },
+    "FREQ": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231
+    },
+    "MODAL": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.46153846153846156,
+      "f1": 0.631578947368421
+    }
+  },
+  "details": {
+    "instruction-001-p1": {
+      "tp": [
+        {
+          "start": 441,
+          "end": 443,
+          "label": "POP",
+          "text": "成人"
+        }
+      ],
+      "fp": [
+        {
+          "start": 530,
+          "end": 543,
+          "label": "COND",
+          "text": "偶用每分钟>15ug/kg"
+        }
+      ],
+      "fn": [
+        {
+          "start": 479,
+          "end": 493,
+          "label": "DOSE",
+          "text": "每分钟2.5-10ug/kg"
+        },
+        {
+          "start": 497,
+          "end": 510,
+          "label": "DOSE",
+          "text": "每分\n钟15ug/kg以下"
+        },
+        {
+          "start": 532,
+          "end": 543,
+          "label": "DOSE",
+          "text": "每分钟>15ug/kg"
+        }
+      ]
+    },
+    "instruction-001-p2": {
+      "tp": [
+        {
+          "start": 476,
+          "end": 487,
+          "label": "POP",
+          "text": "肥厚性梗阻性心肌病患者"
+        },
+        {
+          "start": 506,
+          "end": 520,
+          "label": "POP",
+          "text": "有盐酸多巴酚丁胺过敏史的患者"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    "instruction-005-p1": {
+      "tp": [
+        {
+          "start": 452,
+          "end": 454,
+          "label": "POP",
+          "text": "成人"
+        },
+        {
+          "start": 454,
+          "end": 458,
+          "label": "FREQ",
+          "text": "1日2次"
+        },
+        {
+          "start": 459,
+          "end": 465,
+          "label": "FREQ",
+          "text": "间隔12小时"
+        },
+        {
+          "start": 469,
+          "end": 473,
+          "label": "DOSE",
+          "text": "75mg"
+        },
+        {
+          "start": 515,
+          "end": 519,
+          "label": "ROUTE",
+          "text": "静脉滴注"
+        }
+      ],
+      "fp": [
+        {
+          "start": 534,
+          "end": 536,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 540,
+          "end": 542,
+          "label": "ROUTE",
+          "text": "口服"
+        }
+      ],
+      "fn": [
+        {
+          "start": 500,
+          "end": 506,
+          "label": "ROUTE",
+          "text": "缓慢静脉推注"
+        },
+        {
+          "start": 532,
+          "end": 537,
+          "label": "COND",
+          "text": "能够口服后"
+        },
+        {
+          "start": 537,
+          "end": 548,
+          "label": "MODAL",
+          "text": "应改用口服药物进行治疗"
+        }
+      ]
+    },
+    "instruction-005-p2": {
+      "tp": [
+        {
+          "start": 2,
+          "end": 9,
+          "label": "POP",
+          "text": "肾功能障碍患者"
+        },
+        {
+          "start": 834,
+          "end": 846,
+          "label": "POP",
+          "text": "对本品中任何成份过敏患者"
+        },
+        {
+          "start": 846,
+          "end": 848,
+          "label": "MODAL",
+          "text": "禁用"
+        }
+      ],
+      "fp": [],
+      "fn": [
+        {
+          "start": 26,
+          "end": 38,
+          "label": "MODAL",
+          "text": "应减少剂量或延长给药间隔"
+        }
+      ]
+    },
+    "instruction-006-p1": {
+      "tp": [
+        {
+          "start": 289,
+          "end": 291,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 294,
+          "end": 296,
+          "label": "DOSE",
+          "text": "2丸"
+        },
+        {
+          "start": 297,
+          "end": 303,
+          "label": "FREQ",
+          "text": "一日2～3次"
+        },
+        {
+          "start": 323,
+          "end": 327,
+          "label": "MODAL",
+          "text": "尚不明确"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    "instruction-008-p1": {
+      "tp": [
+        {
+          "start": 393,
+          "end": 395,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 396,
+          "end": 402,
+          "label": "FREQ",
+          "text": "每日2～4次"
+        },
+        {
+          "start": 406,
+          "end": 410,
+          "label": "DOSE",
+          "text": "1～2片"
+        },
+        {
+          "start": 415,
+          "end": 419,
+          "label": "MODAL",
+          "text": "不得超过"
+        }
+      ],
+      "fp": [],
+      "fn": [
+        {
+          "start": 405,
+          "end": 406,
+          "label": "MODAL",
+          "text": "限"
+        },
+        {
+          "start": 419,
+          "end": 423,
+          "label": "DOSE",
+          "text": "48mg"
+        },
+        {
+          "start": 424,
+          "end": 427,
+          "label": "DOSE",
+          "text": "12片"
+        }
+      ]
+    },
+    "instruction-008-p2": {
+      "tp": [
+        {
+          "start": 301,
+          "end": 311,
+          "label": "POP",
+          "text": "对本品任何成份过敏者"
+        },
+        {
+          "start": 311,
+          "end": 313,
+          "label": "MODAL",
+          "text": "禁用"
+        },
+        {
+          "start": 322,
+          "end": 324,
+          "label": "MODAL",
+          "text": "禁用"
+        }
+      ],
+      "fp": [],
+      "fn": [
+        {
+          "start": 315,
+          "end": 322,
+          "label": "POP",
+          "text": "嗜铬细胞瘤患者"
+        }
+      ]
+    },
+    "instruction-009-p1": {
+      "tp": [
+        {
+          "start": 283,
+          "end": 285,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 288,
+          "end": 290,
+          "label": "DOSE",
+          "text": "6克"
+        },
+        {
+          "start": 291,
+          "end": 295,
+          "label": "FREQ",
+          "text": "一日2次"
+        },
+        {
+          "start": 315,
+          "end": 319,
+          "label": "MODAL",
+          "text": "尚不明确"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    "instruction-010-p2": {
+      "tp": [
+        {
+          "start": 182,
+          "end": 184,
+          "label": "ROUTE",
+          "text": "口服"
+        },
+        {
+          "start": 185,
+          "end": 189,
+          "label": "FREQ",
+          "text": "一天一次"
+        }
+      ],
+      "fp": [
+        {
+          "start": 212,
+          "end": 215,
+          "label": "COND",
+          "text": "服用时"
+        }
+      ],
+      "fn": [
+        {
+          "start": 193,
+          "end": 195,
+          "label": "FREQ",
+          "text": "早晨"
+        },
+        {
+          "start": 198,
+          "end": 202,
+          "label": "MODAL",
+          "text": "可开服用"
+        },
+        {
+          "start": 204,
+          "end": 211,
+          "label": "MODAL",
+          "text": "不能咀嚼或压碎"
+        },
+        {
+          "start": 215,
+          "end": 226,
+          "label": "MODAL",
+          "text": "应该用至少半杯液体送服"
+        },
+        {
+          "start": 247,
+          "end": 251,
+          "label": "MODAL",
+          "text": "应个体化"
+        }
+      ]
+    },
+    "instruction-010-p3": {
+      "tp": [],
+      "fp": [
+        {
+          "start": 543,
+          "end": 550,
+          "label": "POP",
+          "text": "心力衰竭患\n者"
+        }
+      ],
+      "fn": [
+        {
+          "start": 497,
+          "end": 502,
+          "label": "POP",
+          "text": "心源性休克"
+        },
+        {
+          "start": 503,
+          "end": 522,
+          "label": "POP",
+          "text": "病态窦房结综合征(没有永久起搏器保护)"
+        },
+        {
+          "start": 523,
+          "end": 533,
+          "label": "POP",
+          "text": "Ⅱ、Ⅲ度房室传导阻滞"
+        },
+        {
+          "start": 534,
+          "end": 563,
+          "label": "POP",
+          "text": "不稳定的、失代偿性心力衰竭患\n者(肺水肿、低灌注或低血压)"
+        },
+        {
+          "start": 564,
+          "end": 588,
+          "label": "POP",
+          "text": "持续地或间歇地接受β受体激动剂正变力性治疗的患者"
+        },
+        {
+          "start": 589,
+          "end": 602,
+          "label": "POP",
+          "text": "有症状的心动过缓或低血\n压"
+        }
+      ]
+    }
+  }
+}

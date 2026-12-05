@@ -1,0 +1,252 @@
+{
+  "results": {
+    "reviewed7": {
+      "precision": 0.9387755102040817,
+      "recall": 0.6764705882352942,
+      "f1": 0.7863247863247864,
+      "support": 68,
+      "predicted": 49,
+      "tp": 46,
+      "fp": 3,
+      "fn": 22,
+      "macro_f1": 0.732712279510309,
+      "token_accuracy": 0.8835294117647059,
+      "sentence_exact_match": 0.5681818181818182,
+      "sentence_count": 44,
+      "character_count": 850,
+      "per_type": {
+        "COND": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "predicted": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "DOSE": {
+          "precision": 1.0,
+          "recall": 0.8125,
+          "f1": 0.896551724137931,
+          "support": 16,
+          "predicted": 13,
+          "tp": 13,
+          "fp": 0,
+          "fn": 3
+        },
+        "DURATION": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 3,
+          "predicted": 4,
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        },
+        "FREQ": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091,
+          "support": 18,
+          "predicted": 15,
+          "tp": 15,
+          "fp": 0,
+          "fn": 3
+        },
+        "MODAL": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307692,
+          "support": 7,
+          "predicted": 6,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2
+        },
+        "POP": {
+          "precision": 0.6666666666666666,
+          "recall": 0.25,
+          "f1": 0.36363636363636365,
+          "support": 8,
+          "predicted": 3,
+          "tp": 2,
+          "fp": 1,
+          "fn": 6
+        },
+        "ROUTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 14,
+          "predicted": 7,
+          "tp": 7,
+          "fp": 0,
+          "fn": 7
+        }
+      }
+    },
+    "reviewed7_below_similarity_0.8": {
+      "precision": 0.9361702127659575,
+      "recall": 0.676923076923077,
+      "f1": 0.7857142857142858,
+      "support": 65,
+      "predicted": 47,
+      "tp": 44,
+      "fp": 3,
+      "fn": 21,
+      "macro_f1": 0.735663721838837,
+      "token_accuracy": 0.8795031055900621,
+      "sentence_exact_match": 0.5609756097560976,
+      "sentence_count": 41,
+      "character_count": 805,
+      "per_type": {
+        "COND": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "predicted": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "DOSE": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923,
+          "support": 14,
+          "predicted": 12,
+          "tp": 12,
+          "fp": 0,
+          "fn": 2
+        },
+        "DURATION": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 3,
+          "predicted": 4,
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        },
+        "FREQ": {
+          "precision": 1.0,
+          "recall": 0.8235294117647058,
+          "f1": 0.9032258064516129,
+          "support": 17,
+          "predicted": 14,
+          "tp": 14,
+          "fp": 0,
+          "fn": 3
+        },
+        "MODAL": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307692,
+          "support": 7,
+          "predicted": 6,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2
+        },
+        "POP": {
+          "precision": 0.6666666666666666,
+          "recall": 0.25,
+          "f1": 0.36363636363636365,
+          "support": 8,
+          "predicted": 3,
+          "tp": 2,
+          "fp": 1,
+          "fn": 6
+        },
+        "ROUTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 14,
+          "predicted": 7,
+          "tp": 7,
+          "fp": 0,
+          "fn": 7
+        }
+      }
+    },
+    "wanchuang_population": {
+      "precision": 0.5961538461538461,
+      "recall": 0.62,
+      "f1": 0.607843137254902,
+      "support": 50,
+      "predicted": 52,
+      "tp": 31,
+      "fp": 21,
+      "fn": 19,
+      "macro_f1": 0.607843137254902,
+      "token_accuracy": 0.9877630605795737,
+      "sentence_exact_match": 0.65625,
+      "sentence_count": 32,
+      "character_count": 14873,
+      "per_type": {
+        "POP": {
+          "precision": 0.5961538461538461,
+          "recall": 0.62,
+          "f1": 0.607843137254902,
+          "support": 50,
+          "predicted": 52,
+          "tp": 31,
+          "fp": 21,
+          "fn": 19
+        }
+      }
+    },
+    "mmc_dosage": {
+      "precision": 0.4342105263157895,
+      "recall": 0.10963455149501661,
+      "f1": 0.17506631299734746,
+      "support": 301,
+      "predicted": 76,
+      "tp": 33,
+      "fp": 43,
+      "fn": 268,
+      "macro_f1": 0.17506631299734746,
+      "token_accuracy": 0.9935161557235136,
+      "sentence_exact_match": 0.9591272280270436,
+      "sentence_count": 3254,
+      "character_count": 287638,
+      "per_type": {
+        "DOSE": {
+          "precision": 0.4342105263157895,
+          "recall": 0.10963455149501661,
+          "f1": 0.17506631299734746,
+          "support": 301,
+          "predicted": 76,
+          "tp": 33,
+          "fp": 43,
+          "fn": 268
+        }
+      }
+    }
+  },
+  "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38",
+  "model": "models\\yaomingbai-ner-v2-silver-dev-b8\\best",
+  "reviews_sha256": "ebca44c39aaedd7b1709dad2f513761b18b9453245c3589b410cef94b0ca7f5d",
+  "wc_audit": {
+    "raw": 1255,
+    "outside_heldout_groups": 1223,
+    "conflicting_duplicate_groups": 0
+  },
+  "mmc_audit": {
+    "raw": 3498,
+    "duplicate_text": 243,
+    "earlier_exact_text": 1,
+    "conflicting_duplicate_groups": 0
+  },
+  "near_duplicate_review_ids": [
+    "wc-225-378",
+    "wc-286-176",
+    "wc-427-130"
+  ],
+  "native_heldout_groups": 30
+}

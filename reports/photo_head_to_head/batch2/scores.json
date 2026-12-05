@@ -1,0 +1,462 @@
+{
+  "totals": {
+    "local": {
+      "tp": 12,
+      "fp": 3,
+      "fn": 1,
+      "exact": 13,
+      "n": 16,
+      "unreadable": 0
+    },
+    "deepseek": {
+      "tp": 10,
+      "fp": 4,
+      "fn": 3,
+      "exact": 12,
+      "n": 16,
+      "unreadable": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "963-4",
+      "drug": "清音丸",
+      "gold": [
+        "DOSE 1",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "3071-1",
+      "drug": "天麻素片",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "674685-2",
+      "drug": "丹栀逍遥丸",
+      "gold": [
+        "DOSE 1~1.5",
+        "DOSE 6~9",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DURATION 1"
+        ]
+      },
+      "deepseek": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 2,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DOSE 1~1.5",
+          "DOSE 6~9"
+        ],
+        "extra": [
+          "DOSE 1~1.5~6~9"
+        ]
+      }
+    },
+    {
+      "id": "6854-1",
+      "drug": "双歧杆菌三联活菌胶囊",
+      "gold": [
+        "DOSE 2~4",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "170182-1",
+      "drug": "抑眩宁胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "21263-1",
+      "drug": "坤复康胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "13666-3",
+      "drug": "茵胆平肝胶囊",
+      "gold": [
+        "DOSE 2",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "866560-7",
+      "drug": "地衣芽孢杆菌活菌胶囊",
+      "gold": [
+        "DOSE 2",
+        "DOSE 1",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "FREQ 3"
+        ]
+      }
+    },
+    {
+      "id": "286172-1",
+      "drug": "脑力静胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "877232-7",
+      "drug": "消痛贴膏",
+      "gold": [
+        "DURATION 24"
+      ],
+      "local": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DURATION 24"
+        ],
+        "extra": [
+          "FREQ 24"
+        ]
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DURATION 24"
+        ],
+        "extra": [
+          "DOSE 24"
+        ]
+      }
+    },
+    {
+      "id": "48171-1",
+      "drug": "肾骨胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "64-1",
+      "drug": "桂枝茯苓胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "6268-5",
+      "drug": "复方金银花颗粒",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 10"
+        ]
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "389019-2",
+      "drug": "马应龙麝香痔疮膏",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DURATION 3"
+        ]
+      }
+    },
+    {
+      "id": "11829-1",
+      "drug": "铝镁加混悬液",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "226921-1",
+      "drug": "复方杜仲片",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    }
+  ]
+}

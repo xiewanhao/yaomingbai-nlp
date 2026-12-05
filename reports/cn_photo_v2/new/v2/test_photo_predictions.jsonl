@@ -1,0 +1,74 @@
+{"id": "L000", "photo_id": "1754-0", "text": "小儿质写。", "gold": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L001", "photo_id": "1754-0", "text": "乳酸菌素片", "gold": [], "predicted": []}
+{"id": "L002", "photo_id": "3460-8", "text": "【用法用量】口服°成人每日3次，每次一汤匙", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 11, "label": "POP", "text": "成人"}, {"start": 11, "end": 15, "label": "FREQ", "text": "每日3次"}, {"start": 18, "end": 21, "label": "DOSE", "text": "一汤匙"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 11, "label": "POP", "text": "成人"}, {"start": 11, "end": 15, "label": "FREQ", "text": "每日3次"}]}
+{"id": "L003", "photo_id": "3460-8", "text": "儿童酌减。", "gold": [{"start": 0, "end": 2, "label": "POP", "text": "儿童"}, {"start": 2, "end": 4, "label": "MODAL", "text": "酌减"}], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "儿童"}]}
+{"id": "L004", "photo_id": "3460-0", "text": "*请遵医嘱并在药师指导下使用", "gold": [{"start": 2, "end": 5, "label": "MODAL", "text": "遵医嘱"}, {"start": 6, "end": 14, "label": "MODAL", "text": "在药师指导下使用"}], "predicted": [{"start": 2, "end": 5, "label": "MODAL", "text": "遵医嘱"}]}
+{"id": "L005", "photo_id": "3460-0", "text": "京都念慈巷总厂有限公司", "gold": [], "predicted": []}
+{"id": "L006", "photo_id": "3460-0", "text": "京都念慈", "gold": [], "predicted": []}
+{"id": "L007", "photo_id": "192137-0", "text": "36小时长效爱力加满", "gold": [], "predicted": []}
+{"id": "L009", "photo_id": "192137-0", "text": "支持使用广东个人医保账号支付", "gold": [], "predicted": []}
+{"id": "L008", "photo_id": "192137-5", "text": "请仔细阅读说明书并在医师指导下使", "gold": [], "predicted": []}
+{"id": "L010", "photo_id": "192137-1", "text": "原装进口", "gold": [], "predicted": []}
+{"id": "L011", "photo_id": "24030-0", "text": "江苏联环药业股份有限公司", "gold": [], "predicted": []}
+{"id": "L012", "photo_id": "24030-0", "text": "国药准字H2004", "gold": [], "predicted": []}
+{"id": "L013", "photo_id": "1042-0", "text": "3次，疗程3~5天。", "gold": [{"start": 5, "end": 9, "label": "DURATION", "text": "3~5天"}], "predicted": [{"start": 5, "end": 9, "label": "DURATION", "text": "3~5天"}]}
+{"id": "L014", "photo_id": "1042-0", "text": "装】钠钙玻璃管制口服液体瓶装，每支装10毫升，每盒8支。", "gold": [], "predicted": []}
+{"id": "L015", "photo_id": "1042-0", "text": "四磨汤口服液", "gold": [], "predicted": []}
+{"id": "L016", "photo_id": "1042-0", "text": "次3~5毫升，一日3次，疗程2天；幼儿一次10毫升，一日", "gold": [{"start": 1, "end": 6, "label": "DOSE", "text": "3~5毫升"}, {"start": 7, "end": 11, "label": "FREQ", "text": "一日3次"}, {"start": 14, "end": 16, "label": "DURATION", "text": "2天"}, {"start": 17, "end": 19, "label": "POP", "text": "幼儿"}, {"start": 21, "end": 25, "label": "DOSE", "text": "10毫升"}, {"start": 26, "end": 31, "label": "FREQ", "text": "一日\n3次"}], "predicted": [{"start": 7, "end": 11, "label": "FREQ", "text": "一日3次"}, {"start": 14, "end": 16, "label": "DURATION", "text": "2天"}, {"start": 21, "end": 25, "label": "DOSE", "text": "10毫升"}, {"start": 26, "end": 31, "label": "FREQ", "text": "一日\n3次"}]}
+{"id": "L017", "photo_id": "1042-0", "text": "【用法用量】口服，成人一次20毫升，一日3次，疗程一周；新生儿一", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 11, "label": "POP", "text": "成人"}, {"start": 13, "end": 17, "label": "DOSE", "text": "20毫升"}, {"start": 18, "end": 22, "label": "FREQ", "text": "一日3次"}, {"start": 25, "end": 27, "label": "DURATION", "text": "一周"}, {"start": 28, "end": 31, "label": "POP", "text": "新生儿"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 11, "label": "POP", "text": "成人"}, {"start": 13, "end": 17, "label": "DOSE", "text": "20毫升"}, {"start": 18, "end": 22, "label": "FREQ", "text": "一日3次"}, {"start": 25, "end": 27, "label": "DURATION", "text": "一周"}, {"start": 28, "end": 31, "label": "POP", "text": "新生儿"}]}
+{"id": "L018", "photo_id": "1042-0", "text": "藏】密封，置阴凉处（不超过20℃）。", "gold": [], "predicted": [{"start": 10, "end": 13, "label": "MODAL", "text": "不超过"}]}
+{"id": "L019", "photo_id": "1042-2", "text": "生产地址：益阳市慧山区银城大道2688号", "gold": [], "predicted": []}
+{"id": "L020", "photo_id": "1042-1", "text": "便秘；中老年气滞、食积证，症见皖腹胀满、腹痛、便", "gold": [{"start": 3, "end": 6, "label": "POP", "text": "中老年"}], "predicted": []}
+{"id": "L021", "photo_id": "24123-2", "text": "【成份】地氯雷他定", "gold": [], "predicted": []}
+{"id": "L022", "photo_id": "24123-0", "text": "隐私配送", "gold": [], "predicted": []}
+{"id": "L023", "photo_id": "884660-1", "text": "【用法用量】口服。6岁以上儿童一次0.5~1片；成人一次1~2片，一日3次。详见说明书", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 15, "label": "POP", "text": "6岁以上儿童"}, {"start": 17, "end": 23, "label": "DOSE", "text": "0.5~1片"}, {"start": 24, "end": 26, "label": "POP", "text": "成人"}, {"start": 28, "end": 32, "label": "DOSE", "text": "1~2片"}, {"start": 33, "end": 37, "label": "FREQ", "text": "一日3次"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 15, "label": "POP", "text": "6岁以上儿童"}, {"start": 17, "end": 23, "label": "DOSE", "text": "0.5~1片"}, {"start": 24, "end": 26, "label": "POP", "text": "成人"}, {"start": 28, "end": 32, "label": "DOSE", "text": "1~2片"}, {"start": 33, "end": 37, "label": "FREQ", "text": "一日3次"}]}
+{"id": "L024", "photo_id": "884660-1", "text": "藏】遮光，密封保存。请勿放在儿童容易接触的地方。", "gold": [], "predicted": [{"start": 14, "end": 16, "label": "POP", "text": "儿童"}]}
+{"id": "L025", "photo_id": "884660-0", "text": "复方对乙酰氨基酚片I", "gold": [], "predicted": []}
+{"id": "L026", "photo_id": "884660-3", "text": "上市许可持有人：拜耳医药保健有限公司注册地址：北京市北京经济技术开发区荣京东街7号", "gold": [], "predicted": []}
+{"id": "L027", "photo_id": "6456-8", "text": "口服。成人，一次1片，一日2次。", "gold": [{"start": 0, "end": 2, "label": "ROUTE", "text": "口服"}, {"start": 3, "end": 5, "label": "POP", "text": "成人"}, {"start": 8, "end": 10, "label": "DOSE", "text": "1片"}, {"start": 11, "end": 15, "label": "FREQ", "text": "一日2次"}], "predicted": [{"start": 0, "end": 2, "label": "ROUTE", "text": "口服"}, {"start": 3, "end": 5, "label": "POP", "text": "成人"}, {"start": 8, "end": 10, "label": "DOSE", "text": "1片"}, {"start": 11, "end": 15, "label": "FREQ", "text": "一日2次"}]}
+{"id": "L029", "photo_id": "6456-8", "text": "[不良反", "gold": [], "predicted": []}
+{"id": "L030", "photo_id": "6456-8", "text": "传真号码：0431-84668666、82909994", "gold": [], "predicted": []}
+{"id": "L028", "photo_id": "6456-3", "text": "每天2粒", "gold": [{"start": 0, "end": 2, "label": "FREQ", "text": "每天"}, {"start": 2, "end": 4, "label": "DOSE", "text": "2粒"}], "predicted": []}
+{"id": "L031", "photo_id": "13774-0", "text": "复方阿嗪米RX处方药", "gold": [], "predicted": []}
+{"id": "L032", "photo_id": "13774-1", "text": "（成份】每片内", "gold": [], "predicted": []}
+{"id": "L033", "photo_id": "5280-3", "text": "成人一次2片，若持续疼痛或发热，", "gold": [{"start": 0, "end": 2, "label": "POP", "text": "成人"}, {"start": 4, "end": 6, "label": "DOSE", "text": "2片"}, {"start": 7, "end": 15, "label": "COND", "text": "若持续疼痛或发热"}], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "成人"}, {"start": 4, "end": 6, "label": "DOSE", "text": "2片"}, {"start": 7, "end": 15, "label": "COND", "text": "若持续疼痛或发热"}]}
+{"id": "L039", "photo_id": "5280-3", "text": "时不超过4次。儿童用药请详见说明", "gold": [{"start": 7, "end": 9, "label": "POP", "text": "儿童"}], "predicted": [{"start": 1, "end": 4, "label": "MODAL", "text": "不超过"}, {"start": 7, "end": 9, "label": "POP", "text": "儿童"}]}
+{"id": "L034", "photo_id": "5280-5", "text": "【用法用量】口服，12岁以上儿童及成人一次2片，若持续疼旅或发热，可间隔4~6小时重复用药1", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 16, "label": "POP", "text": "12岁以上儿童"}, {"start": 17, "end": 19, "label": "POP", "text": "成人"}, {"start": 21, "end": 23, "label": "DOSE", "text": "2片"}, {"start": 24, "end": 32, "label": "COND", "text": "若持续疼旅或发热"}, {"start": 34, "end": 48, "label": "FREQ", "text": "间隔4~6小时重复用药1\n次"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 9, "end": 16, "label": "POP", "text": "12岁以上儿童"}, {"start": 17, "end": 19, "label": "POP", "text": "成人"}, {"start": 21, "end": 23, "label": "DOSE", "text": "2片"}, {"start": 24, "end": 32, "label": "COND", "text": "若持续疼旅或发热"}]}
+{"id": "L035", "photo_id": "5280-5", "text": "11.儿童必须在成人监护下使用。", "gold": [{"start": 3, "end": 5, "label": "POP", "text": "儿童"}, {"start": 5, "end": 13, "label": "MODAL", "text": "必须在成人监护下"}], "predicted": [{"start": 3, "end": 5, "label": "POP", "text": "儿童"}]}
+{"id": "L036", "photo_id": "5280-5", "text": "1-6小时重复用药1次，", "gold": [{"start": 0, "end": 11, "label": "FREQ", "text": "1-6小时重复用药1次"}], "predicted": []}
+{"id": "L040", "photo_id": "5280-5", "text": "3.对阿司匹林过敏的哮喘患者禁用。", "gold": [{"start": 2, "end": 14, "label": "POP", "text": "对阿司匹林过敏的哮喘患者"}, {"start": 14, "end": 16, "label": "MODAL", "text": "禁用"}], "predicted": [{"start": 10, "end": 14, "label": "POP", "text": "哮喘患者"}, {"start": 14, "end": 16, "label": "MODAL", "text": "禁用"}]}
+{"id": "L042", "photo_id": "5280-5", "text": "通用名称：布洛芬片", "gold": [], "predicted": []}
+{"id": "L037", "photo_id": "5280-6", "text": "3.本品与地高辛、甲氨螺呤、口服降血糖药物同用时，能使这些药物的血药浓度增高，不宜同用，", "gold": [{"start": 2, "end": 24, "label": "COND", "text": "本品与地高辛、甲氨螺呤、口服降血糖药物同用时"}, {"start": 39, "end": 43, "label": "MODAL", "text": "不宜同用"}], "predicted": [{"start": 39, "end": 41, "label": "MODAL", "text": "不宜"}]}
+{"id": "L038", "photo_id": "5280-6", "text": "【包装】口服固体药用高密度聚乙烯瓶每瓶100片", "gold": [], "predicted": []}
+{"id": "L041", "photo_id": "5280-4", "text": "【注意事项】本品为对症治疗药，不", "gold": [], "predicted": []}
+{"id": "L043", "photo_id": "2756-4", "text": "【包装】口服固体药用高密度", "gold": [], "predicted": []}
+{"id": "L045", "photo_id": "2756-4", "text": "【批准文号】国药准字Z44022919", "gold": [], "predicted": []}
+{"id": "L044", "photo_id": "2756-3", "text": "更多健康资讯", "gold": [], "predicted": []}
+{"id": "L046", "photo_id": "610-1", "text": "购买时请认准", "gold": [], "predicted": []}
+{"id": "L047", "photo_id": "610-1", "text": "控制质量好", "gold": [], "predicted": []}
+{"id": "L048", "photo_id": "5363-0", "text": "海口市制药厂有限公司", "gold": [], "predicted": []}
+{"id": "L049", "photo_id": "5363-0", "text": "（薄膜衣）", "gold": [], "predicted": []}
+{"id": "L050", "photo_id": "16407-0", "text": "朗致集团", "gold": [], "predicted": []}
+{"id": "L051", "photo_id": "899786-0", "text": "正品保障", "gold": [], "predicted": []}
+{"id": "L052", "photo_id": "899786-0", "text": "枸地氯雷他定片（贝雪）", "gold": [], "predicted": []}
+{"id": "L053", "photo_id": "3318-0", "text": "迪血重庆华邦制药有限公司", "gold": [], "predicted": []}
+{"id": "L054", "photo_id": "3318-0", "text": "盐酸左西替利嗪片", "gold": [], "predicted": []}
+{"id": "L055", "photo_id": "2669-0", "text": "云南腾冲东方红制药有限公司", "gold": [], "predicted": []}
+{"id": "L056", "photo_id": "2669-4", "text": "国药准字Z53021222", "gold": [], "predicted": []}
+{"id": "L057", "photo_id": "5100-1", "text": "批准文号：国药准字Z20060120", "gold": [], "predicted": []}
+{"id": "L058", "photo_id": "5100-1", "text": "仙河制药", "gold": [], "predicted": []}
+{"id": "L059", "photo_id": "1139-2", "text": "广药白云山", "gold": [], "predicted": []}
+{"id": "L060", "photo_id": "1139-0", "text": "广州白云山敬修堂药业股份有限公司", "gold": [], "predicted": []}
+{"id": "L061", "photo_id": "1-1", "text": "国药准字Z44022468", "gold": [], "predicted": []}
+{"id": "L062", "photo_id": "1-2", "text": "产地址：广东省梅州市东升工业园B", "gold": [], "predicted": []}
+{"id": "L063", "photo_id": "1562-2", "text": "国药准字Z20003379", "gold": [], "predicted": []}
+{"id": "L064", "photo_id": "1484-0", "text": "有效朋至：2018.12", "gold": [], "predicted": []}
+{"id": "L065", "photo_id": "1484-0", "text": "产品批号：150115", "gold": [], "predicted": []}
+{"id": "L066", "photo_id": "659-1", "text": "鼻窦炎口服液", "gold": [], "predicted": []}
+{"id": "L068", "photo_id": "659-1", "text": "太极集团重庆桐君阁药厂有限公司", "gold": [], "predicted": []}
+{"id": "L067", "photo_id": "659-2", "text": "太极养生医馆微信公众号", "gold": [], "predicted": []}
+{"id": "L069", "photo_id": "3502-2", "text": "一日2~3次。", "gold": [{"start": 0, "end": 6, "label": "FREQ", "text": "一日2~3次"}], "predicted": [{"start": 0, "end": 6, "label": "FREQ", "text": "一日2~3次"}]}
+{"id": "L070", "photo_id": "3502-2", "text": "【用法用量】滴鼻。一次1~2滴，", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴鼻"}, {"start": 11, "end": 15, "label": "DOSE", "text": "1~2滴"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴鼻"}, {"start": 11, "end": 15, "label": "DOSE", "text": "1~2滴"}]}
+{"id": "L073", "photo_id": "3502-2", "text": "液体水剂；气芳香，略刺鼻。", "gold": [], "predicted": []}
+{"id": "L071", "photo_id": "3502-1", "text": "请将此药品放在儿童", "gold": [], "predicted": []}
+{"id": "L072", "photo_id": "3502-1", "text": "医药科技有限责任公司", "gold": [], "predicted": []}

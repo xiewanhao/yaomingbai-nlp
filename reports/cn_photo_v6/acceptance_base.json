@@ -1,0 +1,87 @@
+{
+  "cohorts": [
+    "reports\\cn_photo_v6\\new6\\base",
+    "reports\\cn_photo_v6\\new7\\base"
+  ],
+  "drugs": 53,
+  "photos": 116,
+  "regions": 217,
+  "strict": {
+    "tp": 134,
+    "fp": 17,
+    "fn": 85,
+    "support": 219,
+    "precision": 0.8874172185430463,
+    "recall": 0.6118721461187214,
+    "f1": 0.7243243243243244
+  },
+  "drug_bootstrap_95_interval": [
+    0.6508313539192399,
+    0.802547770700637
+  ],
+  "per_label": {
+    "COND": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 13,
+      "support": 13,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DOSE": {
+      "tp": 18,
+      "fp": 1,
+      "fn": 11,
+      "support": 29,
+      "precision": 0.9473684210526315,
+      "recall": 0.6206896551724138,
+      "f1": 0.75
+    },
+    "DURATION": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "support": 11,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 31,
+      "fp": 0,
+      "fn": 13,
+      "support": 44,
+      "precision": 1.0,
+      "recall": 0.7045454545454546,
+      "f1": 0.8266666666666667
+    },
+    "MODAL": {
+      "tp": 24,
+      "fp": 10,
+      "fn": 23,
+      "support": 47,
+      "precision": 0.7058823529411765,
+      "recall": 0.5106382978723404,
+      "f1": 0.5925925925925926
+    },
+    "POP": {
+      "tp": 25,
+      "fp": 0,
+      "fn": 10,
+      "support": 35,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334
+    },
+    "ROUTE": {
+      "tp": 25,
+      "fp": 6,
+      "fn": 15,
+      "support": 40,
+      "precision": 0.8064516129032258,
+      "recall": 0.625,
+      "f1": 0.704225352112676
+    }
+  }
+}

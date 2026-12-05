@@ -1,0 +1,29 @@
+{
+  "id": "2b084bba-296a-4012-802a-52efb6979912",
+  "object": "chat.completion",
+  "created": 1796281831,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"6克\",\"evidence\":\"饭后服用，一次6克\"},{\"label\":\"FREQ\",\"text\":\"2~3次\",\"evidence\":\"一日2~3次\"},{\"label\":\"DURATION\",\"text\":\"15天\",\"evidence\":\"15天为一个疗程\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 66,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a87db2b114d42dd974d32b27acc0c0158c17c1f028780a6ff8e21f9471563d95"
+}

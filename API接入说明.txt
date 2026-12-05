@@ -1,0 +1,63 @@
+豆包与DeepSeek：药明白基线评测API接入
+更新日期：2026-11-06
+
+一、已完成的代码
+src/yaomingbai/api_benchmark.py：两家官方Chat Completions接口、限时请求、顺序限速、有限重试、断点续跑、原始响应与用量日志。
+scripts/run_api_baseline.ps1：中文Windows项目的一键运行入口；密钥隐藏输入，临时存于当前进程，运行结束清除，不写入文件。
+src/yaomingbai/external_eval.py：完整测试集上的严格实体评分。
+当前只做离线模拟测试与dry-run，尚无真实API请求或外部模型分数。
+
+二、仍需由账号持有人准备的内容
+DeepSeek：开通开发者平台账号、生成API Key、确认余额和要使用的模型ID。
+豆包：在火山方舟开通模型服务、生成API Key、复制有权限调用的模型ID或推理接入点ID。
+网页版聊天账号不代表已经具备API调用权限。注册、充值及实名验证需由本人完成。
+不要把API Key发给聊天助手，不要把它写入报告或Git仓库。
+
+三、官方地址
+DeepSeek文档：https://api-docs.deepseek.com/api/create-chat-completion/
+DeepSeek接口：https://api.deepseek.com/chat/completions
+豆包文档：https://docs.volcengine.com/docs/ark/chat-api?lang=zh
+豆包接口：https://ark.cn-beijing.volces.com/api/v3/chat/completions
+豆包控制台/API Key管理：https://ark.volcengine.com/region:cn-beijing/apikey
+参数和可用模型以账号控制台和官方文档为准。代码不猜测用户账号有权使用的模型。
+
+四、先预览，零网络请求、零API费用
+在项目目录PowerShell执行：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider deepseek -Model deepseek-flash -DryRun
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider doubao -Model 你的豆包模型或接入点ID -DryRun
+DryRun只核对冻结输入和显示配置，不读取密钥、不调用API、不创建真实实验结果。
+
+五、配置好账号后先测试1条
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider deepseek -Model deepseek-flash -Limit 1 -OutputDir reports/api_runs/deepseek_run1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider doubao -Model 你的豆包模型或接入点ID -Limit 1 -OutputDir reports/api_runs/doubao_run1
+出现隐藏输入提示时，在本机终端粘贴对应密钥。若已在当前进程设置DEEPSEEK_API_KEY或ARK_API_KEY则直接读取。
+每次真实请求会按提供方计费。先核对模型、返回内容、用量，再运行全量；本文不预估或承诺具体费用。
+这1条只检验接口连通性，不用于评判模型效果或修改测试提示词。
+
+六、用相同配置续跑完整3600条
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider deepseek -Model deepseek-flash -Limit 3600 -OutputDir reports/api_runs/deepseek_run1 -Resume
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_api_baseline.ps1 -Provider doubao -Model 你的豆包模型或接入点ID -Limit 3600 -OutputDir reports/api_runs/doubao_run1 -Resume
+模型ID必须与首轮完全一致。已保存的成功响应不会重复调用；完成全量后脚本自动调用评分器。
+输出attempts.jsonl（所有尝试与原始HTTP响应）、responses.jsonl（每样本最终原文回复）、run_metadata.json（版本、参数、时间与覆盖率）、evaluation/（全量评分结果）。
+用量保留在原始响应和最终记录usage中；延迟记录在attempts.jsonl。费用需结合当时账号账单和模型计价，不凭token数编造金额。
+
+七、错误与恢复规则
+只对超时/连接异常、HTTP429、5xx重试，默认每条最多3次。鉴权/余额/模型/参数错误400/401/402/403/404保存记录后停止。
+HTTP成功但JSON内容错误不会重试，不修复答案。失败样本仍计入完整评分分母。
+最终错误记录在同一实验中不会按测试正确率重选答案。若修复账号或模型设置后重做，应使用新目录并保留旧记录。
+进程意外退出后若残留RUNNING.lock，先核对其中PID确实已经退出，再删除这个文件后续跑，避免并发写同一实验目录。
+若最后一行日志因系统断电损坏，保留原文件后检查修复该行；程序会拒绝静默忽略损坏日志。
+网络已经发出但响应尚未持久化时崩溃，无法保证服务端没有计费；这类不确定调用需结合账单和请求日志核对。
+
+八、实验参数与解释
+两家使用同一固定系统提示词和相同原文，只发送text，不发送样本ID、标签或本地模型答案。
+默认非流式、max_tokens=2048、thinking=disabled，temperature不传入；实际默认采样可能因模型而异，因此不能宣称完全相同的采样行为。
+某些模型不支持关闭思考或参数行为不同，会报错而不会静默改参数；先看所选模型文档。需要修改参数时直接运行Python入口并使用新目录。
+高级入口：.\.venv\Scripts\python.exe -X utf8 -m yaomingbai.api_benchmark --help
+测试集选择：脚本默认使用中文药明白 BERT-CRF 的 3600 个测试片段。英文 BERT 的四类实体测试集有 310 段。两家均应显式指定相同的 -Dataset 和 -Limit，并分别保存到新的输出目录。
+英文全量示例（在项目根目录的 PowerShell 运行，豆包的模型 ID 需替换成账号实际开通的 ID）：
+.\scripts\run_api_baseline.ps1 -Provider deepseek -Model deepseek-flash -Dataset english -Limit 310 -OutputDir reports/api_runs/english_deepseek
+.\scripts\run_api_baseline.ps1 -Provider doubao -Model 你的豆包模型ID -Dataset english -Limit 310 -OutputDir reports/api_runs/english_doubao
+完整评分中的 operational_sentence_exact_match 表示整段所有实体全部正确且返回格式有效的样本比例，metrics.f1 表示严格实体级微平均 F1。
+固定模型版本并完整报告各自设置；调用时保存返回的returned_model，接口别名可能变化。
+当前参考标签是规则银标。API对比是通用模型零样本与任务微调模型的比较，不能视作等训练预算比较，也不能预先保证本地模型排名更高。

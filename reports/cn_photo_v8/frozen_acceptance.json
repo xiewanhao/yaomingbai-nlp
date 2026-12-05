@@ -1,0 +1,22 @@
+{
+  "version": "V8",
+  "cohort": 9,
+  "target_strict_micro_f1": 0.95,
+  "device": "cpu",
+  "scoring": "whole OCR with geometry; frozen reviewed regions",
+  "sources": {
+    "models/yaomingbai-cn-photo-v8/best/model.pt": "f3630b28abeeab061f06056fc5b98a1aac087e3795a1ecbd5ba2b4a27e1b3f4c",
+    "models/yaomingbai-cn-photo-v8/best/photo_examples.json": "d37990526f2ebecbdf1a8638e071129969dc756c661e2f8d9eb8137d6713fcb0",
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "data/processed/cn_photo_v8/train.jsonl": "70d68ee579690e3144ff5f150585074292e65137a194a2a81d58efa48d07360d",
+    "src/yaomingbai/photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "scripts/evaluate_photo_corpus.py": "8b072b8db038ad9552f278aae53cbea6f2cc43e719542187fd8759d959dc3b5b",
+    "scripts/prepare_photo_corpus.py": "b951775579713931e7e1cecfa379cc501d7fcbf5b028c36a0e27dccd8afb4e67",
+    "scripts/collect_photo_corpus.py": "f6a152e10c1d7571ca5b6d84a214722ba22b366f6890685c6818aef148e0aba2",
+    "src/yaomingbai/predict.py": "001c6e364275b825ab6c89774a832b8166807530e1d3a3ab9abf386392415846",
+    "src/yaomingbai/ner.py": "f1eb94b1f41774091fbcf6ae28af48ec634987c1476ad433bfde6751e0d3910b"
+  }
+}

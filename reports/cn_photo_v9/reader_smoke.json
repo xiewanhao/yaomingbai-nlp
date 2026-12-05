@@ -1,0 +1,43 @@
+{
+  "image": {
+    "id": "3556-4",
+    "drug": "养阴清肺丸",
+    "page": "https://www.jianke.com/product/3556.html",
+    "url": "https://image.jianke.com/mall/product/202208/1b46b70e249b458ca6f04bff17156863.jpg",
+    "path": "data/raw/cn_photo_v10_holdout/images/3556-4.jpeg",
+    "size": [
+      800,
+      800
+    ],
+    "sha256": "349ab092921c7c5e524df5bb4a22e9f04a89f9e71c5a899a1231cc341ba4d21d"
+  },
+  "engine": "中文 BERT-CRF · 照片 V9",
+  "row": "【用法用量】口服，一次6.5克（1袋），一日2次。",
+  "entities": [
+    {
+      "start": 200,
+      "end": 202,
+      "label": "ROUTE",
+      "text": "口服"
+    },
+    {
+      "start": 205,
+      "end": 209,
+      "label": "DOSE",
+      "text": "6.5克"
+    },
+    {
+      "start": 210,
+      "end": 212,
+      "label": "DOSE",
+      "text": "1袋"
+    },
+    {
+      "start": 214,
+      "end": 218,
+      "label": "FREQ",
+      "text": "一日2次"
+    }
+  ],
+  "plain_engine": "中文 BERT-CRF"
+}

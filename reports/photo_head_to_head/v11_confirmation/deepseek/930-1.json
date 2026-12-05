@@ -1,0 +1,29 @@
+{
+  "id": "e7a48eea-6cf9-4292-b8fd-14956ffee4e3",
+  "object": "chat.completion",
+  "created": 1796281836,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1袋\",\"evidence\":\"12岁以上儿童及成人，一次1袋\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"12岁以上儿童及成人，一次1袋，一日2次\"},{\"label\":\"DOSE\",\"text\":\"0.5袋\",\"evidence\":\"1~6岁 一日用量0.5袋\"},{\"label\":\"DOSE\",\"text\":\"1袋\",\"evidence\":\"7~9岁 一日用量1袋\"},{\"label\":\"DOSE\",\"text\":\"1.5袋\",\"evidence\":\"10~12岁 一日用量1.5袋\"},{\"label\":\"DOSE\",\"text\":\"10毫克\",\"evidence\":\"每袋含葡萄糖酸锌70毫克（以锌计10毫克）\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 163,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b95c8b06303523ab99ca5b57d954c7e0f92f3f1c94685827ee0fce75393e0af9"
+}

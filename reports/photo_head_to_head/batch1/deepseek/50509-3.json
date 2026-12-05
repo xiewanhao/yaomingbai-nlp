@@ -1,0 +1,29 @@
+{
+  "id": "71a7798c-b2b5-4fdf-9924-674321533ecb",
+  "object": "chat.completion",
+  "created": 1796232549,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"5粒\",\"evidence\":\"用法用量 口服。一次5粒\"},{\"label\":\"FREQ\",\"text\":\"2-3次\",\"evidence\":\"用法用量 口服。一次5粒，一日2-3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 58,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b2630b399c24f5f187eb47689cce3e0a0a0a20962afaf7b05771d3f95c3f2a7f"
+}

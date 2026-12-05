@@ -1,0 +1,56 @@
+{
+  "created_at_utc": "2026-11-05T17:00:50.192878+00:00",
+  "objective": "Continue training and compare honest recognition performance on identical samples",
+  "data_hashes": {
+    "train": "fc604abf2d7d12452fb3ed469219a2c243927707a8d3f60de2b00ab136fb95c3",
+    "validation": "3a828bc8206cb5a54a2e929fbbd8fd192d111d40dd501c30278ba09ac90caf65",
+    "test": "aaead7df81402282cb66f9c581093f3ffb3fbd98ae35e7ebd4580a56346063bc"
+  },
+  "supervision": "silver_regex_v1",
+  "selection": "Highest strict validation micro entity F1; compare v1 with continued CRF; no test-based checkpoint or hyperparameter selection",
+  "crf_candidate": {
+    "resume": "models/yaomingbai-ner-v1/best",
+    "epochs": 3,
+    "lr": 5e-06,
+    "head_lr": 2e-05,
+    "crf_lr": 0.0001,
+    "seed": 42,
+    "batch_size": 8
+  },
+  "softmax_control": {
+    "base": "models/base/bert-base-chinese",
+    "epochs": 5,
+    "batch_size": 8,
+    "lr": 3e-05,
+    "head_lr": 0.0001,
+    "seed": 42
+  },
+  "primary_metric": "strict boundary-and-type entity micro F1",
+  "secondary_metrics": [
+    "macro F1",
+    "entity precision",
+    "entity recall",
+    "character BIO accuracy",
+    "sentence exact match"
+  ],
+  "external_baselines": {
+    "DeepSeek": "pending_credentials_and_exact_model",
+    "Doubao": "pending_credentials_and_exact_model"
+  },
+  "limitations": [
+    "The v1 test was already observed in prior development; this is preliminary silver-label agreement, not a new independent human benchmark.",
+    "The silver generator evaluated against its own targets is circular and cannot demonstrate superiority.",
+    "Existing synthetic challenge has already been inspected; do not use it as new independent evidence or tune on it.",
+    "Reserve genuine human-reviewed unseen-drug data before final superiority claims."
+  ],
+  "completion_rule": "No superiority claim without complete real external predictions, common task schema, identical test hashes and uncertainty analysis",
+  "resource_amendment": {
+    "utc": "2026-11-05T17:04:42.609586+00:00",
+    "reason": "GPU shared with another active compute application; observed total usage 11778/12282 MiB and severe log throughput reduction",
+    "old_run": "models/yaomingbai-ner-v2-silver-dev",
+    "last_logged_step": 200,
+    "new_batch_size": 8,
+    "new_eval_batch_size": 8,
+    "amendment_before_test_evaluation": true
+  }
+}

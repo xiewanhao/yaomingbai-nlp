@@ -1,0 +1,29 @@
+{
+  "id": "e5c7fd45-fb8f-4fb7-8bda-bea2b19bbf15",
+  "object": "chat.completion",
+  "created": 1796232548,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1片\",\"evidence\":\"用法用量：口服。成人，一日1片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"用法用量：口服。成人，一日1片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 53,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "3cc88b23ab6b0a672293707a2c2d63fb39d3a95854d20c43c2387bf0c1593957"
+}

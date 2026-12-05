@@ -1,0 +1,29 @@
+{
+  "id": "1eb9cbf8-6191-44f0-a100-5a9944d27b60",
+  "object": "chat.completion",
+  "created": 1796228475,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"15～20毫升\", \"evidence\": \"【用法用量】 口服。一次15～20毫升\"}, {\"label\": \"FREQ\", \"text\": \"3次\", \"evidence\": \"一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 62,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "3bc5a0d0c5d630680ffcf45952981f6253cedc4656b0093b6322de6f9a7dcb12"
+}

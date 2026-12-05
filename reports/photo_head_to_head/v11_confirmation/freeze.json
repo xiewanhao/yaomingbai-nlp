@@ -1,0 +1,21 @@
+{
+  "gold": "b145b452fed773d9c4d148d624eb81539374887430f35428f605ab5da644c4aa",
+  "code": {
+    "serve_reader.py": "56388703a624fc25b64284cf73e115eadc55ccaa1214657b20334dcb4b851a6d",
+    "photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "photo_context.py": "d863478982d60dccaad91c501f7595d494d321cc02d5a8a53198bce9c063bb60",
+    "photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "photo_noise.py": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750",
+    "photo_quantities.py": "def41716c819793ced2693d53f28cdc2e04dc43140a6c505932ee6379e3ac7e8",
+    "photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "photo_scopes.py": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053"
+  },
+  "prompt": "b3ed00cc664f09d246b6b95d4a25b4f375610bd5833360faf127b8d411a1d3a2",
+  "score": "de162f8143752143c173e78b86d6c5badb629cc14833146db15118f46a8c8c0b",
+  "model_sha256": "50c64c6b413d6e70bd3d50b7818b9e9cd6f81c4f0976ef1334e9c0e7171334cb",
+  "excluded_before_inference": "878824-3 matched the v6 holdout image bytes",
+  "preselected_unused": 11,
+  "newly_downloaded": 5
+}

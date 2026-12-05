@@ -1,0 +1,29 @@
+{
+  "id": "9c6675f5-8622-4b51-87c3-004cbf922906",
+  "object": "chat.completion",
+  "created": 1796232905,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"成人一次1粒\"},{\"label\":\"FREQ\",\"text\":\"一日4次\",\"evidence\":\"一日4次\"},{\"label\":\"DURATION\",\"text\":\"2小时\",\"evidence\":\"成人一次1粒，一日4次，前3次于三餐前半小时，第4次于晚餐后2小时服用\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"或一日2次，早晚各服2粒\"},{\"label\":\"DOSE\",\"text\":\"2粒\",\"evidence\":\"早晚各服2粒\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 126,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "0518a8b4d5b1eb04200280f2c757d3525acc32ca8251fb88366efd81a0b22fab"
+}

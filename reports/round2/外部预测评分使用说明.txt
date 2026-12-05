@@ -1,0 +1,41 @@
+外部模型预测评分入口
+
+状态：本文件说明如何对未来真实预测评分。当前没有调用豆包、DeepSeek，没有外部模型分数。
+评分器不包含API调用功能，不能验证原始回复是否真实来自声明的提供方。真实实验还需保留调用日志、请求ID和准确模型版本。
+
+1. 冻结输入
+使用 data/benchmarks/round2_silver/inputs.jsonl 与 system_prompt.txt。
+只发送原文text；id仅在本地配对，不发送给模型。不得发送参考实体或其他模型预测。
+不要修改该提示词后仍沿用原实验名，也不要按测试分数反复修改提示词。
+
+2. 保存真实调用结果
+每条responses.jsonl记录：
+{"id":"原输入ID","status":"ok","request_text_sha256":"原文UTF-8字节SHA256","prompt_sha256":"固定提示词文件SHA256","raw_response":"提供方原始文本回复"}
+调用失败时用status="error"并保留error及原始错误记录；不要用正确答案补齐。raw_response不得先由其他模型或人工修复。
+每个ID只保留一条预先约定策略下的最终记录；全部尝试另存原始调用日志，不得从多个答案里按正确率挑选。
+缺失记录保留在完整分母中；重复ID、未知ID、原文哈希或提示词哈希不匹配会中止评分。
+
+run_metadata.json需含以下字段：
+provider：实际提供方。
+model_id：准确模型ID/版本，不可仅填写“豆包”或“DeepSeek”。
+started_at_utc、finished_at_utc：真实实验开始、结束时间。
+sampling：实际采样参数对象，如temperature及max_tokens；记录接口不支持或不传入的情况。
+inference_mode：实际推理模式；包括是否开启思考等设置。
+inputs_sha256、prompt_sha256：与固定输入包manifest.json一致。
+不要在结果或元数据里保存API密钥。
+
+3. 执行评分（项目根目录PowerShell）
+.\.venv\Scripts\python.exe -X utf8 -m yaomingbai.external_eval --bundle data/benchmarks/round2_silver --references data/processed/v1/test.jsonl --responses "真实预测文件.jsonl" --run-metadata "真实运行元数据.json" --output "reports/round2/新的外部评测目录"
+
+输出metrics.json和完整predictions.jsonl，不覆盖已有目录。
+严格按Unicode字符左闭右开跨度和七类标签评分。不会自动去掉Markdown代码围栏、修复错误坐标、纠正标签或裁剪重叠跨度。
+整条格式错误、缺失、提供方失败记录视为空预测，所有参考实体仍计入漏检；不会只计算成功样本。
+负例可能与空预测一致，因此同时报告操作层整句正确率（必须是有效响应）与有效响应覆盖率。
+comparison_ready仅在全样本响应有效时为true；它表示格式和覆盖条件满足，不证明API来源真实性或人工标签正确性。
+
+4. 解释结果
+报告严格实体P/R、micro F1、七类macro F1，同时报告完整样本数、覆盖率、错误类型、延迟和费用。
+当前参考为历史规则银标。即使外部模型语义合理，规则漏标也可能让其被计为误报。不能据此声称真实用药场景优越性。
+当前本地模型已按验证集冻结，不能在得到外部测试分数后根据同一测试集反复换权重以保证指定排名。
+
+验证：合成测试覆盖缺失正例、API失败、格式失败、重复/未知ID、哈希错误、错误边界、Unicode偏移、重叠实体及完整命令行流程。合成测试不是外部模型实验结果。

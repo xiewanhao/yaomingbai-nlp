@@ -1,0 +1,16 @@
+{
+  "version": "V6",
+  "independent_cohorts": [
+    6,
+    7
+  ],
+  "target_strict_micro_f1": 0.95,
+  "device": "cpu",
+  "sources": {
+    "models\\yaomingbai-cn-photo-v6\\best\\model.pt": "029aa38e8a21b7f4b1e91a5e7939e9a529f5c3ec63770da61592ca0af844a109",
+    "models\\yaomingbai-cn-photo-v6\\best\\photo_examples.json": "3a44683640e52f0a1235ffe11683f5e33eb7eecdc29a1aa10be116eb45014101",
+    "src\\yaomingbai\\photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src\\yaomingbai\\photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "data\\processed\\cn_photo_v6\\train.jsonl": "376588747860753326042c229818187951d8de641db503bdd2c69e46926cce01"
+  }
+}

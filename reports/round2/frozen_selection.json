@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-05T18:09:30.353271+00:00",
+  "selection_basis": "validation F1 only",
+  "candidates": [
+    {
+      "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best",
+      "decoder": "crf",
+      "validation_f1": 0.9901435370835363,
+      "evaluation_batch_size": 8,
+      "best_epoch": 5,
+      "model_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961"
+    },
+    {
+      "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v2-silver-dev-b8\\best",
+      "decoder": "crf",
+      "validation_f1": 0.9917789706820827,
+      "evaluation_batch_size": 8,
+      "best_epoch": 2,
+      "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38"
+    },
+    {
+      "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-softmax-round2-b8\\best",
+      "decoder": "softmax",
+      "validation_f1": 0.9926020503961847,
+      "evaluation_batch_size": 8,
+      "best_epoch": 5,
+      "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1"
+    }
+  ],
+  "selected_crf": {
+    "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v2-silver-dev-b8\\best",
+    "decoder": "crf",
+    "validation_f1": 0.9917789706820827,
+    "evaluation_batch_size": 8,
+    "best_epoch": 2,
+    "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38"
+  },
+  "best_local_by_validation": {
+    "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-softmax-round2-b8\\best",
+    "decoder": "softmax",
+    "validation_f1": 0.9926020503961847,
+    "evaluation_batch_size": 8,
+    "best_epoch": 5,
+    "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1"
+  },
+  "softmax_control": {
+    "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-softmax-round2-b8\\best",
+    "decoder": "softmax",
+    "validation_f1": 0.9926020503961847,
+    "evaluation_batch_size": 8,
+    "best_epoch": 5,
+    "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1"
+  }
+}

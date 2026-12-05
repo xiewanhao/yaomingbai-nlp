@@ -1,0 +1,29 @@
+{
+  "id": "8877f78a-038c-4648-bdf2-a5944e0e5d65",
+  "object": "chat.completion",
+  "created": 1796281838,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"FREQ\",\"text\":\"1至2次\",\"evidence\":\"【用法用量】口服。每日1至2次\"},{\"label\":\"DOSE\",\"text\":\"12至18丸\",\"evidence\":\"每次12至18丸\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 54,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7a54b5c633318e2239a0710bb45c289ae34d22be280eb1e433c77175953ba36d"
+}

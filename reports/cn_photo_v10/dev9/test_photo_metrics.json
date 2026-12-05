@@ -1,0 +1,115 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v10\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v9_holdout",
+  "photo_refinement": true,
+  "device": "cpu",
+  "photos": 90,
+  "regions": 173,
+  "strict": {
+    "tp": 217,
+    "fp": 4,
+    "fn": 7,
+    "support": 224,
+    "predicted": 221,
+    "precision": 0.9819004524886877,
+    "recall": 0.96875,
+    "f1": 0.9752808988764045
+  },
+  "normalized_content": {
+    "tp": 217,
+    "fp": 4,
+    "fn": 7,
+    "support": 224,
+    "predicted": 221,
+    "precision": 0.9819004524886877,
+    "recall": 0.96875,
+    "f1": 0.9752808988764045
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 41,
+      "fp": 1,
+      "fn": 0,
+      "support": 41,
+      "predicted": 42,
+      "precision": 0.9761904761904762,
+      "recall": 1.0,
+      "f1": 0.9879518072289156
+    },
+    "FREQ": {
+      "tp": 34,
+      "fp": 0,
+      "fn": 0,
+      "support": 34,
+      "predicted": 34,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "support": 30,
+      "predicted": 30,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "support": 7,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "POP": {
+      "tp": 44,
+      "fp": 1,
+      "fn": 3,
+      "support": 47,
+      "predicted": 45,
+      "precision": 0.9777777777777777,
+      "recall": 0.9361702127659575,
+      "f1": 0.9565217391304348
+    },
+    "COND": {
+      "tp": 17,
+      "fp": 1,
+      "fn": 4,
+      "support": 21,
+      "predicted": 18,
+      "precision": 0.9444444444444444,
+      "recall": 0.8095238095238095,
+      "f1": 0.8717948717948718
+    },
+    "MODAL": {
+      "tp": 44,
+      "fp": 1,
+      "fn": 0,
+      "support": 44,
+      "predicted": 45,
+      "precision": 0.9777777777777777,
+      "recall": 1.0,
+      "f1": 0.9887640449438202
+    }
+  },
+  "drug_count": 40,
+  "sha256": {
+    "weights": "e01194d60b2ce0210a053959f70d7c086cb8270bf51a03e8927dcaa78cb8bcc1",
+    "gold": "488b00f9efe3e0241dd3378275ef78e0dcc0a053b95ff896dfe0915c78d8eaae",
+    "ocr": "f080ba53e96bc0f45c9a6532f18120006fe00fe487823d47485d5b3d01a0076c",
+    "decoder": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "examples": "c9f29012d8c738c7e54ee363de79bb2c753dc422bdfdc0e5f0eecebc6f716b64",
+    "example_decoder": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "clauses": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "layout": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "regimen": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "scopes": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "noise": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750"
+  }
+}

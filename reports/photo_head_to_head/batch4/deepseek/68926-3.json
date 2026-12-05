@@ -1,0 +1,29 @@
+{
+  "id": "633a57b1-afb9-4a4f-9d2b-8ffc0d1d23cd",
+  "object": "chat.completion",
+  "created": 1796233240,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4粒\",\"evidence\":\"饭后口服。一次4粒，一日3次。\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"饭后口服。一次4粒，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 54,
+    "total_tokens": 792,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2c0b7d9e4bf3fd67178d3843e248d802ee717cf99af9ed6a794f81b1e3761ba5"
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yaomingbai-ner"
+version = "0.1.0"
+description = "Chinese drug-instruction entity extraction research baseline"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "torch>=2.9,<2.10",
+  "transformers==4.57.1",
+  "numpy>=2.0,<3",
+  "safetensors>=0.6",
+]
+
+[project.optional-dependencies]
+web = ["rapidocr-onnxruntime==1.4.4", "Pillow>=10"]
+traditional = ["opencc-python-reimplemented==0.1.7"]
+dev = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

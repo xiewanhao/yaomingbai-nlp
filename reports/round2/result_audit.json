@@ -1,0 +1,64 @@
+{
+  "utc": "2026-11-05T18:13:15.811193+00:00",
+  "status": "LOCAL_PRELIMINARY_EVALUATION_VERIFIED",
+  "input_sha256": "aaead7df81402282cb66f9c581093f3ffb3fbd98ae35e7ebd4580a56346063bc",
+  "audits": [
+    {
+      "name": "crf_test",
+      "samples": 3600,
+      "coverage": 1.0,
+      "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38",
+      "metrics": {
+        "precision": 0.9887044196800849,
+        "recall": 0.9951167404242331,
+        "f1": 0.9919002167547629,
+        "macro_f1": 0.9833719685209007,
+        "token_accuracy": 0.9965970302583824,
+        "sentence_exact_match": 0.9544444444444444
+      }
+    },
+    {
+      "name": "softmax_test",
+      "samples": 3600,
+      "coverage": 1.0,
+      "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1",
+      "metrics": {
+        "precision": 0.9893842887473461,
+        "recall": 0.9955745460094613,
+        "f1": 0.9924697649653913,
+        "macro_f1": 0.9847815001076109,
+        "token_accuracy": 0.9971478585283761,
+        "sentence_exact_match": 0.9563888888888888
+      }
+    },
+    {
+      "name": "v1_test_matched_b8",
+      "samples": 3600,
+      "coverage": 1.0,
+      "model_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+      "metrics": {
+        "precision": 0.9867674858223062,
+        "recall": 0.995727147871204,
+        "f1": 0.9912270707531047,
+        "macro_f1": 0.981672468211028,
+        "token_accuracy": 0.9962016504572213,
+        "sentence_exact_match": 0.9519444444444445
+      }
+    }
+  ],
+  "best_local_by_validation": {
+    "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-softmax-round2-b8\\best",
+    "decoder": "softmax",
+    "validation_f1": 0.9926020503961847,
+    "evaluation_batch_size": 8,
+    "best_epoch": 5,
+    "model_sha256": "b21b67d27d5fc3fe48e375f54aeda549505ceb7fd9c6275e366d28160f0367f1"
+  },
+  "report_sha256": "d27246aab3d090d91c34c6de04f0ee1f53f88e9ff26e93fc11ef5f06a4cb8d8e",
+  "full_user_goal_complete": false,
+  "pending": [
+    "Real Doubao/DeepSeek predictions and matched comparison",
+    "Human-reviewed independent references before genuine-generalization claims"
+  ],
+  "scope": "Recomputed from original reference spans and complete predictions. Silver agreement only, not clinical accuracy."
+}

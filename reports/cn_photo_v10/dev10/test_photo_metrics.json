@@ -1,0 +1,115 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v10\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v10_holdout",
+  "photo_refinement": true,
+  "device": "cpu",
+  "photos": 81,
+  "regions": 135,
+  "strict": {
+    "tp": 158,
+    "fp": 1,
+    "fn": 1,
+    "support": 159,
+    "predicted": 159,
+    "precision": 0.9937106918238994,
+    "recall": 0.9937106918238994,
+    "f1": 0.9937106918238994
+  },
+  "normalized_content": {
+    "tp": 158,
+    "fp": 1,
+    "fn": 1,
+    "support": 159,
+    "predicted": 159,
+    "precision": 0.9937106918238994,
+    "recall": 0.9937106918238994,
+    "f1": 0.9937106918238994
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "support": 30,
+      "predicted": 30,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "support": 20,
+      "predicted": 20,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "support": 20,
+      "predicted": 20,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "predicted": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "POP": {
+      "tp": 42,
+      "fp": 1,
+      "fn": 1,
+      "support": 43,
+      "predicted": 43,
+      "precision": 0.9767441860465116,
+      "recall": 0.9767441860465116,
+      "f1": 0.9767441860465116
+    },
+    "COND": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "support": 13,
+      "predicted": 13,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "support": 31,
+      "predicted": 31,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "drug_count": 38,
+  "sha256": {
+    "weights": "e01194d60b2ce0210a053959f70d7c086cb8270bf51a03e8927dcaa78cb8bcc1",
+    "gold": "885b1c1de45ff00a75d425eec1dd966f937603926d16bfde8ad41224f5b8778f",
+    "ocr": "4bc86b3571d62498bbdc4fe23f7066a49380becc88d75b08a6e97ab6552be613",
+    "decoder": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "examples": "c9f29012d8c738c7e54ee363de79bb2c753dc422bdfdc0e5f0eecebc6f716b64",
+    "example_decoder": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "clauses": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "layout": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "regimen": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "scopes": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "noise": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750"
+  }
+}

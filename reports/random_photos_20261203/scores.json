@@ -1,0 +1,196 @@
+{
+  "local": {
+    "totals": {
+      "samples": 14,
+      "correct": 21,
+      "expected": 21,
+      "predicted": 24,
+      "exact": 12
+    },
+    "by_image": [
+      {
+        "id": "29244-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "频次 2、剂量 5"
+      },
+      {
+        "id": "213954-2",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 1、频次 2"
+      },
+      {
+        "id": "1306-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "154584-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "29059-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "1477-6",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 10、频次 2"
+      },
+      {
+        "id": "5193-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 2、频次 3、疗程 14"
+      },
+      {
+        "id": "1476-4",
+        "missing": "无",
+        "extra": "剂量 5",
+        "output": "频次 1、剂量 5"
+      },
+      {
+        "id": "29602-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "1684-0",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 1～2、频次 3"
+      },
+      {
+        "id": "276382-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 15～20、频次 3"
+      },
+      {
+        "id": "42424-8",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 12～16、频次 3"
+      },
+      {
+        "id": "3175-3",
+        "missing": "无",
+        "extra": "频次 1 ×2",
+        "output": "频次 1 ×2、剂量 5～10、剂量 20～30、频次 2～3"
+      },
+      {
+        "id": "79854-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 4～5、频次 2"
+      }
+    ]
+  },
+  "deepseek": {
+    "totals": {
+      "samples": 14,
+      "correct": 20,
+      "expected": 21,
+      "predicted": 22,
+      "exact": 13
+    },
+    "by_image": [
+      {
+        "id": "29244-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 5、频次 2"
+      },
+      {
+        "id": "213954-2",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 1、频次 2"
+      },
+      {
+        "id": "1306-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "154584-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "29059-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "1477-6",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 10、频次 2"
+      },
+      {
+        "id": "5193-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 2、频次 3、疗程 14"
+      },
+      {
+        "id": "1476-4",
+        "missing": "无",
+        "extra": "无",
+        "output": "频次 1"
+      },
+      {
+        "id": "29602-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "无"
+      },
+      {
+        "id": "1684-0",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 1～2、频次 3"
+      },
+      {
+        "id": "276382-3",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 15～20、频次 3"
+      },
+      {
+        "id": "42424-8",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 12～16、频次 3"
+      },
+      {
+        "id": "3175-3",
+        "missing": "频次 2～3",
+        "extra": "频次 1、疗程 2～3",
+        "output": "剂量 5～10、频次 1、剂量 20～30、疗程 2～3"
+      },
+      {
+        "id": "79854-1",
+        "missing": "无",
+        "extra": "无",
+        "output": "剂量 4～5、频次 2"
+      }
+    ]
+  },
+  "doubao": {
+    "totals": {},
+    "by_image": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "V7",
+  "cohort": 8,
+  "target_strict_micro_f1": 0.95,
+  "device": "cpu",
+  "scoring": "whole OCR with geometry; frozen reviewed regions",
+  "sources": {
+    "models/yaomingbai-cn-photo-v7/best/model.pt": "f729aba17f686334fcd08764c4bbff8b3037351fe46cc6c31b943c00de979c73",
+    "models/yaomingbai-cn-photo-v7/best/photo_examples.json": "3a44683640e52f0a1235ffe11683f5e33eb7eecdc29a1aa10be116eb45014101",
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "data/processed/cn_photo_v7/train.jsonl": "c9f608c073018f49fae80c0d5751b533749236b4a4ec8b13beec7fe80a7be3f1"
+  }
+}

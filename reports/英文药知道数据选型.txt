@@ -1,0 +1,39 @@
+英文「药知道」数据选型
+2026-11-10
+
+课题方向
+以原生英文药品说明书为输入，抽取用法用量与安全限制，保留章节、原文位置和来源链接，供英文界面展示。优先覆盖剂量、频次、给药途径、疗程，标注规范中保留人群、条件、限制语。规则约束或条件关系单独表示，避免把不同人群的给药方案拼成一条。
+
+主语料采用 openFDA Drug Labeling
+公开 API 和批量 JSON 提供处方药及非处方药的结构化英文说明书。首批按处方药和存在用法用量字段过滤。本地已下载 60 份独立 Set ID 的说明书，涉及 57 个按原始成分名归一的组合键。用法用量、禁忌、警告、特殊人群等字段按来源保存。当前样本为 API 前三页，适合验证数据格式和设计标注规范。
+实体位置需要另行标注。章节名可以用来筛选语料，实体边界仍需根据段落中的实际内容确定。训练和测试按活性成分分组，考虑复方、盐型别名与重复说明书，避免同一套用药文字跨集合。独立测试建议优先人工核对剂量与规格、疗程与随访时间、禁用人群与普通描述的区别。
+来源 https://open.fda.gov/apis/drug/label/
+批量下载 https://open.fda.gov/apis/drug/label/download/
+数据许可说明 https://open.fda.gov/data/spl/
+原始 SPL、章节结构和标签版本可通过 DailyMed 核对 https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm
+DailyMed 与 openFDA 共享 SPL 来源，两者在实验中按同源文档排查重复。
+
+人工标注扩展采用 TAC 2017 ADR
+已下载并实读 101 份训练 XML 和 99 份金标测试 XML。训练与测试分别含 13,795 和 12,693 条 AdverseReaction 类型的原始标注。原档另含严重程度、因素等类型。可用于英文不良反应识别的独立训练和评测。剂量、频次和途径仍由主语料的标注项目覆盖。
+任务及下载 https://bionlp.nlm.nih.gov/tac2017adversereactions/
+数据论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC5789866/
+
+其他候选
+n2c2 2018 Track 2 提供 505 份英文出院小结及剂量、频次、疗程、途径等标注。适合作为临床文本迁移对照。访问需要独立申请和遵守数据使用协议，首版可独立于该审批推进。
+任务论文 https://pmc.ncbi.nlm.nih.gov/articles/PMC7489085/
+官方数据入口 https://n2c2.dbmi.hms.harvard.edu/data-sets
+MedicationQA 有 674 对真实消费者药品问题及答案和来源标注，适合后续检验英文问答模块。核心说明书抽取以跨度级标注评测。
+作者仓库 https://github.com/abachaa/Medication_QA_MedInfo2019
+
+当前可交接数据
+data/raw/english_pilot/openfda_labels.jsonl 保存首批说明书和来源元数据。
+data/raw/english_pilot/tac2017_adr/ 保存两个官方原档。
+data/raw/english_pilot/manifest.json 保存查询、记录数、章节覆盖和 SHA256。
+复现命令（项目根目录 PowerShell）
+.\.venv\Scripts\python.exe -X utf8 scripts/fetch_english_data.py --tac
+
+英文首版的开发顺序
+1. 切分用法用量、禁忌和警告文本，锁定按成分隔离的审阅样本，标注英文原文跨度。
+2. 用规则做对照，再用英文分词和字符偏移训练英文 BERT 分类头或 CRF。标签不足时将规则派生标签单列为银标，人工核对集单独评分。
+3. 输出原文证据、实体类别和来源。在未见药品上报告实体级精确率、召回率和 F1，并检查剂量与适用条件的关联。
+四类英文抽取模型与命令行原型已完成，使用说明和实测结果见 reports/english_v1/英文药知道首版说明.txt。

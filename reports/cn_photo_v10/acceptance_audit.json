@@ -1,0 +1,14 @@
+{
+  "raw_drugs": 40,
+  "raw_images": 228,
+  "annotated_drugs": 38,
+  "annotated_images": 81,
+  "annotated_regions": 143,
+  "shared_photo_sha256": 0,
+  "shared_previous_gallery_drug_names": 0,
+  "shared_v10_training_whole_regions": 0,
+  "shared_reference_whole_regions": 0,
+  "shared_earlier_photo_training_whole_regions": 1,
+  "overlap_with_legacy_training_drug_names": 5,
+  "verified_candidate_files": 21
+}

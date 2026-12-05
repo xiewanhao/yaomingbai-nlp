@@ -1,0 +1,135 @@
+{
+  "seed": 20261202,
+  "population": 20,
+  "source": "https://huggingface.co/datasets/SHPDRG/drug-instructions-sample-20",
+  "base_url": "https://huggingface.co/datasets/SHPDRG/drug-instructions-sample-20/resolve/262a85e0c01f47fb3ae0895006af03700f885e31/",
+  "selection": "simple random sample of six; first dosage section, up to first 4 consecutive printed body lines, plus first contraindications section up to 2 body lines per leaflet; infer on whole selected pages",
+  "sample": [
+    {
+      "instruction_id": "instruction-006",
+      "approval_number": "国药准字Z15020095",
+      "approval_type": "中成药/港澳传统药",
+      "drug_name": "通宣理肺丸",
+      "drug_name_en": null,
+      "trade_name": [
+        "三花"
+      ],
+      "dosage_form": "大蜜丸",
+      "specification": null,
+      "manufacturer": [
+        "内蒙古大唐药业股份有限公司"
+      ],
+      "pdf_path": "data/pdfs/国药准字Z15020095.pdf",
+      "pdf_file_name": "国药准字Z15020095.pdf",
+      "pdf_size_bytes": 93584,
+      "pdf_size_mb": 0.089,
+      "pdf_pages": 2,
+      "pdf_sha256": "b83d15c638a8b10d420355b85fee1cf3d054b1de8f2f590b901aec85256775f4",
+      "text_extractable_by_pypdf": true
+    },
+    {
+      "instruction_id": "instruction-010",
+      "approval_number": "国药准字HJ20140780",
+      "approval_type": "境外生产药品",
+      "drug_name": "琥珀酸美托洛尔缓释片",
+      "drug_name_en": null,
+      "trade_name": [
+        "倍他乐克/Betaloc ZOK"
+      ],
+      "dosage_form": "薄膜衣缓释片",
+      "specification": null,
+      "manufacturer": [
+        "AstraZeneca AB"
+      ],
+      "pdf_path": "data/pdfs/国药准字HJ20140780.pdf",
+      "pdf_file_name": "国药准字HJ20140780.pdf",
+      "pdf_size_bytes": 241405,
+      "pdf_size_mb": 0.23,
+      "pdf_pages": 7,
+      "pdf_sha256": "76c75511782cf4a4050b9188332e337e891f8eca490717a5d37d488fa34620ff",
+      "text_extractable_by_pypdf": true
+    },
+    {
+      "instruction_id": "instruction-001",
+      "approval_number": "国药准字H20244807",
+      "approval_type": "国产化学药品",
+      "drug_name": "盐酸多巴酚丁胺注射液",
+      "drug_name_en": null,
+      "trade_name": [],
+      "dosage_form": "注射液",
+      "specification": null,
+      "manufacturer": [
+        "南京泽恒医药技术开发有限公司"
+      ],
+      "pdf_path": "data/pdfs/国药准字H20244807.pdf",
+      "pdf_file_name": "国药准字H20244807.pdf",
+      "pdf_size_bytes": 161002,
+      "pdf_size_mb": 0.154,
+      "pdf_pages": 4,
+      "pdf_sha256": "db90145af0225bc00b617ee02171462c50799acad6e0c6aa297670ff3d7b3ed4",
+      "text_extractable_by_pypdf": true
+    },
+    {
+      "instruction_id": "instruction-005",
+      "approval_number": "国药准字H20244064",
+      "approval_type": "国产化学药品",
+      "drug_name": "注射用盐酸罗沙替丁醋酸酯",
+      "drug_name_en": null,
+      "trade_name": [
+        "为丁"
+      ],
+      "dosage_form": "粉针剂",
+      "specification": null,
+      "manufacturer": [
+        "双鹤药业(海南)有限责任公司"
+      ],
+      "pdf_path": "data/pdfs/国药准字H20244064.pdf",
+      "pdf_file_name": "国药准字H20244064.pdf",
+      "pdf_size_bytes": 161779,
+      "pdf_size_mb": 0.154,
+      "pdf_pages": 4,
+      "pdf_sha256": "edbe2ea98de9c517d46d713791a141b5b40b46831945145bba35950b00262b19",
+      "text_extractable_by_pypdf": true
+    },
+    {
+      "instruction_id": "instruction-008",
+      "approval_number": "国药准字H41025663",
+      "approval_type": "国产化学药品",
+      "drug_name": "盐酸倍他司汀片",
+      "drug_name_en": null,
+      "trade_name": [],
+      "dosage_form": "糖衣片",
+      "specification": null,
+      "manufacturer": [
+        "吉林万通药业集团郑州万通复升药业股份有限公司"
+      ],
+      "pdf_path": "data/pdfs/国药准字H41025663.pdf",
+      "pdf_file_name": "国药准字H41025663.pdf",
+      "pdf_size_bytes": 139557,
+      "pdf_size_mb": 0.133,
+      "pdf_pages": 3,
+      "pdf_sha256": "772ee02bd1416a20c5e484aa88614bd0ff882799a07028c592d1952682dd08e0",
+      "text_extractable_by_pypdf": true
+    },
+    {
+      "instruction_id": "instruction-009",
+      "approval_number": "国药准字Z61020577",
+      "approval_type": "中成药/港澳传统药",
+      "drug_name": "藿香正气丸",
+      "drug_name_en": null,
+      "trade_name": [],
+      "dosage_form": "水丸",
+      "specification": null,
+      "manufacturer": [
+        "陕西香菊药业集团有限公司"
+      ],
+      "pdf_path": "data/pdfs/国药准字Z61020577.pdf",
+      "pdf_file_name": "国药准字Z61020577.pdf",
+      "pdf_size_bytes": 93086,
+      "pdf_size_mb": 0.089,
+      "pdf_pages": 2,
+      "pdf_sha256": "c163f8814e07a7a90cb6a447b6340a94b4682d94045a375d57bd60045681c363",
+      "text_extractable_by_pypdf": true
+    }
+  ]
+}

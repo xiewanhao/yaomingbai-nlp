@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-05T17:51:09.190622+00:00",
+  "status": "passed",
+  "run": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v2-silver-dev-b8",
+  "selected_epoch": 2,
+  "epochs_completed": 3,
+  "optimizer_steps_completed": 6300,
+  "best_checkpoint_optimizer_step": 4200,
+  "best_validation_f1": 0.9917789706820827,
+  "test_accessed": false,
+  "selected_checkpoint_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38",
+  "encoder_tensors_compared_to_v1": 197,
+  "encoder_tensors_changed_vs_v1": 197,
+  "classifier_changed": true,
+  "crf_transitions_changed": true,
+  "all_saved_floating_parameters_finite": true
+}

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "29244-3",
+    "drug": "化瘀祛斑胶囊",
+    "pid": 29244,
+    "url": "https://image.jianke.com/mall/product/202603/2790a07943064497a14f3b31c454b828.jpg",
+    "page": "https://www.jianke.com/product/29244.html",
+    "file": "29244-3.jpeg",
+    "sha256": "7d252560bbf737439b1c3323b00447dc78beaa1d890ed2b671aa694ab9cd89d1",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 3,
+    "manual_reading": "口服，一日2次，一次5粒。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "213954-2",
+    "drug": "柴胡舒肝丸",
+    "pid": 213954,
+    "url": "https://image.jianke.com/mall/product/202508/18bffbd2d61c42048fa694299addea5b.jpg",
+    "page": "https://www.jianke.com/product/213954.html",
+    "file": "213954-2.jpeg",
+    "sha256": "bed749dbc909e5f935ef62614de10e75355f28984e98c77d55a717a640a207b4",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 5,
+    "manual_reading": "口服。一次1丸，一日2次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "1306-3",
+    "drug": "乙肝宁颗粒",
+    "pid": 1306,
+    "url": "https://img.tianditao.com/upload/prodimage/201701/2017121112654892.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/1306.html",
+    "file": "1306-3.jpeg",
+    "sha256": "d63680fa7ceed8c85a88fedc5588d603f156dc948322dcfa4ba71dd81cdc54cf",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 1,
+    "manual_reading": "处方药遮挡图，无可见用法数字。",
+    "entities": []
+  },
+  {
+    "id": "154584-1",
+    "drug": "施保利通片",
+    "pid": 154584,
+    "url": "https://img.tianditao.com/mall/product/202204/d8e79f95382a4518837bd6d5c6f7c1a5.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/154584.html",
+    "file": "154584-1.jpeg",
+    "sha256": "99721331ab3f52edc38ebff4c702dc763cc836ae3aacbfd5fd11445d03c15c72",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 1,
+    "manual_reading": "处方药遮挡图，无可见用法数字。",
+    "entities": []
+  },
+  {
+    "id": "29059-1",
+    "drug": "金蝉止痒胶囊",
+    "pid": 29059,
+    "url": "https://img.tianditao.com/mall/product/202511/953f852599704975a8bb07b12c79d1c8.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/29059.html",
+    "file": "29059-1.jpeg",
+    "sha256": "91a5ade028b7da19347ec0a1b9653087f3cd7b5f0292e71bb900d85d08d3f2dc",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 2,
+    "manual_reading": "处方药遮挡图，无可见用法数字。",
+    "entities": []
+  },
+  {
+    "id": "1477-6",
+    "drug": "安神补脑液",
+    "pid": 1477,
+    "url": "https://image.jianke.com/mall/product/202512/c1fcc67b965540929a8d08959d9c140b.jpg",
+    "page": "https://www.jianke.com/product/1477.html",
+    "file": "1477-6.jpeg",
+    "sha256": "509f2517d07bf3cea75d2550d432949f2d583241fc95cafcfd75f29ab8f78b40",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 6,
+    "manual_reading": "口服。一次10毫升，一日2次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "5193-3",
+    "drug": "妇科千金胶囊",
+    "pid": 5193,
+    "url": "https://image.jianke.com/mall/product/202511/c5f61035df45453292c256b498581756.jpg",
+    "page": "https://www.jianke.com/product/5193.html",
+    "file": "5193-3.jpeg",
+    "sha256": "7ef45370c0784227aa4c92c24fa69f5e1d0e6eedec3e4160eeff0543506ad17b",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 4,
+    "manual_reading": "口服。一次2粒，一日3次，14天为一疗程。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      },
+      {
+        "label": "DURATION",
+        "text": "14天"
+      }
+    ]
+  },
+  {
+    "id": "1476-4",
+    "drug": "糠酸莫米松乳膏",
+    "pid": 1476,
+    "url": "https://image.jianke.com/mall/product/202207/971e800658c947ee9ec65375ed3399e7.jpg",
+    "page": "https://www.jianke.com/product/1476.html",
+    "file": "1476-4.jpeg",
+    "sha256": "5aae0af15b52e1af6e7e74f8ad2e08210c9dce4e9f0e23c17f858fe618116a75",
+    "size": [
+      750,
+      1000
+    ],
+    "rank": 3,
+    "manual_reading": "局部外用。取本品适量涂于患处，每日1次。注意事项中的用药7日未缓解属于复诊条件。",
+    "entities": [
+      {
+        "label": "FREQ",
+        "text": "每日1次"
+      }
+    ]
+  },
+  {
+    "id": "29602-3",
+    "drug": "复方维A酸凝胶",
+    "pid": 29602,
+    "url": "https://img.tianditao.com/upload/prodimage/201604/201642818012940.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/29602.html",
+    "file": "29602-3.jpeg",
+    "sha256": "bcb83924fcb9e0b085fa3cf74210ac49933b5b2f035f72f0015d01c8fdd7497b",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 1,
+    "manual_reading": "处方药遮挡图，无可见用法数字。",
+    "entities": []
+  },
+  {
+    "id": "1684-0",
+    "drug": "维U颠茄铝镁片Ⅱ",
+    "pid": 1684,
+    "url": "https://image.jianke.com/upload/prodimage/201405/2014512103743775.jpg",
+    "page": "https://www.jianke.com/product/1684.html",
+    "file": "1684-0.jpeg",
+    "sha256": "bd8fbf1e71ada2718992e889b4be8f5dabef05d6bc4e4a587af9eefdef43bc66",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 1,
+    "manual_reading": "成人，一次1～2片，一日3次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "276382-3",
+    "drug": "益气养血口服液",
+    "pid": 276382,
+    "url": "https://image.jianke.com/upload/prodimage/201604/201642616502939.jpg",
+    "page": "https://www.jianke.com/product/276382.html",
+    "file": "276382-3.jpeg",
+    "sha256": "3bc5a0d0c5d630680ffcf45952981f6253cedc4656b0093b6322de6f9a7dcb12",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 2,
+    "manual_reading": "口服。一次15～20毫升，一日3次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "15~20毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "42424-8",
+    "drug": "二陈丸",
+    "pid": 42424,
+    "url": "https://image.jianke.com/upload/prodimage/201711/2017112491951532.jpg",
+    "page": "https://www.jianke.com/product/42424.html",
+    "file": "42424-8.jpeg",
+    "sha256": "1e46e177d96bcfd80bd39da279c3ab30ec97f55f31e337c16508e7af789b3c89",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 8,
+    "manual_reading": "口服，一次12–16丸，一日3次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "12~16丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "3175-3",
+    "drug": "葡萄糖酸钙锌口服溶液",
+    "pid": 3175,
+    "url": "https://image.jianke.com/mall/product/202604/907d463f2fc0451fa1672eeca1c6ab36.jpg",
+    "page": "https://www.jianke.com/product/3175.html",
+    "file": "3175-3.jpeg",
+    "sha256": "f651a3dc8b5e995646e0e8c2ac49b3b30897d89711aab723af86c4dc8d3af8eb",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 5,
+    "manual_reading": "婴幼儿一日5～10毫升，成人一日20～30毫升，分2～3次，饭后服。前两项为各人群的每日总量。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5~10毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "20~30毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "分2~3次"
+      }
+    ]
+  },
+  {
+    "id": "79854-1",
+    "drug": "十味乳香丸",
+    "pid": 79854,
+    "url": "https://image.jianke.com/mall/product/202511/988d39aa6b054ce0a23b15879431fb55.jpg",
+    "page": "https://www.jianke.com/product/79854.html",
+    "file": "79854-1.jpeg",
+    "sha256": "0f7c11edd45ec05dbf5353132fd170406a4d440f153605f34c8b957000d9cc5f",
+    "size": [
+      1000,
+      1000
+    ],
+    "rank": 2,
+    "manual_reading": "一次4～5丸，一日2次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "4~5丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  }
+]

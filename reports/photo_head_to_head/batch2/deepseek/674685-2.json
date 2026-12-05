@@ -1,0 +1,29 @@
+{
+  "id": "56d1e7a8-9353-43e8-ae40-522f13e8c3fa",
+  "object": "chat.completion",
+  "created": 1796232700,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1~1.5袋(6~9g)\",\"evidence\":\"[用法用量]口服，一次1~1.5袋(6~9g)\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"[用法用量]口服，一次1~1.5袋(6~9g)，一日2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 85,
+    "total_tokens": 823,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b22ea077bfba38482a606c84248f573a798900bb2a6236966639a887032122d9"
+}

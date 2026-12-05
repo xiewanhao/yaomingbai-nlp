@@ -1,0 +1,29 @@
+{
+  "id": "98cfd8d9-a28c-41a7-9e61-bbd5e342b9d3",
+  "object": "chat.completion",
+  "created": 1796232708,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"24小时\",\"evidence\":\"每贴敷24小时\"},{\"label\":\"FREQ\",\"text\":\"每贴\",\"evidence\":\"每贴敷24小时\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 44,
+    "total_tokens": 602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "c1194f9dff6d946b902bce0f087e88e85c4d9895463d1e5601dd73bef3847bb0"
+}

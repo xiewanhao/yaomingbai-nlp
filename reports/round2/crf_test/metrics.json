@@ -1,0 +1,113 @@
+{
+  "created_at_utc": "2026-11-05T18:10:49.956184+00:00",
+  "model": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v2-silver-dev-b8\\best",
+  "model_sha256": "411720c592ee83439f9199e15e7c7c7b3d8d0c5d7ea10db8f120bfe848ca1d38",
+  "input": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\test.jsonl",
+  "input_sha256": "aaead7df81402282cb66f9c581093f3ffb3fbd98ae35e7ebd4580a56346063bc",
+  "labels_sha256": "f30642618fd57cfbe518412ff503099d6c016ab1f9c1affe998bde10b5c7a79d",
+  "decoder": "crf",
+  "sample_count": 3600,
+  "metrics": {
+    "precision": 0.9887044196800849,
+    "recall": 0.9951167404242331,
+    "f1": 0.9919002167547629,
+    "support": 13106,
+    "predicted": 13191,
+    "tp": 13042,
+    "fp": 149,
+    "fn": 64,
+    "macro_f1": 0.9833719685209007,
+    "token_accuracy": 0.9965970302583824,
+    "sentence_exact_match": 0.9544444444444444,
+    "sentence_count": 3600,
+    "character_count": 295918,
+    "per_type": {
+      "COND": {
+        "precision": 0.9646153846153847,
+        "recall": 0.9766355140186916,
+        "f1": 0.9705882352941178,
+        "support": 642,
+        "predicted": 650,
+        "tp": 627,
+        "fp": 23,
+        "fn": 15
+      },
+      "DOSE": {
+        "precision": 0.9764705882352941,
+        "recall": 0.9920318725099602,
+        "f1": 0.9841897233201581,
+        "support": 1255,
+        "predicted": 1275,
+        "tp": 1245,
+        "fp": 30,
+        "fn": 10
+      },
+      "DURATION": {
+        "precision": 0.9482758620689655,
+        "recall": 0.9792284866468842,
+        "f1": 0.9635036496350363,
+        "support": 337,
+        "predicted": 348,
+        "tp": 330,
+        "fp": 18,
+        "fn": 7
+      },
+      "FREQ": {
+        "precision": 0.9890939597315436,
+        "recall": 1.0,
+        "f1": 0.9945170814002531,
+        "support": 1179,
+        "predicted": 1192,
+        "tp": 1179,
+        "fp": 13,
+        "fn": 0
+      },
+      "MODAL": {
+        "precision": 0.9982122905027933,
+        "recall": 0.9995524725889461,
+        "f1": 0.998881932021467,
+        "support": 4469,
+        "predicted": 4475,
+        "tp": 4467,
+        "fp": 8,
+        "fn": 2
+      },
+      "POP": {
+        "precision": 0.994721689059501,
+        "recall": 0.9966346153846154,
+        "f1": 0.9956772334293948,
+        "support": 4160,
+        "predicted": 4168,
+        "tp": 4146,
+        "fp": 22,
+        "fn": 14
+      },
+      "ROUTE": {
+        "precision": 0.9676823638042474,
+        "recall": 0.9849624060150376,
+        "f1": 0.9762459245458779,
+        "support": 1064,
+        "predicted": 1083,
+        "tp": 1048,
+        "fp": 35,
+        "fn": 16
+      }
+    },
+    "loss": 0.3927889950076739
+  },
+  "evaluation_settings": {
+    "device": "cuda",
+    "batch_size": 8,
+    "max_length": 256,
+    "amp_dtype": "torch.bfloat16",
+    "cpu_threads": 8,
+    "torch_version": "2.9.0+cu128",
+    "float32_matmul_precision": "high"
+  },
+  "seconds": 71.3857119000022,
+  "label_quality_counts": {
+    "silver_regex_v1": 3600
+  },
+  "selection_performed": false,
+  "limitation": "Silver test measures label agreement, not human gold or clinical accuracy; this test was observed during v1 development."
+}

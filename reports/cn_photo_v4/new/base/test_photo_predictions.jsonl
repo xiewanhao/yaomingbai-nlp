@@ -1,0 +1,159 @@
+{"id": "L000", "photo_id": "11889-8", "drug": "七叶洋地黄双苷滴眼液", "text": "七叶洋地黄双苷滴眼液是一次一支吗？", "gold": [{"start": 13, "end": 15, "label": "DOSE", "text": "一支"}], "predicted": [{"start": 13, "end": 15, "label": "DOSE", "text": "一支"}]}
+{"id": "L001", "photo_id": "11889-11", "drug": "七叶洋地黄双苷滴眼液", "text": "德国视都灵约品有限贡仕", "gold": [], "predicted": []}
+{"id": "L002", "photo_id": "11889-5", "drug": "七叶洋地黄双苷滴眼液", "text": "长期佩戴隐形或", "gold": [], "predicted": []}
+{"id": "L003", "photo_id": "1504-0", "drug": "人绒毛膜促性腺激素（HCG）检测试纸（胶体金法）", "text": "微信24小时自助咨询", "gold": [], "predicted": []}
+{"id": "L007", "photo_id": "1504-0", "drug": "人绒毛膜促性腺激素（HCG）检测试纸（胶体金法）", "text": "医疗器械注册证编号：粤械注准20162400111", "gold": [], "predicted": []}
+{"id": "L004", "photo_id": "1504-1", "drug": "人绒毛膜促性腺激素（HCG）检测试纸（胶体金法）", "text": "2.怀疑阴性结果，可在48-72小时后重新收集", "gold": [], "predicted": []}
+{"id": "L005", "photo_id": "1504-1", "drug": "人绒毛膜促性腺激素（HCG）检测试纸（胶体金法）", "text": "1.本试纸应在有效期内一次性体外检测使用。", "gold": [], "predicted": []}
+{"id": "L006", "photo_id": "1504-1", "drug": "人绒毛膜促性腺激素（HCG）检测试纸（胶体金法）", "text": "没有怀孕。", "gold": [], "predicted": []}
+{"id": "L008", "photo_id": "900356-3", "drug": "便通胶囊", "text": "【用法用量】口服，一次3粒，一日2次。", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 11, "end": 13, "label": "DOSE", "text": "3粒"}, {"start": 14, "end": 18, "label": "FREQ", "text": "一日2次"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 11, "end": 13, "label": "DOSE", "text": "3粒"}, {"start": 14, "end": 18, "label": "FREQ", "text": "一日2次"}]}
+{"id": "L010", "photo_id": "900356-3", "drug": "便通胶囊", "text": "生产地址：湖北省州高新技术产业园区", "gold": [], "predicted": []}
+{"id": "L009", "photo_id": "900356-0", "drug": "便通胶囊", "text": "鄂药广审（文）第251117-06727号[不良反应】例见轻度服缩，缓泻及皮。【禁忌】孕妇禁展，实热便秘者踪。", "gold": [{"start": 43, "end": 45, "label": "POP", "text": "孕妇"}, {"start": 45, "end": 47, "label": "MODAL", "text": "禁展"}, {"start": 48, "end": 53, "label": "POP", "text": "实热便秘者"}], "predicted": [{"start": 43, "end": 45, "label": "POP", "text": "孕妇"}]}
+{"id": "L011", "photo_id": "900356-2", "drug": "便通胶囊", "text": "批准文号：国药准字Z1999007", "gold": [], "predicted": []}
+{"id": "L012", "photo_id": "2775-0", "drug": "利巴韦林滴眼液", "text": "*请遵医瞩在药师指导下购买和使用", "gold": [{"start": 2, "end": 5, "label": "MODAL", "text": "遵医瞩"}], "predicted": []}
+{"id": "L013", "photo_id": "2775-0", "drug": "利巴韦林滴眼液", "text": "隐私发货", "gold": [], "predicted": []}
+{"id": "L014", "photo_id": "2775-1", "drug": "利巴韦林滴眼液", "text": "利巴韦林滴眼液", "gold": [], "predicted": []}
+{"id": "L015", "photo_id": "904018-1", "drug": "医用皮肤护理软膏", "text": "【使用方法】清洁皮肤，取适量本品涂抹患处，每日1-3次或遵医瞩。【禁忌症】对本品成分过敏者禁用。如出现不适，请立即停止使用或遵医瞩。", "gold": [{"start": 12, "end": 14, "label": "DOSE", "text": "适量"}, {"start": 16, "end": 20, "label": "ROUTE", "text": "涂抹患处"}, {"start": 21, "end": 27, "label": "FREQ", "text": "每日1-3次"}, {"start": 28, "end": 31, "label": "MODAL", "text": "遵医瞩"}, {"start": 37, "end": 45, "label": "POP", "text": "对本品成分过敏者"}, {"start": 45, "end": 47, "label": "MODAL", "text": "禁用"}, {"start": 48, "end": 53, "label": "COND", "text": "如出现不适"}, {"start": 55, "end": 61, "label": "MODAL", "text": "立即停止使用"}, {"start": 62, "end": 65, "label": "MODAL", "text": "遵医瞩"}], "predicted": [{"start": 21, "end": 27, "label": "FREQ", "text": "每日1-3次"}, {"start": 37, "end": 45, "label": "POP", "text": "对本品成分过敏者"}, {"start": 45, "end": 47, "label": "MODAL", "text": "禁用"}, {"start": 48, "end": 53, "label": "COND", "text": "如出现不适"}]}
+{"id": "L016", "photo_id": "904018-1", "drug": "医用皮肤护理软膏", "text": "【注意事项】1、本品外用，勿口服。2、产品请在有效期内使用，性状发生改变时禁止使用。3、请将本品放在儿童不能接触的地方。4、本品为灭菌产品，包装", "gold": [{"start": 10, "end": 12, "label": "ROUTE", "text": "外用"}, {"start": 13, "end": 16, "label": "MODAL", "text": "勿口服"}, {"start": 30, "end": 37, "label": "COND", "text": "性状发生改变时"}, {"start": 37, "end": 41, "label": "MODAL", "text": "禁止使用"}, {"start": 70, "end": 76, "label": "COND", "text": "包装\n破损后"}], "predicted": [{"start": 37, "end": 41, "label": "MODAL", "text": "禁止使用"}]}
+{"id": "L018", "photo_id": "904018-1", "drug": "医用皮肤护理软膏", "text": "【医疗器械注册证编号】吉械注准20222140713【产品技术要求编号】吉械注准20222140713", "gold": [], "predicted": []}
+{"id": "L017", "photo_id": "904018-2", "drug": "医用皮肤护理软膏", "text": "YIYONGPIFUHULIRUANGAO痤疮|皮炎|湿疹", "gold": [], "predicted": []}
+{"id": "L019", "photo_id": "61604-2", "drug": "右旋糖酐70甘油滴眼液", "text": "警示语：对本品过敏者禁用。请运动员慎用本品。", "gold": [{"start": 4, "end": 10, "label": "POP", "text": "对本品过敏者"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁用"}, {"start": 14, "end": 17, "label": "POP", "text": "运动员"}, {"start": 17, "end": 19, "label": "MODAL", "text": "慎用"}], "predicted": [{"start": 4, "end": 10, "label": "POP", "text": "对本品过敏者"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁用"}, {"start": 17, "end": 19, "label": "MODAL", "text": "慎用"}]}
+{"id": "L020", "photo_id": "61604-2", "drug": "右旋糖酐70甘油滴眼液", "text": "【禁忌】对本品过敏者禁用。", "gold": [{"start": 4, "end": 10, "label": "POP", "text": "对本品过敏者"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁用"}], "predicted": [{"start": 4, "end": 10, "label": "POP", "text": "对本品过敏者"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁用"}]}
+{"id": "L021", "photo_id": "61604-0", "drug": "右旋糖酐70甘油滴眼液", "text": "（珍视康）15ml", "gold": [], "predicted": []}
+{"id": "L022", "photo_id": "61604-1", "drug": "右旋糖酐70甘油滴眼液", "text": "右旋糖干70甘油滴眼液", "gold": [], "predicted": []}
+{"id": "L023", "photo_id": "2650-0", "drug": "吡诺克辛钠滴眼液", "text": "1-2请，一日30-次实", "gold": [], "predicted": [{"start": 5, "end": 11, "label": "FREQ", "text": "一日30-次"}]}
+{"id": "L026", "photo_id": "2650-0", "drug": "吡诺克辛钠滴眼液", "text": "【用法用量】流暖，一次", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "流暖"}], "predicted": []}
+{"id": "L029", "photo_id": "2650-0", "drug": "吡诺克辛钠滴眼液", "text": "湖北远大天天明制药有限公司", "gold": [], "predicted": []}
+{"id": "L024", "photo_id": "2650-4", "drug": "吡诺克辛钠滴眼液", "text": "【用法用量】滴眼。一次1~2滴，一日3~4次。", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴眼"}, {"start": 11, "end": 15, "label": "DOSE", "text": "1~2滴"}, {"start": 16, "end": 22, "label": "FREQ", "text": "一日3~4次"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴眼"}, {"start": 11, "end": 15, "label": "DOSE", "text": "1~2滴"}, {"start": 16, "end": 22, "label": "FREQ", "text": "一日3~4次"}]}
+{"id": "L028", "photo_id": "2650-4", "drug": "吡诺克辛钠滴眼液", "text": "2.糖尿病引起的白内障患者，应在使用本品的同时，在医师指导下结合其他方法治疗。", "gold": [{"start": 2, "end": 13, "label": "POP", "text": "糖尿病引起的白内障患者"}, {"start": 24, "end": 30, "label": "MODAL", "text": "在医师指导下"}], "predicted": []}
+{"id": "L025", "photo_id": "2650-1", "drug": "吡诺克辛钠滴眼液", "text": "1～2滴，一日3~4次。", "gold": [{"start": 0, "end": 4, "label": "DOSE", "text": "1～2滴"}, {"start": 5, "end": 11, "label": "FREQ", "text": "一日3~4次"}], "predicted": [{"start": 0, "end": 4, "label": "DOSE", "text": "1～2滴"}, {"start": 5, "end": 11, "label": "FREQ", "text": "一日3~4次"}]}
+{"id": "L027", "photo_id": "2650-1", "drug": "吡诺克辛钠滴眼液", "text": "【用法用量】滴眼。一次", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴眼"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "滴眼"}]}
+{"id": "L030", "photo_id": "2650-1", "drug": "吡诺克辛钠滴眼液", "text": "【成份】药片每片含吡诺", "gold": [], "predicted": []}
+{"id": "L031", "photo_id": "199301-3", "drug": "四味珍层冰硼滴眼液", "text": "【用法用量】滴于眼脸内。一次1~2滴，一日3~5次；必要", "gold": [{"start": 6, "end": 11, "label": "ROUTE", "text": "滴于眼脸内"}, {"start": 14, "end": 18, "label": "DOSE", "text": "1~2滴"}, {"start": 19, "end": 25, "label": "FREQ", "text": "一日3~5次"}, {"start": 26, "end": 30, "label": "COND", "text": "必要\n时"}], "predicted": [{"start": 14, "end": 18, "label": "DOSE", "text": "1~2滴"}, {"start": 19, "end": 25, "label": "FREQ", "text": "一日3~5次"}]}
+{"id": "L035", "photo_id": "199301-3", "drug": "四味珍层冰硼滴眼液", "text": "近视、视力疲劳。", "gold": [], "predicted": []}
+{"id": "L032", "photo_id": "199301-0", "drug": "四味珍层冰硼滴眼液", "text": "请按药品说明书或者在药师指导下购买和使用【企业名称]：江西珍视明药业有限公司[功能主治]：清热解疼，去明目。用于肝阴不足，肝气偏盛", "gold": [], "predicted": []}
+{"id": "L034", "photo_id": "199301-0", "drug": "四味珍层冰硼滴眼液", "text": "四味珍层冰硼滴眼液", "gold": [], "predicted": []}
+{"id": "L033", "photo_id": "199301-1", "drug": "四味珍层冰硼滴眼液", "text": "请按药品说明书或者在药师指导下购买和使用[企业名称]：江西珍视明药业有限公司[功能主治]：清热解痉，去明目。用于肝阴不足，肝气偏盛", "gold": [], "predicted": []}
+{"id": "L036", "photo_id": "59559-2", "drug": "复方尿维氨滴眼液", "text": "仔细阅读说明书并在医师指导下使用", "gold": [{"start": 8, "end": 16, "label": "MODAL", "text": "在医师指导下使用"}], "predicted": []}
+{"id": "L037", "photo_id": "59559-2", "drug": "复方尿维氨滴眼液", "text": "珍视明珍视润", "gold": [], "predicted": []}
+{"id": "L038", "photo_id": "59559-0", "drug": "复方尿维氨滴眼液", "text": "珍视明（江西）药业股份有限公司", "gold": [], "predicted": []}
+{"id": "L039", "photo_id": "337-3", "drug": "复方牛磺酸滴眼液", "text": "法用量：滴眼，一次1~2滴，一日4~6次。", "gold": [{"start": 4, "end": 6, "label": "ROUTE", "text": "滴眼"}, {"start": 9, "end": 13, "label": "DOSE", "text": "1~2滴"}, {"start": 14, "end": 20, "label": "FREQ", "text": "一日4~6次"}], "predicted": [{"start": 4, "end": 6, "label": "ROUTE", "text": "滴眼"}, {"start": 9, "end": 13, "label": "DOSE", "text": "1~2滴"}, {"start": 14, "end": 20, "label": "FREQ", "text": "一日4~6次"}]}
+{"id": "L041", "photo_id": "337-3", "drug": "复方牛磺酸滴眼液", "text": "适应症：主要用于15岁以下儿童，以缓解视疲劳和慢性结", "gold": [{"start": 8, "end": 15, "label": "POP", "text": "15岁以下儿童"}], "predicted": [{"start": 8, "end": 15, "label": "POP", "text": "15岁以下儿童"}]}
+{"id": "L043", "photo_id": "337-3", "drug": "复方牛磺酸滴眼液", "text": "份：本品为复方制剂，每10毫升含牛磺酸100毫克、", "gold": [], "predicted": []}
+{"id": "L040", "photo_id": "337-1", "drug": "复方牛磺酸滴眼液", "text": "主要用于15岁以下儿童，", "gold": [{"start": 4, "end": 11, "label": "POP", "text": "15岁以下儿童"}], "predicted": [{"start": 4, "end": 11, "label": "POP", "text": "15岁以下儿童"}]}
+{"id": "L042", "photo_id": "337-0", "drug": "复方牛磺酸滴眼液", "text": "缓解疲劳", "gold": [], "predicted": []}
+{"id": "L044", "photo_id": "159806-2", "drug": "复方硫酸软骨素滴眼液", "text": "用法用量：滴入眼内，一日4~6次，或有需要时滴眼；一次", "gold": [{"start": 5, "end": 9, "label": "ROUTE", "text": "滴入眼内"}, {"start": 10, "end": 16, "label": "FREQ", "text": "一日4~6次"}, {"start": 18, "end": 22, "label": "COND", "text": "有需要时"}, {"start": 22, "end": 24, "label": "ROUTE", "text": "滴眼"}], "predicted": [{"start": 10, "end": 16, "label": "FREQ", "text": "一日4~6次"}, {"start": 22, "end": 24, "label": "ROUTE", "text": "滴眼"}]}
+{"id": "L046", "photo_id": "159806-2", "drug": "复方硫酸软骨素滴眼液", "text": "在药师指导下购买和使用。", "gold": [], "predicted": []}
+{"id": "L048", "photo_id": "159806-2", "drug": "复方硫酸软骨素滴眼液", "text": "份：本品为复方制剂，每10毫升中含硫酸软", "gold": [], "predicted": []}
+{"id": "L045", "photo_id": "159806-4", "drug": "复方硫酸软骨素滴眼液", "text": "【用法用量】滴入眼内，一日4~6次，或有需要时滴眼：一次2～3滴。", "gold": [{"start": 6, "end": 10, "label": "ROUTE", "text": "滴入眼内"}, {"start": 11, "end": 17, "label": "FREQ", "text": "一日4~6次"}, {"start": 19, "end": 23, "label": "COND", "text": "有需要时"}, {"start": 23, "end": 25, "label": "ROUTE", "text": "滴眼"}, {"start": 28, "end": 32, "label": "DOSE", "text": "2～3滴"}], "predicted": [{"start": 11, "end": 17, "label": "FREQ", "text": "一日4~6次"}, {"start": 23, "end": 25, "label": "ROUTE", "text": "滴眼"}, {"start": 28, "end": 32, "label": "DOSE", "text": "2～3滴"}]}
+{"id": "L047", "photo_id": "159806-4", "drug": "复方硫酸软骨素滴眼液", "text": "【不良反应】偶有轻微刺激感。", "gold": [], "predicted": []}
+{"id": "L049", "photo_id": "3329-2", "drug": "复明片", "text": "蒂斯城18号楼23层", "gold": [], "predicted": []}
+{"id": "L050", "photo_id": "3329-0", "drug": "复明片", "text": "复明片（碑林）", "gold": [], "predicted": []}
+{"id": "L051", "photo_id": "2277-2", "drug": "天然乳胶橡胶避孕套(超薄隐feel装)", "text": "使用前请仔细阅读盒内说明书。该避孕套为一次性使用产品。如果再次使用，可能会增加性传", "gold": [{"start": 27, "end": 33, "label": "COND", "text": "如果再次使用"}], "predicted": [{"start": 27, "end": 34, "label": "COND", "text": "如果再次使用，"}]}
+{"id": "L053", "photo_id": "2277-2", "drug": "天然乳胶橡胶避孕套(超薄隐feel装)", "text": "休克、瘙痒、皮疹、红肿等。请勿吞哈本品，以避免室息风险。请放置于儿童不能触及的地", "gold": [{"start": 13, "end": 19, "label": "MODAL", "text": "请勿吞哈本品"}], "predicted": [{"start": 32, "end": 34, "label": "POP", "text": "儿童"}]}
+{"id": "L052", "photo_id": "2277-4", "drug": "天然乳胶橡胶避孕套(超薄隐feel装)", "text": "休克、瘙痒、皮疹、红肿等。请勿吞咽本品，以避免室息风险。请放置于儿童不能触及的地", "gold": [{"start": 13, "end": 19, "label": "MODAL", "text": "请勿吞咽本品"}], "predicted": [{"start": 32, "end": 34, "label": "POP", "text": "儿童"}]}
+{"id": "L054", "photo_id": "2277-1", "drug": "天然乳胶橡胶避孕套(超薄隐feel装)", "text": "润滑型，润滑剂米添加杀模剂", "gold": [], "predicted": []}
+{"id": "L055", "photo_id": "2277-1", "drug": "天然乳胶橡胶避孕套(超薄隐feel装)", "text": "适用范围", "gold": [], "predicted": []}
+{"id": "L056", "photo_id": "7331-2", "drug": "天然胶乳橡胶避孕套(Love大胆爱吧装)", "text": "使用前请仔细阅读盒内说明书。该避孕套为一次性使用产", "gold": [], "predicted": []}
+{"id": "L057", "photo_id": "7331-2", "drug": "天然胶乳橡胶避孕套(Love大胆爱吧装)", "text": "等。请勿吞咽本品，以避免室息风险。请放置于儿童不能", "gold": [{"start": 2, "end": 8, "label": "MODAL", "text": "请勿吞咽本品"}], "predicted": [{"start": 21, "end": 23, "label": "POP", "text": "儿童"}]}
+{"id": "L059", "photo_id": "7331-2", "drug": "天然胶乳橡胶避孕套(Love大胆爱吧装)", "text": "·数量：10只", "gold": [], "predicted": []}
+{"id": "L058", "photo_id": "7331-1", "drug": "天然胶乳橡胶避孕套(Love大胆爱吧装)", "text": "音沫光装", "gold": [], "predicted": []}
+{"id": "L060", "photo_id": "2271-5", "drug": "天然胶乳橡胶避孕套(活力装)", "text": "盛线中心按压拉开", "gold": [], "predicted": []}
+{"id": "L061", "photo_id": "2271-4", "drug": "天然胶乳橡胶避孕套(活力装)", "text": "青岛高新技术产业开发区香东路上马段1-13号", "gold": [], "predicted": []}
+{"id": "L062", "photo_id": "1070-4", "drug": "天黄猴枣散", "text": "片、薄荷脑、体外培育牛黄", "gold": [], "predicted": []}
+{"id": "L063", "photo_id": "1070-0", "drug": "天黄猴枣散", "text": "官方正品好药", "gold": [], "predicted": []}
+{"id": "L064", "photo_id": "59896-2", "drug": "妥布霉素地塞米松眼膏", "text": "地塞米松", "gold": [], "predicted": []}
+{"id": "L065", "photo_id": "59896-2", "drug": "妥布霉素地塞米松眼膏", "text": "妥布霉素", "gold": [], "predicted": []}
+{"id": "L066", "photo_id": "1387-1", "drug": "小儿奇应丸", "text": "药白云山", "gold": [], "predicted": []}
+{"id": "L067", "photo_id": "1387-2", "drug": "小儿奇应丸", "text": "【批准文", "gold": [], "predicted": []}
+{"id": "L068", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "【用法用量】用温开水冲服，一岁以内一次", "gold": [{"start": 7, "end": 12, "label": "ROUTE", "text": "温开水冲服"}, {"start": 13, "end": 17, "label": "POP", "text": "一岁以内"}], "predicted": []}
+{"id": "L069", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "3天为一疗程。", "gold": [{"start": 0, "end": 2, "label": "DURATION", "text": "3天"}], "predicted": [{"start": 0, "end": 2, "label": "DURATION", "text": "3天"}]}
+{"id": "L070", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "1/3袋，一岁至三岁一次2/3袋，", "gold": [{"start": 0, "end": 4, "label": "DOSE", "text": "1/3袋"}, {"start": 5, "end": 10, "label": "POP", "text": "一岁至三岁"}, {"start": 12, "end": 16, "label": "DOSE", "text": "2/3袋"}], "predicted": []}
+{"id": "L071", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "四岁至七岁一次1袋，八岁至", "gold": [{"start": 0, "end": 5, "label": "POP", "text": "四岁至七岁"}, {"start": 7, "end": 9, "label": "DOSE", "text": "1袋"}, {"start": 10, "end": 12, "label": "POP", "text": "八岁"}], "predicted": [{"start": 7, "end": 9, "label": "DOSE", "text": "1袋"}]}
+{"id": "L072", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "十四岁一次1.5袋，一日3次。", "gold": [{"start": 0, "end": 3, "label": "POP", "text": "十四岁"}, {"start": 5, "end": 9, "label": "DOSE", "text": "1.5袋"}, {"start": 10, "end": 14, "label": "FREQ", "text": "一日3次"}], "predicted": [{"start": 5, "end": 9, "label": "DOSE", "text": "1.5袋"}, {"start": 10, "end": 14, "label": "FREQ", "text": "一日3次"}]}
+{"id": "L074", "photo_id": "1707-3", "drug": "小儿宣肺止咳颗粒", "text": "【注意事项】忌食辛辣、生冷、油腻食物。", "gold": [{"start": 6, "end": 18, "label": "MODAL", "text": "忌食辛辣、生冷、油腻食物"}], "predicted": []}
+{"id": "L073", "photo_id": "1707-2", "drug": "小儿宣肺止咳颗粒", "text": "小儿宣肺止咳颗粒", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L075", "photo_id": "1389-0", "drug": "小儿消积止咳口服液", "text": "儿消积止咳口服液", "gold": [], "predicted": []}
+{"id": "L076", "photo_id": "1389-0", "drug": "小儿消积止咳口服液", "text": "小儿消积止咳口服液", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L078", "photo_id": "1389-0", "drug": "小儿消积止咳口服液", "text": "鲁南）10ml*6支", "gold": [], "predicted": []}
+{"id": "L077", "photo_id": "1389-6", "drug": "小儿消积止咳口服液", "text": "鲁南厚普制", "gold": [], "predicted": []}
+{"id": "L079", "photo_id": "4545-2", "drug": "小儿清肺化痰颗粒", "text": "【用法用量】开水冲服，周岁以下一次3克，1~5岁一次6克，5岁以上一次9~12克，一日2~3次。", "gold": [{"start": 6, "end": 10, "label": "ROUTE", "text": "开水冲服"}, {"start": 11, "end": 15, "label": "POP", "text": "周岁以下"}, {"start": 17, "end": 19, "label": "DOSE", "text": "3克"}, {"start": 20, "end": 24, "label": "POP", "text": "1~5岁"}, {"start": 26, "end": 28, "label": "DOSE", "text": "6克"}, {"start": 29, "end": 33, "label": "POP", "text": "5岁以上"}, {"start": 35, "end": 40, "label": "DOSE", "text": "9~12克"}, {"start": 41, "end": 47, "label": "FREQ", "text": "一日2~3次"}], "predicted": [{"start": 17, "end": 19, "label": "DOSE", "text": "3克"}, {"start": 26, "end": 28, "label": "DOSE", "text": "6克"}, {"start": 35, "end": 40, "label": "DOSE", "text": "9~12克"}, {"start": 41, "end": 47, "label": "FREQ", "text": "一日2~3次"}]}
+{"id": "L080", "photo_id": "4545-2", "drug": "小儿清肺化痰颗粒", "text": "【禁 忌】糖尿病患儿禁服。", "gold": [{"start": 5, "end": 10, "label": "POP", "text": "糖尿病患儿"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁服"}], "predicted": [{"start": 5, "end": 10, "label": "POP", "text": "糖尿病患儿"}, {"start": 10, "end": 12, "label": "MODAL", "text": "禁服"}]}
+{"id": "L081", "photo_id": "4545-1", "drug": "小儿清肺化痰颗粒", "text": "小儿清肺化痰颗粒", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L082", "photo_id": "4545-1", "drug": "小儿清肺化痰颗粒", "text": "神威药业", "gold": [], "predicted": []}
+{"id": "L083", "photo_id": "2339-0", "drug": "小儿珍贝散", "text": "小儿珍贝散（白云山）", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L084", "photo_id": "2339-2", "drug": "小儿珍贝散", "text": "【注意事项】大便唐薄", "gold": [], "predicted": []}
+{"id": "L085", "photo_id": "4535-5", "drug": "小儿肺热咳喘口服液", "text": "小儿肺热咳喘口服液", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L086", "photo_id": "4535-5", "drug": "小儿肺热咳喘口服液", "text": "（4）小儿肺热咳喘口服液可有效地改善临床分离株甲型流感病", "gold": [], "predicted": [{"start": 3, "end": 5, "label": "POP", "text": "小儿"}]}
+{"id": "L089", "photo_id": "4535-5", "drug": "小儿肺热咳喘口服液", "text": "儿肺热咳口服液可在病毒复制早期抑制子代病毒NP的表达与合", "gold": [], "predicted": []}
+{"id": "L087", "photo_id": "4535-0", "drug": "小儿肺热咳喘口服液", "text": "小儿肺热咳喘口服液（葵花）", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L094", "photo_id": "4535-0", "drug": "小儿肺热咳喘口服液", "text": "消热解毒，宣肺化痰。用于热邪犯于卫", "gold": [], "predicted": []}
+{"id": "L088", "photo_id": "4535-1", "drug": "小儿肺热咳喘口服液", "text": "小儿肺热咳喘口服液10ml*6支", "gold": [], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "小儿"}]}
+{"id": "L090", "photo_id": "4535-4", "drug": "小儿肺热咳喘口服液", "text": "一次10毫分，一日3次：", "gold": [{"start": 7, "end": 11, "label": "FREQ", "text": "一日3次"}], "predicted": [{"start": 2, "end": 6, "label": "DOSE", "text": "10毫分"}, {"start": 7, "end": 11, "label": "FREQ", "text": "一日3次"}]}
+{"id": "L093", "photo_id": "4535-4", "drug": "小儿肺热咳喘口服液", "text": "抗病毒成分", "gold": [], "predicted": []}
+{"id": "L091", "photo_id": "4535-2", "drug": "小儿肺热咳喘口服液", "text": "儿童婴用", "gold": [{"start": 0, "end": 2, "label": "POP", "text": "儿童"}], "predicted": [{"start": 0, "end": 2, "label": "POP", "text": "儿童"}]}
+{"id": "L092", "photo_id": "4535-2", "drug": "小儿肺热咳喘口服液", "text": "[蒙总】1、对本品及所含成份过敏害禁用、2、风零闭防、内伤久装客不透用。", "gold": [{"start": 6, "end": 17, "label": "POP", "text": "对本品及所含成份过敏害"}, {"start": 17, "end": 19, "label": "MODAL", "text": "禁用"}], "predicted": [{"start": 17, "end": 19, "label": "MODAL", "text": "禁用"}]}
+{"id": "L095", "photo_id": "12025-0", "drug": "左氧氟沙星滴眼液", "text": "左氧氟沙星滴眼液（可乐必妥）", "gold": [], "predicted": []}
+{"id": "L096", "photo_id": "12025-0", "drug": "左氧氟沙星滴眼液", "text": "可乐必妥", "gold": [], "predicted": []}
+{"id": "L097", "photo_id": "728-3", "drug": "强力枇杷露", "text": "【包装】口服液体药用聚酯瓶；每瓶装120毫升，每盒装1瓶。", "gold": [], "predicted": []}
+{"id": "L098", "photo_id": "728-3", "drug": "强力枇杷露", "text": "【用法用量】口服，一次15毫升，一日3次。", "gold": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 11, "end": 15, "label": "DOSE", "text": "15毫升"}, {"start": 16, "end": 20, "label": "FREQ", "text": "一日3次"}], "predicted": [{"start": 6, "end": 8, "label": "ROUTE", "text": "口服"}, {"start": 11, "end": 15, "label": "DOSE", "text": "15毫升"}, {"start": 16, "end": 20, "label": "FREQ", "text": "一日3次"}]}
+{"id": "L100", "photo_id": "728-3", "drug": "强力枇杷露", "text": "7.运动员慎用。", "gold": [{"start": 2, "end": 5, "label": "POP", "text": "运动员"}, {"start": 5, "end": 7, "label": "MODAL", "text": "慎用"}], "predicted": [{"start": 5, "end": 7, "label": "MODAL", "text": "慎用"}]}
+{"id": "L101", "photo_id": "728-3", "drug": "强力枇杷露", "text": "9.请将本品放在儿童不能接触的地方。", "gold": [], "predicted": []}
+{"id": "L103", "photo_id": "728-3", "drug": "强力枇杷露", "text": "【批准文号】国药准字Z51021805", "gold": [], "predicted": []}
+{"id": "L099", "photo_id": "728-1", "drug": "强力枇杷露", "text": "口服，一次15毫升，一日3次。", "gold": [{"start": 0, "end": 2, "label": "ROUTE", "text": "口服"}, {"start": 5, "end": 9, "label": "DOSE", "text": "15毫升"}, {"start": 10, "end": 14, "label": "FREQ", "text": "一日3次"}], "predicted": [{"start": 0, "end": 2, "label": "ROUTE", "text": "口服"}, {"start": 5, "end": 9, "label": "DOSE", "text": "15毫升"}, {"start": 10, "end": 14, "label": "FREQ", "text": "一日3次"}]}
+{"id": "L102", "photo_id": "728-1", "drug": "强力枇杷露", "text": "枇杷叶、罂粟壳、百部、白前、桑白皮、", "gold": [], "predicted": []}
+{"id": "L104", "photo_id": "12021-2", "drug": "普拉洛芬滴眼液", "text": "青在药师指导下购买和使户", "gold": [], "predicted": []}
+{"id": "L105", "photo_id": "12021-2", "drug": "普拉洛芬滴眼液", "text": "普南扑灵", "gold": [], "predicted": []}
+{"id": "L106", "photo_id": "12021-3", "drug": "普拉洛芬滴眼液", "text": "室温保存", "gold": [], "predicted": []}
+{"id": "L107", "photo_id": "9197-0", "drug": "氯霉素滴眼液", "text": "氯霉素滴眼液（瑞眸舒）", "gold": [], "predicted": []}
+{"id": "L108", "photo_id": "9197-0", "drug": "氯霉素滴眼液", "text": "素滴眼液", "gold": [], "predicted": []}
+{"id": "L109", "photo_id": "61733-7", "drug": "消朦片", "text": "5、儿童必须在成人的监护下使用。", "gold": [{"start": 2, "end": 4, "label": "POP", "text": "儿童"}, {"start": 4, "end": 13, "label": "MODAL", "text": "必须在成人的监护下"}], "predicted": [{"start": 2, "end": 4, "label": "POP", "text": "儿童"}]}
+{"id": "L110", "photo_id": "61733-7", "drug": "消朦片", "text": "3、对本品过敏者禁用，过敏体质者慎用。", "gold": [{"start": 2, "end": 8, "label": "POP", "text": "对本品过敏者"}, {"start": 8, "end": 10, "label": "MODAL", "text": "禁用"}, {"start": 11, "end": 16, "label": "POP", "text": "过敏体质者"}, {"start": 16, "end": 18, "label": "MODAL", "text": "慎用"}], "predicted": [{"start": 2, "end": 8, "label": "POP", "text": "对本品过敏者"}, {"start": 8, "end": 10, "label": "MODAL", "text": "禁用"}, {"start": 11, "end": 16, "label": "POP", "text": "过敏体质者"}, {"start": 16, "end": 18, "label": "MODAL", "text": "慎用"}]}
+{"id": "L111", "photo_id": "61733-4", "drug": "消朦片", "text": "大便稀者应予慎用。其它等详见说明书。", "gold": [{"start": 0, "end": 4, "label": "POP", "text": "大便稀者"}, {"start": 6, "end": 8, "label": "MODAL", "text": "慎用"}], "predicted": [{"start": 6, "end": 8, "label": "MODAL", "text": "慎用"}]}
+{"id": "L112", "photo_id": "61733-1", "drug": "消朦片", "text": "山西仁源堂药业有限公司", "gold": [], "predicted": []}
+{"id": "L113", "photo_id": "61733-0", "drug": "消朦片", "text": "消朦片（障福明）", "gold": [], "predicted": []}
+{"id": "L114", "photo_id": "80708-9", "drug": "玻璃酸钠滴眼液", "text": "用法用量：正常使用为一日三次，一次一", "gold": [{"start": 10, "end": 14, "label": "FREQ", "text": "一日三次"}, {"start": 17, "end": 20, "label": "DOSE", "text": "一\n滴"}], "predicted": [{"start": 10, "end": 14, "label": "FREQ", "text": "一日三次"}, {"start": 17, "end": 20, "label": "DOSE", "text": "一\n滴"}]}
+{"id": "L115", "photo_id": "80708-1", "drug": "玻璃酸钠滴眼液", "text": "一次一滴滋润保湿", "gold": [{"start": 2, "end": 4, "label": "DOSE", "text": "一滴"}], "predicted": [{"start": 2, "end": 4, "label": "DOSE", "text": "一滴"}]}
+{"id": "L116", "photo_id": "80708-0", "drug": "玻璃酸钠滴眼液", "text": "应在医师指导下使用", "gold": [{"start": 0, "end": 9, "label": "MODAL", "text": "应在医师指导下使用"}], "predicted": [{"start": 0, "end": 7, "label": "MODAL", "text": "应在医师指导下"}]}
+{"id": "L117", "photo_id": "80708-8", "drug": "玻璃酸钠滴眼液", "text": "药师指导下购买和使用", "gold": [], "predicted": []}
+{"id": "L118", "photo_id": "80708-7", "drug": "玻璃酸钠滴眼液", "text": "用于干眼症", "gold": [], "predicted": []}
+{"id": "L119", "photo_id": "80708-4", "drug": "玻璃酸钠滴眼液", "text": "保湿加倍", "gold": [], "predicted": []}
+{"id": "L120", "photo_id": "62156-4", "drug": "珍珠明目滴眼液", "text": "一次1~2滴。一日3~5次。", "gold": [{"start": 2, "end": 6, "label": "DOSE", "text": "1~2滴"}, {"start": 7, "end": 13, "label": "FREQ", "text": "一日3~5次"}], "predicted": [{"start": 2, "end": 6, "label": "DOSE", "text": "1~2滴"}, {"start": 7, "end": 13, "label": "FREQ", "text": "一日3~5次"}]}
+{"id": "L121", "photo_id": "62156-4", "drug": "珍珠明目滴眼液", "text": "【用法用量】滴入眼脸内，滴后闭目片刻，", "gold": [{"start": 6, "end": 11, "label": "ROUTE", "text": "滴入眼脸内"}], "predicted": []}
+{"id": "L122", "photo_id": "62156-4", "drug": "珍珠明目滴眼液", "text": "藏】密封，置凉暗处（避光、不超过20℃）。", "gold": [], "predicted": [{"start": 13, "end": 16, "label": "MODAL", "text": "不超过"}]}
+{"id": "L123", "photo_id": "62156-4", "drug": "珍珠明目滴眼液", "text": "装】塑料滴眼瓶，每支装10毫升。", "gold": [], "predicted": []}
+{"id": "L124", "photo_id": "62156-1", "drug": "珍珠明目滴眼液", "text": "【地址】苏州市吴中区东山水产路1号", "gold": [], "predicted": []}
+{"id": "L125", "photo_id": "1345-0", "drug": "珠贝定喘丸", "text": "运动员慎用", "gold": [{"start": 0, "end": 3, "label": "POP", "text": "运动员"}, {"start": 3, "end": 5, "label": "MODAL", "text": "慎用"}], "predicted": [{"start": 3, "end": 5, "label": "MODAL", "text": "慎用"}]}
+{"id": "L126", "photo_id": "1345-0", "drug": "珠贝定喘丸", "text": "广东万年青制药", "gold": [], "predicted": []}
+{"id": "L127", "photo_id": "1345-2", "drug": "珠贝定喘丸", "text": "广东万年靑制药有限公司", "gold": [], "predicted": []}
+{"id": "L128", "photo_id": "157636-0", "drug": "益肾壮阳膏", "text": "益肾壮阳膏（新天夫）", "gold": [], "predicted": []}
+{"id": "L129", "photo_id": "157636-0", "drug": "益肾壮阳膏", "text": "官方正品", "gold": [], "predicted": []}
+{"id": "L130", "photo_id": "220036-3", "drug": "盐酸奥洛他定滴眼液", "text": "远离儿童。", "gold": [], "predicted": []}
+{"id": "L131", "photo_id": "220036-3", "drug": "盐酸奥洛他定滴眼液", "text": "帕坦洛?", "gold": [], "predicted": []}
+{"id": "L132", "photo_id": "220036-3", "drug": "盐酸奥洛他定滴眼液", "text": "不良反应、禁忌、注意事项", "gold": [], "predicted": []}
+{"id": "L133", "photo_id": "3916-2", "drug": "盐酸金霉素眼膏", "text": "【用法用量】涂于眼脸内，一日1~2次，最后一次宜在睡前使用。", "gold": [{"start": 6, "end": 11, "label": "ROUTE", "text": "涂于眼脸内"}, {"start": 12, "end": 18, "label": "FREQ", "text": "一日1~2次"}, {"start": 25, "end": 27, "label": "FREQ", "text": "睡前"}], "predicted": [{"start": 12, "end": 18, "label": "FREQ", "text": "一日1~2次"}]}
+{"id": "L134", "photo_id": "3916-5", "drug": "盐酸金霉素眼膏", "text": "【用法用量】涂于眼脸内，一日1-2次，最后--次宜在睡前", "gold": [{"start": 6, "end": 11, "label": "ROUTE", "text": "涂于眼脸内"}, {"start": 12, "end": 18, "label": "FREQ", "text": "一日1-2次"}, {"start": 26, "end": 28, "label": "FREQ", "text": "睡前"}], "predicted": [{"start": 12, "end": 18, "label": "FREQ", "text": "一日1-2次"}]}
+{"id": "L136", "photo_id": "3916-5", "drug": "盐酸金霉素眼膏", "text": "使用或在药师指导下购买和使用", "gold": [], "predicted": []}
+{"id": "L135", "photo_id": "3916-6", "drug": "盐酸金霉素眼膏", "text": "藏】密闭，在干燥阴凉处（不超过20℃）保存。", "gold": [], "predicted": [{"start": 12, "end": 15, "label": "MODAL", "text": "不超过"}]}
+{"id": "L137", "photo_id": "3916-6", "drug": "盐酸金霉素眼膏", "text": "阳性细菌及沙眼衣原体有抑制作用。", "gold": [], "predicted": []}
+{"id": "L138", "photo_id": "3916-0", "drug": "盐酸金霉素眼膏", "text": "盐酸金霉素眼膏（白云山）", "gold": [], "predicted": []}
+{"id": "L139", "photo_id": "12010-1", "drug": "羟糖甘滴眼液", "text": "羟糖甘滴眼液", "gold": [], "predicted": []}
+{"id": "L140", "photo_id": "12010-4", "drug": "羟糖甘滴眼液", "text": "生产日期（MFD）：", "gold": [], "predicted": []}
+{"id": "L141", "photo_id": "11874-4", "drug": "聚乙烯醇滴眼液", "text": "病情加重，且持续时间超过72小时，应停止使用或向医生", "gold": [{"start": 0, "end": 16, "label": "COND", "text": "病情加重，且持续时间超过72小时"}, {"start": 17, "end": 22, "label": "MODAL", "text": "应停止使用"}], "predicted": []}
+{"id": "L142", "photo_id": "11874-4", "drug": "聚乙烯醇滴眼液", "text": "1.每次使用之前应洗净双手，然后", "gold": [], "predicted": []}
+{"id": "L143", "photo_id": "11874-4", "drug": "聚乙烯醇滴眼液", "text": "[用法用量】每次1滴，滴于患眼。", "gold": [{"start": 8, "end": 10, "label": "DOSE", "text": "1滴"}, {"start": 11, "end": 15, "label": "ROUTE", "text": "滴于患眼"}], "predicted": [{"start": 8, "end": 10, "label": "DOSE", "text": "1滴"}]}
+{"id": "L146", "photo_id": "11874-4", "drug": "聚乙烯醇滴眼液", "text": "[执行标准】国家药品标准新药转正标准第35前WS1-0X-081]-2003Z", "gold": [], "predicted": []}
+{"id": "L144", "photo_id": "11874-3", "drug": "聚乙烯醇滴眼液", "text": "明使用或在药师指导下购", "gold": [], "predicted": []}
+{"id": "L145", "photo_id": "11874-2", "drug": "聚乙烯醇滴眼液", "text": "呼使用或在药师指导下购", "gold": [], "predicted": []}
+{"id": "L147", "photo_id": "11874-0", "drug": "聚乙烯醇滴眼液", "text": "0.8毫升10支装", "gold": [], "predicted": []}
+{"id": "L148", "photo_id": "3611-2", "drug": "肺力咳合剂", "text": "1）孕妇慎服", "gold": [{"start": 2, "end": 4, "label": "POP", "text": "孕妇"}, {"start": 4, "end": 6, "label": "MODAL", "text": "慎服"}], "predicted": [{"start": 2, "end": 4, "label": "POP", "text": "孕妇"}, {"start": 4, "end": 6, "label": "MODAL", "text": "慎服"}]}
+{"id": "L150", "photo_id": "3611-2", "drug": "肺力咳合剂", "text": "3）用时摇匀", "gold": [], "predicted": []}
+{"id": "L149", "photo_id": "3611-0", "drug": "肺力咳合剂", "text": "每瓶装100毫升", "gold": [], "predicted": []}
+{"id": "L151", "photo_id": "61727-1", "drug": "麝珠明目滴眼液", "text": "水飞、石决明（）、黄", "gold": [], "predicted": []}
+{"id": "L152", "photo_id": "61727-4", "drug": "麝珠明目滴眼液", "text": "黄色葡萄球菌、乙型溶", "gold": [], "predicted": []}
+{"id": "L153", "photo_id": "2028-3", "drug": "黑骨藤追风活络胶囊", "text": "【注意事项】1.本品宜饭后服用。", "gold": [{"start": 11, "end": 13, "label": "FREQ", "text": "饭后"}], "predicted": []}
+{"id": "L154", "photo_id": "2028-3", "drug": "黑骨藤追风活络胶囊", "text": "【禁忌】孕妇禁用；消化道溃疡患者禁服。", "gold": [{"start": 4, "end": 6, "label": "POP", "text": "孕妇"}, {"start": 6, "end": 8, "label": "MODAL", "text": "禁用"}, {"start": 9, "end": 16, "label": "POP", "text": "消化道溃疡患者"}, {"start": 16, "end": 18, "label": "MODAL", "text": "禁服"}], "predicted": [{"start": 4, "end": 6, "label": "POP", "text": "孕妇"}, {"start": 6, "end": 8, "label": "MODAL", "text": "禁用"}, {"start": 16, "end": 18, "label": "MODAL", "text": "禁服"}]}
+{"id": "L156", "photo_id": "2028-3", "drug": "黑骨藤追风活络胶囊", "text": "【贮藏】密封。", "gold": [], "predicted": []}
+{"id": "L155", "photo_id": "2028-2", "drug": "黑骨藤追风活络胶囊", "text": "中医：祛风除湿，通络止痛。用于风寒湿痹，肩臂腰腿疼痛。", "gold": [], "predicted": []}
+{"id": "L157", "photo_id": "52836-0", "drug": "龟龄集", "text": "广脊远国药", "gold": [], "predicted": []}
+{"id": "L158", "photo_id": "52836-4", "drug": "龟龄集", "text": "广誉远国药", "gold": [], "predicted": []}

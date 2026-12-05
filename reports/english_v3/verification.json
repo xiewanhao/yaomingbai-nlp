@@ -1,0 +1,1009 @@
+{
+  "suites": {
+    "reviewed": {
+      "rules": {
+        "precision": 0.7692307692307693,
+        "recall": 0.46511627906976744,
+        "f1": 0.5797101449275363,
+        "support": 43,
+        "predicted": 26,
+        "tp": 20,
+        "fp": 6,
+        "fn": 23,
+        "macro_f1": 0.6166666666666667,
+        "token_accuracy": 0.9339433800400343,
+        "sentence_exact_match": 0.7777777777777778,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.5833333333333334,
+            "recall": 0.3888888888888889,
+            "f1": 0.4666666666666666,
+            "support": 18,
+            "predicted": 12,
+            "tp": 7,
+            "fp": 5,
+            "fn": 11
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2,
+            "predicted": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.9090909090909091,
+            "recall": 0.5882352941176471,
+            "f1": 0.7142857142857143,
+            "support": 17,
+            "predicted": 11,
+            "tp": 10,
+            "fp": 1,
+            "fn": 7
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "f1": 0.2857142857142857,
+            "support": 6,
+            "predicted": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 5
+          }
+        }
+      },
+      "rules_context": {
+        "precision": 0.8235294117647058,
+        "recall": 0.6511627906976745,
+        "f1": 0.7272727272727273,
+        "support": 43,
+        "predicted": 34,
+        "tp": 28,
+        "fp": 6,
+        "fn": 15,
+        "macro_f1": 0.7002729330315537,
+        "token_accuracy": 0.9511009436659994,
+        "sentence_exact_match": 0.8148148148148148,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.7368421052631579,
+            "recall": 0.7777777777777778,
+            "f1": 0.7567567567567567,
+            "support": 18,
+            "predicted": 19,
+            "tp": 14,
+            "fp": 5,
+            "fn": 4
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2,
+            "predicted": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.9166666666666666,
+            "recall": 0.6470588235294118,
+            "f1": 0.7586206896551724,
+            "support": 17,
+            "predicted": 12,
+            "tp": 11,
+            "fp": 1,
+            "fn": 6
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "f1": 0.2857142857142857,
+            "support": 6,
+            "predicted": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 5
+          }
+        }
+      },
+      "v1": {
+        "precision": 0.53125,
+        "recall": 0.3953488372093023,
+        "f1": 0.45333333333333325,
+        "support": 43,
+        "predicted": 32,
+        "tp": 17,
+        "fp": 15,
+        "fn": 26,
+        "macro_f1": 0.3773809523809524,
+        "token_accuracy": 0.9345152988275665,
+        "sentence_exact_match": 0.7222222222222222,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.35294117647058826,
+            "recall": 0.3333333333333333,
+            "f1": 0.34285714285714286,
+            "support": 18,
+            "predicted": 17,
+            "tp": 6,
+            "fp": 11,
+            "fn": 12
+          },
+          "DURATION": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "support": 2,
+            "predicted": 2,
+            "tp": 1,
+            "fp": 1,
+            "fn": 1
+          },
+          "FREQ": {
+            "precision": 0.7692307692307693,
+            "recall": 0.5882352941176471,
+            "f1": 0.6666666666666667,
+            "support": 17,
+            "predicted": 13,
+            "tp": 10,
+            "fp": 3,
+            "fn": 7
+          },
+          "ROUTE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6,
+            "predicted": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          }
+        }
+      },
+      "v2": {
+        "precision": 0.5454545454545454,
+        "recall": 0.4186046511627907,
+        "f1": 0.47368421052631576,
+        "support": 43,
+        "predicted": 33,
+        "tp": 18,
+        "fp": 15,
+        "fn": 25,
+        "macro_f1": 0.45238095238095244,
+        "token_accuracy": 0.935945095796397,
+        "sentence_exact_match": 0.7222222222222222,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.35294117647058826,
+            "recall": 0.3333333333333333,
+            "f1": 0.34285714285714286,
+            "support": 18,
+            "predicted": 17,
+            "tp": 6,
+            "fp": 11,
+            "fn": 12
+          },
+          "DURATION": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2,
+            "predicted": 3,
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.7692307692307693,
+            "recall": 0.5882352941176471,
+            "f1": 0.6666666666666667,
+            "support": 17,
+            "predicted": 13,
+            "tp": 10,
+            "fp": 3,
+            "fn": 7
+          },
+          "ROUTE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6,
+            "predicted": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          }
+        }
+      },
+      "v2_context": {
+        "precision": 0.7567567567567568,
+        "recall": 0.6511627906976745,
+        "f1": 0.7000000000000001,
+        "support": 43,
+        "predicted": 37,
+        "tp": 28,
+        "fp": 9,
+        "fn": 15,
+        "macro_f1": 0.6380371154564702,
+        "token_accuracy": 0.9512439233628824,
+        "sentence_exact_match": 0.7962962962962963,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.7368421052631579,
+            "recall": 0.7777777777777778,
+            "f1": 0.7567567567567567,
+            "support": 18,
+            "predicted": 19,
+            "tp": 14,
+            "fp": 5,
+            "fn": 4
+          },
+          "DURATION": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2,
+            "predicted": 3,
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.7857142857142857,
+            "recall": 0.6470588235294118,
+            "f1": 0.7096774193548386,
+            "support": 17,
+            "predicted": 14,
+            "tp": 11,
+            "fp": 3,
+            "fn": 6
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "f1": 0.2857142857142857,
+            "support": 6,
+            "predicted": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 5
+          }
+        }
+      },
+      "v3": {
+        "precision": 0.5,
+        "recall": 0.4186046511627907,
+        "f1": 0.45569620253164556,
+        "support": 43,
+        "predicted": 36,
+        "tp": 18,
+        "fp": 18,
+        "fn": 25,
+        "macro_f1": 0.4446236559139785,
+        "token_accuracy": 0.9388046897340577,
+        "sentence_exact_match": 0.7037037037037037,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "support": 18,
+            "predicted": 18,
+            "tp": 6,
+            "fp": 12,
+            "fn": 12
+          },
+          "DURATION": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2,
+            "predicted": 3,
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.7142857142857143,
+            "recall": 0.5882352941176471,
+            "f1": 0.6451612903225806,
+            "support": 17,
+            "predicted": 14,
+            "tp": 10,
+            "fp": 4,
+            "fn": 7
+          },
+          "ROUTE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6,
+            "predicted": 1,
+            "tp": 0,
+            "fp": 1,
+            "fn": 6
+          }
+        }
+      },
+      "v3_context": {
+        "precision": 0.717948717948718,
+        "recall": 0.6511627906976745,
+        "f1": 0.6829268292682927,
+        "support": 43,
+        "predicted": 39,
+        "tp": 28,
+        "fp": 11,
+        "fn": 15,
+        "macro_f1": 0.6235641891891892,
+        "token_accuracy": 0.9536745782098942,
+        "sentence_exact_match": 0.7777777777777778,
+        "sentence_count": 54,
+        "character_count": 6994,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.7368421052631579,
+            "recall": 0.7777777777777778,
+            "f1": 0.7567567567567567,
+            "support": 18,
+            "predicted": 19,
+            "tp": 14,
+            "fp": 5,
+            "fn": 4
+          },
+          "DURATION": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2,
+            "predicted": 3,
+            "tp": 2,
+            "fp": 1,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.7333333333333333,
+            "recall": 0.6470588235294118,
+            "f1": 0.6875,
+            "support": 17,
+            "predicted": 15,
+            "tp": 11,
+            "fp": 4,
+            "fn": 6
+          },
+          "ROUTE": {
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25,
+            "support": 6,
+            "predicted": 2,
+            "tp": 1,
+            "fp": 1,
+            "fn": 5
+          }
+        }
+      }
+    },
+    "maccrobat": {
+      "rules": {
+        "precision": 0.0990990990990991,
+        "recall": 0.06111111111111111,
+        "f1": 0.07560137457044674,
+        "support": 180,
+        "predicted": 111,
+        "tp": 11,
+        "fp": 100,
+        "fn": 169,
+        "macro_f1": 0.07560137457044674,
+        "token_accuracy": 0.9960479154559594,
+        "sentence_exact_match": 0.61,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.0990990990990991,
+            "recall": 0.06111111111111111,
+            "f1": 0.07560137457044674,
+            "support": 180,
+            "predicted": 111,
+            "tp": 11,
+            "fp": 100,
+            "fn": 169
+          }
+        }
+      },
+      "rules_context": {
+        "precision": 0.17532467532467533,
+        "recall": 0.3,
+        "f1": 0.22131147540983606,
+        "support": 180,
+        "predicted": 308,
+        "tp": 54,
+        "fp": 254,
+        "fn": 126,
+        "macro_f1": 0.22131147540983606,
+        "token_accuracy": 0.9952904185884021,
+        "sentence_exact_match": 0.46,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.17532467532467533,
+            "recall": 0.3,
+            "f1": 0.22131147540983606,
+            "support": 180,
+            "predicted": 308,
+            "tp": 54,
+            "fp": 254,
+            "fn": 126
+          }
+        }
+      },
+      "v1": {
+        "precision": 0.05263157894736842,
+        "recall": 0.06666666666666667,
+        "f1": 0.058823529411764705,
+        "support": 180,
+        "predicted": 228,
+        "tp": 12,
+        "fp": 216,
+        "fn": 168,
+        "macro_f1": 0.058823529411764705,
+        "token_accuracy": 0.995463416764363,
+        "sentence_exact_match": 0.485,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.05263157894736842,
+            "recall": 0.06666666666666667,
+            "f1": 0.058823529411764705,
+            "support": 180,
+            "predicted": 228,
+            "tp": 12,
+            "fp": 216,
+            "fn": 168
+          }
+        }
+      },
+      "v2": {
+        "precision": 0.0380952380952381,
+        "recall": 0.06666666666666667,
+        "f1": 0.048484848484848485,
+        "support": 180,
+        "predicted": 315,
+        "tp": 12,
+        "fp": 303,
+        "fn": 168,
+        "macro_f1": 0.048484848484848485,
+        "token_accuracy": 0.9947966179696397,
+        "sentence_exact_match": 0.36,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.0380952380952381,
+            "recall": 0.06666666666666667,
+            "f1": 0.048484848484848485,
+            "support": 180,
+            "predicted": 315,
+            "tp": 12,
+            "fp": 303,
+            "fn": 168
+          }
+        }
+      },
+      "v2_context": {
+        "precision": 0.17532467532467533,
+        "recall": 0.3,
+        "f1": 0.22131147540983606,
+        "support": 180,
+        "predicted": 308,
+        "tp": 54,
+        "fp": 254,
+        "fn": 126,
+        "macro_f1": 0.22131147540983606,
+        "token_accuracy": 0.9952904185884021,
+        "sentence_exact_match": 0.46,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.17532467532467533,
+            "recall": 0.3,
+            "f1": 0.22131147540983606,
+            "support": 180,
+            "predicted": 308,
+            "tp": 54,
+            "fp": 254,
+            "fn": 126
+          }
+        }
+      },
+      "v3": {
+        "precision": 0.04,
+        "recall": 0.06666666666666667,
+        "f1": 0.05,
+        "support": 180,
+        "predicted": 300,
+        "tp": 12,
+        "fp": 288,
+        "fn": 168,
+        "macro_f1": 0.05,
+        "token_accuracy": 0.9948990732000631,
+        "sentence_exact_match": 0.38,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.04,
+            "recall": 0.06666666666666667,
+            "f1": 0.05,
+            "support": 180,
+            "predicted": 300,
+            "tp": 12,
+            "fp": 288,
+            "fn": 168
+          }
+        }
+      },
+      "v3_context": {
+        "precision": 0.17532467532467533,
+        "recall": 0.3,
+        "f1": 0.22131147540983606,
+        "support": 180,
+        "predicted": 308,
+        "tp": 54,
+        "fp": 254,
+        "fn": 126,
+        "macro_f1": 0.22131147540983606,
+        "token_accuracy": 0.9952904185884021,
+        "sentence_exact_match": 0.46,
+        "sentence_count": 200,
+        "character_count": 595382,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.17532467532467533,
+            "recall": 0.3,
+            "f1": 0.22131147540983606,
+            "support": 180,
+            "predicted": 308,
+            "tp": 54,
+            "fp": 254,
+            "fn": 126
+          }
+        }
+      }
+    },
+    "diagnostic": {
+      "rules": {
+        "precision": 0.9032258064516129,
+        "recall": 0.8235294117647058,
+        "f1": 0.8615384615384616,
+        "support": 34,
+        "predicted": 31,
+        "tp": 28,
+        "fp": 3,
+        "fn": 6,
+        "macro_f1": 0.8420039068258882,
+        "token_accuracy": 0.9173913043478261,
+        "sentence_exact_match": 0.6875,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1": 0.9523809523809523,
+            "support": 11,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "DURATION": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.7499999999999999,
+            "support": 3,
+            "predicted": 5,
+            "tp": 3,
+            "fp": 2,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8,
+            "f1": 0.8421052631578948,
+            "support": 10,
+            "predicted": 9,
+            "tp": 8,
+            "fp": 1,
+            "fn": 2
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10,
+            "predicted": 7,
+            "tp": 7,
+            "fp": 0,
+            "fn": 3
+          }
+        }
+      },
+      "rules_context": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 34,
+        "predicted": 34,
+        "tp": 34,
+        "fp": 0,
+        "fn": 0,
+        "macro_f1": 1.0,
+        "token_accuracy": 1.0,
+        "sentence_exact_match": 1.0,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11,
+            "predicted": 11,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      "v1": {
+        "precision": 0.8076923076923077,
+        "recall": 0.6176470588235294,
+        "f1": 0.7,
+        "support": 34,
+        "predicted": 26,
+        "tp": 21,
+        "fp": 5,
+        "fn": 13,
+        "macro_f1": 0.6779448621553885,
+        "token_accuracy": 0.8492753623188406,
+        "sentence_exact_match": 0.4375,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 0.75,
+            "recall": 0.5454545454545454,
+            "f1": 0.631578947368421,
+            "support": 11,
+            "predicted": 8,
+            "tp": 6,
+            "fp": 2,
+            "fn": 5
+          },
+          "DURATION": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1": 0.5714285714285715,
+            "support": 3,
+            "predicted": 4,
+            "tp": 2,
+            "fp": 2,
+            "fn": 1
+          },
+          "FREQ": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8,
+            "f1": 0.8421052631578948,
+            "support": 10,
+            "predicted": 9,
+            "tp": 8,
+            "fp": 1,
+            "fn": 2
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 10,
+            "predicted": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 5
+          }
+        }
+      },
+      "v2": {
+        "precision": 1.0,
+        "recall": 0.8823529411764706,
+        "f1": 0.9375,
+        "support": 34,
+        "predicted": 30,
+        "tp": 30,
+        "fp": 0,
+        "fn": 4,
+        "macro_f1": 0.9471595655806182,
+        "token_accuracy": 0.9507246376811594,
+        "sentence_exact_match": 0.875,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1": 0.9523809523809523,
+            "support": 11,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316,
+            "support": 10,
+            "predicted": 9,
+            "tp": 9,
+            "fp": 0,
+            "fn": 1
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889,
+            "support": 10,
+            "predicted": 8,
+            "tp": 8,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      },
+      "v2_context": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 34,
+        "predicted": 34,
+        "tp": 34,
+        "fp": 0,
+        "fn": 0,
+        "macro_f1": 1.0,
+        "token_accuracy": 1.0,
+        "sentence_exact_match": 1.0,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11,
+            "predicted": 11,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      "v3": {
+        "precision": 1.0,
+        "recall": 0.9117647058823529,
+        "f1": 0.9538461538461539,
+        "support": 34,
+        "predicted": 31,
+        "tp": 31,
+        "fp": 0,
+        "fn": 3,
+        "macro_f1": 0.9603174603174603,
+        "token_accuracy": 0.9681159420289855,
+        "sentence_exact_match": 0.875,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1": 0.9523809523809523,
+            "support": 11,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889,
+            "support": 10,
+            "predicted": 8,
+            "tp": 8,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      },
+      "v3_context": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 34,
+        "predicted": 34,
+        "tp": 34,
+        "fp": 0,
+        "fn": 0,
+        "macro_f1": 1.0,
+        "token_accuracy": 1.0,
+        "sentence_exact_match": 1.0,
+        "sentence_count": 16,
+        "character_count": 690,
+        "per_type": {
+          "DOSE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 11,
+            "predicted": 11,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "DURATION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "FREQ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ROUTE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10,
+            "predicted": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      }
+    }
+  },
+  "reviewed_groups": 16,
+  "excluded_exact_duplicates": [
+    {
+      "set_id": "02ddd5f5-76d3-4f1c-9af3-d39e05a19c29",
+      "section": "dosage_and_administration",
+      "start": 1595
+    }
+  ],
+  "reviewed_bootstrap_delta_v2_context_vs_v1": [
+    0.040027369141293234,
+    0.44859584859584856
+  ]
+}

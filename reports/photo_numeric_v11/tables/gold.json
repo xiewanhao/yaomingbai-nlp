@@ -1,0 +1,107 @@
+[
+  {
+    "id": "753782-9",
+    "file": "753782-9.jpeg",
+    "pid": 753782,
+    "drug": "布洛芬混悬液",
+    "url": "https://image.jianke.com/upload/prodimage/201907/201978103754626.jpg",
+    "page": "https://www.jianke.com/product/753782.html",
+    "sha256": "9b3b85e869be19c6e3647c47f5d1b3501eab2960b39fafa5ee35edd857b3f34f",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "4毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "8毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  },
+  {
+    "id": "652385-2",
+    "file": "652385-2.jpeg",
+    "pid": 652385,
+    "drug": "布洛芬混悬液",
+    "url": "https://image.jianke.com/mall/product/202203/367dc951e58b41d5a0a84d53f018f6cd.jpg",
+    "page": "https://www.jianke.com/product/652385.html",
+    "sha256": "c08137b8727e88bc7980a88f2ee74d513f3690fc73f1953373e0199b7625ed2b",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "4毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "8毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  },
+  {
+    "id": "889549-4",
+    "file": "889549-4.jpeg",
+    "pid": 889549,
+    "drug": "布洛芬混悬滴剂",
+    "url": "https://image.jianke.com/mall/product/202603/953a82371c9149b69b801d7e196f3c28.jpg",
+    "page": "https://www.jianke.com/product/889549.html",
+    "sha256": "7b2df602971514e41af6f9d2b2e38fe4a6c97293a9db7d9a0fee8aeddeac40c8",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "3毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "4毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  }
+]

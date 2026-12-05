@@ -1,0 +1,42 @@
+{
+  "local": {
+    "batch": {
+      "expected": 37,
+      "predicted": 37,
+      "correct": 28,
+      "samples": 19,
+      "exact": 13,
+      "negative": 7,
+      "negative_exact": 7
+    },
+    "combined": {
+      "expected": 58,
+      "predicted": 61,
+      "correct": 49,
+      "samples": 33,
+      "exact": 25,
+      "negative": 11,
+      "negative_exact": 11
+    }
+  },
+  "deepseek": {
+    "batch": {
+      "expected": 37,
+      "predicted": 36,
+      "correct": 36,
+      "samples": 19,
+      "exact": 18,
+      "negative": 7,
+      "negative_exact": 7
+    },
+    "combined": {
+      "expected": 58,
+      "predicted": 58,
+      "correct": 56,
+      "samples": 33,
+      "exact": 31,
+      "negative": 11,
+      "negative_exact": 11
+    }
+  }
+}

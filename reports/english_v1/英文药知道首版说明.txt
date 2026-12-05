@@ -1,0 +1,30 @@
+英文药知道首版
+2026-11-10
+
+首版采用 openFDA 原生英文处方药说明书，提供命令行入口。输入英文段落、药名或说明书 Set ID，输出剂量、频次、给药途径和疗程的英文实体、字符位置和原文。通过 Set ID 查询时还返回说明书版本、日期和 DailyMed 来源。相同药名命中多个版本时，界面列出候选 Set ID，交由使用者指定版本。
+
+数据与训练
+使用 60 份说明书的用法用量章节，共 1,677 个片段。按已知成分名和通用名的连通组划分，删除标准化后完全相同的片段。训练 1,140 条（39 组），验证 227 条（9 组），测试 310 条（9 组）。成分别名和近似改写仍可能跨组。
+本版采用四类自动银标，共 9 个 BIO 标签。用英文 BERT-Mini 的 WordPiece 偏移对齐字符标签，微调全部编码器参数和分类头。运行 8 轮、576 次优化更新，以验证集严格实体 F1 选定第 8 轮权重。底座版本 387825ce42dbb39b87911cdf8e383ee3b25184f8。
+模型卡 https://huggingface.co/google/bert_uncased_L-4_H-256_A-4
+TAC 2017 ADR 已另行下载，供后续不良反应实验使用。首版训练使用 openFDA 用法用量银标。
+
+留出集评测
+实体起点、终点和类别都相同才算匹配。310 条片段含 286 个银标实体，模型匹配 253 个，另预测 78 个，漏掉 33 个。精确率 76.44%，召回率 88.46%，微平均 F1 82.01%，四类宏平均 F1 74.07%。
+剂量 F1 71.35%（145 个参考实体），频次 96.36%（111 个），给药途径 100.00%（24 个），疗程 28.57%（6 个）。疗程样本量小，分数波动会很大。额外预测集中在剂量，需人工核对其中哪些来自标签遗漏、规格混淆或范围边界。
+虚构英文演示中，BERT 检出了剂量、频次和疗程，漏掉 by mouth。留出集上的途径分数基于样本内表达，人工复核时应加入更多途径变体。银标分数衡量与规则标签的一致性。条件、人群和限制语保留在后续标注范围。
+
+运行（项目根目录 PowerShell）
+.\.venv\Scripts\python.exe -X utf8 -m yaomingbai.english_ner predict --model models/yaozhidao-english-v1/best --set-id 0002ad27-779d-42ab-83b5-bc65453412a1
+可把 --set-id 换成 --drug '药名' 或 --text '英文段落'。省略 --model 可运行规则对照。输出坐标从 0 开始，终点右开，坐标以 evidence 中当前 text 为基准。
+
+复现与证据
+数据选型和下载步骤见 reports/英文药知道数据选型.txt。
+.\.venv\Scripts\python.exe -X utf8 -m yaomingbai.english_data
+.\.venv\Scripts\python.exe -X utf8 -m yaomingbai.english_ner train --epochs 8 --batch-size 16 --device cuda
+重跑时给 --output 传入新目录。英文底座在 models/base/bert-mini-english，来源与文件哈希见 asset_manifest.json。
+训练记录 models/yaozhidao-english-v1/results.json
+测试预测 models/yaozhidao-english-v1/test_predictions.jsonl
+留出样本的独立人工审阅副本 data/processed/english_v1/test_review_unannotated.jsonl
+真实说明书演示 reports/english_v1/demo_source_label.json
+独立重算与模型哈希 reports/english_v1/verification.json

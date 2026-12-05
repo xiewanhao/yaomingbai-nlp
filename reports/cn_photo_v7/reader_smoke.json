@@ -1,0 +1,9 @@
+{
+  "image": "data\\raw\\cn_photo_v1\\images\\1955-3.jpeg",
+  "engine": "中文 BERT-CRF · 照片 V7",
+  "frequency": [
+    "隔4-6小时重复用药一次",
+    "24小时内不得超过4次"
+  ],
+  "plain_engine": "中文 BERT-CRF"
+}

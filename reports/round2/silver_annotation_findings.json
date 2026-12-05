@@ -1,0 +1,80 @@
+{
+  "utc": "2026-11-05T17:39:20.099831+00:00",
+  "basis": "v1 validation CPU diagnostic, not test-set tuning",
+  "disagreement_sentences": 197,
+  "categories": {
+    "other_extra_span_relative_to_silver": 183,
+    "missing_relative_to_silver:DURATION": 5,
+    "missing_relative_to_silver:COND": 19,
+    "overlapping_same_type_boundary_disagreement": 25,
+    "missing_relative_to_silver:ROUTE": 18,
+    "missing_relative_to_silver:POP": 8,
+    "missing_relative_to_silver:FREQ": 1,
+    "missing_relative_to_silver:DOSE": 4,
+    "missing_relative_to_silver:MODAL": 1
+  },
+  "candidate_annotation_issues": [
+    {
+      "id": "mnbvc:70854:dosage:697",
+      "field": "dosage",
+      "source_url": "https://www.yaozs.com/sms72493/",
+      "text": "剂量调整使用本品治疗3个月后,对于症状和生化指标已完全控制的患者,本品剂量应当降至10mg,每隔4周给药1次。使用本品治疗3个月症状仅部分控制的患者,剂量应当增至30mg,每隔4周给药1次。使用本品治疗胃肠胰肿瘤期间,患者的症状会一度更明显。此时建议加用皮下注射善宁,其剂量与使用本品之前相同。这对于治疗的最初2月使血奥曲肽达到治疗水平尤为重要。",
+      "extra_relative_to_silver": [
+        {
+          "start": 81,
+          "end": 85,
+          "label": "DOSE",
+          "text": "30mg"
+        }
+      ],
+      "missing_relative_to_silver": [
+        {
+          "start": 61,
+          "end": 64,
+          "label": "DURATION",
+          "text": "3个月"
+        }
+      ],
+      "review_note": "候选标注歧义：复杂剂量调整中的用量表达及治疗时长/条件阈值，需人工区分语义角色。",
+      "review_status": "assistant_hypothesis_not_human_adjudication"
+    },
+    {
+      "id": "mnbvc:63042:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms64681/",
+      "text": "l.过敏体质者慎用。\n2.本品含有硝石、马钱子、干漆,有毒,应在 医生 指导下使用,不可过量、久服。\n3.运动员慎用,或在医师指导下使用。\n4.本品片剂为糖衣片, 糖尿病 患者慎用。\n5.本品可与手术治疗、放疗、化疗同时进行。\n6.儿童、年老体弱者应在医师指导下服用。\n7.儿童必须在成人的监护下使用。",
+      "extra_relative_to_silver": [
+        {
+          "start": 82,
+          "end": 88,
+          "label": "POP",
+          "text": "糖尿病 患者"
+        }
+      ],
+      "missing_relative_to_silver": [],
+      "review_note": "候选规则漏标：空格分隔的目标人群。模型多提取“糖尿病 患者”，需要人工按统一边界规范核对。",
+      "review_status": "assistant_hypothesis_not_human_adjudication"
+    },
+    {
+      "id": "mnbvc:71629:warnings:0",
+      "field": "warnings",
+      "source_url": "https://www.yaozs.com/sms73268/",
+      "text": "1??需深部肌肉注射,进针及出针速度要快,以免药液渗出至皮下;\n2??不宜同时口服铁剂,以免发生毒性反应;\n3??注射本品后,血红蛋白未见逐渐升高应即停药;\n4??本制剂不能静脉注射。",
+      "extra_relative_to_silver": [
+        {
+          "start": 6,
+          "end": 10,
+          "label": "ROUTE",
+          "text": "肌肉注射"
+        }
+      ],
+      "missing_relative_to_silver": [],
+      "review_note": "候选规则漏标：途径前含“深部”等修饰时，规则可能漏掉明确的肌肉注射途径。",
+      "review_status": "assistant_hypothesis_not_human_adjudication"
+    }
+  ],
+  "label_quality": "assistant_review_needs_human_confirmation",
+  "dataset_modified": false,
+  "training_data_added": false,
+  "conclusion": "Disagreement with silver may be model error, rule omission, or annotation ambiguity. No claim that these examples are human gold; do not retarget frozen test labels to model outputs."
+}

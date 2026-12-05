@@ -1,0 +1,29 @@
+{
+  "id": "d9aebe17-ea0e-4e99-a1e0-075661e7ea3e",
+  "object": "chat.completion",
+  "created": 1796228468,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"10毫升\", \"evidence\": \"用法用量：口服。一次10毫升，一日2次\"}, {\"label\": \"FREQ\", \"text\": \"一日2次\", \"evidence\": \"用法用量：口服。一次10毫升，一日2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 70,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "509f2517d07bf3cea75d2550d432949f2d583241fc95cafcfd75f29ab8f78b40"
+}

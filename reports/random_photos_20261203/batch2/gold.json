@@ -1,0 +1,447 @@
+[
+  {
+    "id": "17-3",
+    "drug": "复方氢氧化铝片",
+    "pid": 17,
+    "url": "https://image.jianke.com/mall/product/202210/bfb853baf78e41d780db267f282c565f.jpg",
+    "page": "https://www.jianke.com/product/17.html",
+    "file": "17-3.jpeg",
+    "sha256": "2d837b349ab8e5ef00289c1b98e6f79531795f3abe6e71bf442669dcea2008be",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次2～4片，一日3次；连续使用不得超过7天。饭前半小时为服药时点。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2~4片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      },
+      {
+        "label": "DURATION",
+        "text": "7天"
+      }
+    ]
+  },
+  {
+    "id": "879624-1",
+    "drug": "片仔癀",
+    "pid": 879624,
+    "url": "https://img.tianditao.com/mall/product/202204/536fe428e84243ac9369883865179de5.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/879624.html",
+    "file": "879624-1.jpeg",
+    "sha256": "ec8a05b64fcfb7e0e2ef3d1d7770e84f74110ccf60405da99199a859b4c9cb4c",
+    "size": [
+      800,
+      800
+    ],
+    "manual_reading": "药品包装被遮挡。",
+    "entities": []
+  },
+  {
+    "id": "521-1",
+    "drug": "金嗓散结丸",
+    "pid": 521,
+    "url": "https://img.tianditao.com/upload/prodimage/201406/20146271014589.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/521.html",
+    "file": "521-1.jpeg",
+    "sha256": "fcc8932551ab0be916490e46cc65d3cb032fb8f54e0f7b15e3074fa4c2b812d5",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "药品包装被遮挡。",
+    "entities": []
+  },
+  {
+    "id": "680-4",
+    "drug": "龙胆泻肝丸",
+    "pid": 680,
+    "url": "https://image.jianke.com/mall/product/202111/9617613a25294296a3802184f318459f.jpg",
+    "page": "https://www.jianke.com/product/680.html",
+    "file": "680-4.jpeg",
+    "sha256": "9110cf36e1471220f987795695ff3104334a7149b07ac44ceaf409687e9fccf4",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次3～6克，约半瓶盖至1瓶盖丸，一日2次。两种剂量单位均有可见数字。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "3~6克"
+      },
+      {
+        "label": "DOSE",
+        "text": "半瓶盖至1瓶盖"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "173495-5",
+    "drug": "多糖铁复合物胶囊",
+    "pid": 173495,
+    "url": "https://image.jianke.com/upload/prodimage/201602/2016225151050177.jpg",
+    "page": "https://www.jianke.com/product/173495.html",
+    "file": "173495-5.jpeg",
+    "sha256": "8307753e060f4e2d6e55fdb246d6bf70c387e3d3871e52556abdbc24fd5e327f",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "成人一日1次，一次1～2粒。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日1次"
+      }
+    ]
+  },
+  {
+    "id": "5945-0",
+    "drug": "盐酸异丙嗪片",
+    "pid": 5945,
+    "url": "https://img.tianditao.com/mall/product/202408/073117dab4a5417ebcb0fd985bb54703.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/5945.html",
+    "file": "5945-0.jpeg",
+    "sha256": "c8859bea8c08110b55c258e2b0a7960cb8532f9c14d1f287b38e7fd89e4b64c3",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "无可见用药数字。",
+    "entities": []
+  },
+  {
+    "id": "912102-1",
+    "drug": "布洛芬混悬液",
+    "pid": 912102,
+    "url": "https://image.jianke.com/mall/product/202610/0d932a1d232a41ba94e1c6426f04c17d.jpg",
+    "page": "https://www.jianke.com/product/912102.html",
+    "file": "912102-1.jpeg",
+    "sha256": "f767052a4e9b0b11de275ecf028577a369d06107391ec896e1ec7479d3020814",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "四行单次用量依次为4、5、8、10毫升；可间隔4～6小时重复用药1次，24小时不超过4次。年龄、体重为行标题。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "4毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "8毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  },
+  {
+    "id": "9790-4",
+    "drug": "耳聋左慈丸",
+    "pid": 9790,
+    "url": "https://image.jianke.com/mall/product/202012/6ab5f5bea49743b7bbf612ef79e32029.jpg",
+    "page": "https://www.jianke.com/product/9790.html",
+    "file": "9790-4.jpeg",
+    "sha256": "4bc9950d1e631316b4b1c7b4590ff96ecdbcbda0ae05e4091247d770d0d62364",
+    "size": [
+      800,
+      800
+    ],
+    "manual_reading": "一次1丸，一日2次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "26902-6",
+    "drug": "更年安片",
+    "pid": 26902,
+    "url": "https://image.jianke.com/mall/product/202406/c3ce1b6deff44d3daf4480029066940c.jpg",
+    "page": "https://www.jianke.com/product/26902.html",
+    "file": "26902-6.jpeg",
+    "sha256": "40dab5588f146dd3c949f1280773085944713b7ea5b783a70d397adcca541dd6",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次6片，一日2～3次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "6片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      }
+    ]
+  },
+  {
+    "id": "1532-2",
+    "drug": "复方草珊瑚含片",
+    "pid": 1532,
+    "url": "https://image.jianke.com/mall/product/202207/40cff24618f74560bcab38c859a1a2d0.jpg",
+    "page": "https://www.jianke.com/product/1532.html",
+    "file": "1532-2.jpeg",
+    "sha256": "9dee750e2d12dec9bd4fe1268a58803308a5aaec711cb9f61671e39efc22bcbe",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次1片，每隔2小时1次，一日6次。3天未缓解的复诊提醒不计。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1片"
+      },
+      {
+        "label": "FREQ",
+        "text": "每隔2小时1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日6次"
+      }
+    ]
+  },
+  {
+    "id": "862166-2",
+    "drug": "肺宁颗粒",
+    "pid": 862166,
+    "url": "https://image.jianke.com/mall/product/202605/66900e851cb44aa8a6cc98dd4cd22535.jpg",
+    "page": "https://www.jianke.com/product/862166.html",
+    "file": "862166-2.jpeg",
+    "sha256": "0384d0781debc8e98492c2173dfa44480ecfddbdb0e2cf12d45a3bec25d7d6dd",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次10克，一日3次。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10克"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "823085-2",
+    "drug": "活力苏口服液",
+    "pid": 823085,
+    "url": "https://image.jianke.com/upload/prodimage/201810/201810914322350.jpg",
+    "page": "https://www.jianke.com/product/823085.html",
+    "file": "823085-2.jpeg",
+    "sha256": "6b9b8ab07ce6dbbaf7eabc4f8b1321e79800f3e6ede221c5efc8d858ef5150d5",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "正面有包装规格10毫升×10支，无用药数字。",
+    "entities": []
+  },
+  {
+    "id": "3488-2",
+    "drug": "维生素B2片",
+    "pid": 3488,
+    "url": "https://image.jianke.com/upload/prodimage/201610/20161011144211854.jpg",
+    "page": "https://www.jianke.com/product/3488.html",
+    "file": "3488-2.jpeg",
+    "sha256": "da8c88d4094dd88e359a32960d9eddbf750f765f9b483856cd934616c9f9ec2e",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "成人一次1～2片；频次数值在此角度不可见。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2片"
+      }
+    ]
+  },
+  {
+    "id": "4072-1",
+    "drug": "鲨肝醇片",
+    "pid": 4072,
+    "url": "https://img.tianditao.com/mall/product/202507/97b3e8460dcc4de4ac2e661f74d299eb.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/4072.html",
+    "file": "4072-1.jpeg",
+    "sha256": "136a7716997f31a72c0db7ef961e7f615955f8e3f516237980e1f79d7fafa8fd",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "药品包装被遮挡。",
+    "entities": []
+  },
+  {
+    "id": "7187-6",
+    "drug": "小儿柴桂退热颗粒",
+    "pid": 7187,
+    "url": "https://image.jianke.com/mall/product/202208/3ae52cbded8c44e1b1d8ee31845fd2e7.jpg",
+    "page": "https://www.jianke.com/product/7187.html",
+    "file": "7187-6.jpeg",
+    "sha256": "05e3a33a78ee7829f624892f520ac6928b009bdead16b7eac7fc772b3e385049",
+    "size": [
+      800,
+      800
+    ],
+    "manual_reading": "按年龄单次分别为0.5袋、1袋、1.5袋、2袋，一日4次，3天为一个疗程。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "0.5袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "1袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "1.5袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "2袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日4次"
+      },
+      {
+        "label": "DURATION",
+        "text": "3天"
+      }
+    ]
+  },
+  {
+    "id": "2838-6",
+    "drug": "葡醛内酯片",
+    "pid": 2838,
+    "url": "https://image.jianke.com/mall/product/202208/15b2ff93ae514107b0dfb2d7e1004f2e.jpg",
+    "page": "https://www.jianke.com/product/2838.html",
+    "file": "2838-6.jpeg",
+    "sha256": "96bcbc967e2fd09a21b4f04512603aeede953048659ff0f4e6760c5e5830c352",
+    "size": [
+      800,
+      800
+    ],
+    "manual_reading": "成人一次1～2片，一日3次；5岁以下小儿一次半片，5岁以上一次1片，一日3次。频次按印刷出现次数计。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~2片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      },
+      {
+        "label": "DOSE",
+        "text": "半片"
+      },
+      {
+        "label": "DOSE",
+        "text": "1片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "1095-1",
+    "drug": "通心络胶囊",
+    "pid": 1095,
+    "url": "https://img.tianditao.com/mall/watermark/202309/2016122164740149.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/1095.html",
+    "file": "1095-1.jpeg",
+    "sha256": "18bc0b53439f6ece47029130526e6e7b8b0c527385d1ab8a5f242d5d6606cbdf",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "药品包装被遮挡。",
+    "entities": []
+  },
+  {
+    "id": "75252-5",
+    "drug": "谷维素片",
+    "pid": 75252,
+    "url": "https://image.jianke.com/mall/product/202609/420112e3bc724200a24f19c3b681079d.jpg",
+    "page": "https://www.jianke.com/product/75252.html",
+    "file": "75252-5.jpeg",
+    "sha256": "987a849b40a3e55bb8d4ca0ded2165fa02234662e98ee4a340a919d371a73355",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "一次1～3片，一日3次。7天未缓解的复诊提醒不计。",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1~3片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "9382-1",
+    "drug": "泻青丸",
+    "pid": 9382,
+    "url": "https://img.tianditao.com/mall/watermark/202310/201412816552836.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "page": "https://www.jianke.com/product/9382.html",
+    "file": "9382-1.jpeg",
+    "sha256": "988e16f32dab662e6a125a15cb11eed803801e27480b6c56b069c941fabacb16",
+    "size": [
+      1000,
+      1000
+    ],
+    "manual_reading": "药品包装被遮挡。",
+    "entities": []
+  }
+]

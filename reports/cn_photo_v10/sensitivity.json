@@ -1,0 +1,34 @@
+{
+  "excluding_exact_legacy_training_lines": {
+    "regions": 137,
+    "drugs": 38,
+    "tp": 108,
+    "fp": 3,
+    "fn": 9,
+    "support": 117,
+    "precision": 0.972972972972973,
+    "recall": 0.9230769230769231,
+    "f1": 0.9473684210526315
+  },
+  "excluding_any_legacy_training_drug_names": {
+    "regions": 90,
+    "drugs": 26,
+    "tp": 64,
+    "fp": 2,
+    "fn": 5,
+    "support": 69,
+    "precision": 0.9696969696969697,
+    "recall": 0.927536231884058,
+    "f1": 0.9481481481481482
+  },
+  "number_matching_old_training_lines": 6,
+  "pure_excluding_exact_legacy_training_lines": {
+    "tp": 108,
+    "fp": 2,
+    "fn": 9,
+    "support": 117,
+    "precision": 0.9818181818181818,
+    "recall": 0.9230769230769231,
+    "f1": 0.9515418502202643
+  }
+}

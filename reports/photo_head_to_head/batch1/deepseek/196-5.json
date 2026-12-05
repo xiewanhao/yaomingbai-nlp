@@ -1,0 +1,29 @@
+{
+  "id": "8ae4e1dd-ad82-4a37-bfe9-14dbc8ae62a2",
+  "object": "chat.completion",
+  "created": 1796232552,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1-2片\",\"evidence\":\"口服。成人及12岁以上儿童一日1-2片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"成人及12岁以上儿童一日1-2片\"},{\"label\":\"DOSE\",\"text\":\"1片\",\"evidence\":\"12岁以下儿童一日1片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"12岁以下儿童一日1片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 97,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 594
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "36342c0609d76bc48f2534e15a60ea812c028853218a2bf251018e1bafad1abd"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "1c65222d-f75e-4fe8-8ede-1ff8b6bb12b7",
+  "object": "chat.completion",
+  "created": 1796232705,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"2粒\",\"evidence\":\"成人，一次2粒\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"一日3次\"},{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"儿童，一次1粒\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 81,
+    "total_tokens": 819,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7bce00963ad8edce235b104c0ccb13644116558316f9ede7d3aa702dcea25f3a"
+}

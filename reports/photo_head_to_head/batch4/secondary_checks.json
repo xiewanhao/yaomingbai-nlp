@@ -1,0 +1,360 @@
+{
+  "v10_weights_current_rules": {
+    "tp": 30,
+    "fp": 5,
+    "fn": 2,
+    "exact": 11
+  },
+  "distinct_by_image_field_values": {
+    "local": {
+      "tp": 28,
+      "fp": 6,
+      "fn": 1,
+      "exact": 10
+    },
+    "deepseek": {
+      "tp": 26,
+      "fp": 3,
+      "fn": 3,
+      "exact": 12
+    }
+  },
+  "rows": [
+    {
+      "id": "4602-4",
+      "old_weights": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "521590-3",
+      "old_weights": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "9398-1",
+      "old_weights": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "1827-3",
+      "old_weights": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "local_distinct": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      }
+    },
+    {
+      "id": "12101-5",
+      "old_weights": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "2072-1",
+      "old_weights": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      }
+    },
+    {
+      "id": "68926-3",
+      "old_weights": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "2994-5",
+      "old_weights": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0
+      }
+    },
+    {
+      "id": "1218-6",
+      "old_weights": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "347-3",
+      "old_weights": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "914242-2",
+      "old_weights": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      },
+      "deepseek_distinct": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "158557-1",
+      "old_weights": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "4424-6",
+      "old_weights": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "159710-1",
+      "old_weights": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    },
+    {
+      "id": "1688-6",
+      "old_weights": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0
+      }
+    },
+    {
+      "id": "870138-1",
+      "old_weights": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "local_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek_distinct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    }
+  ]
+}

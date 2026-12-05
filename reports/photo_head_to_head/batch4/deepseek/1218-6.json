@@ -1,0 +1,29 @@
+{
+  "id": "f2095c5a-35a7-46b5-be41-a82ecdad7490",
+  "object": "chat.completion",
+  "created": 1796233242,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"【用法用量】口服。成人，一次1粒\"},{\"label\":\"FREQ\",\"text\":\"1日1~2次\",\"evidence\":\"成人，一次1粒，一日1～2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 60,
+    "total_tokens": 618,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "5f1c5a0aa47b24be0d4fb63901349bcb6eccbee32eb005b7eff75c1f41a392d9"
+}

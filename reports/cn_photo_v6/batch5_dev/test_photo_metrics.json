@@ -1,0 +1,110 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v6\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v5_holdout",
+  "photo_refinement": true,
+  "device": "cuda",
+  "photos": 79,
+  "regions": 124,
+  "strict": {
+    "tp": 100,
+    "fp": 0,
+    "fn": 1,
+    "support": 101,
+    "predicted": 100,
+    "precision": 1.0,
+    "recall": 0.9900990099009901,
+    "f1": 0.9950248756218906
+  },
+  "normalized_content": {
+    "tp": 100,
+    "fp": 0,
+    "fn": 1,
+    "support": 101,
+    "predicted": 100,
+    "precision": 1.0,
+    "recall": 0.9900990099009901,
+    "f1": 0.9950248756218906
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "support": 22,
+      "predicted": 22,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "support": 16,
+      "predicted": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 0,
+      "support": 21,
+      "predicted": 21,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "POP": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 1,
+      "support": 23,
+      "predicted": 22,
+      "precision": 1.0,
+      "recall": 0.9565217391304348,
+      "f1": 0.9777777777777777
+    },
+    "COND": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "predicted": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "support": 16,
+      "predicted": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "drug_count": 36,
+  "sha256": {
+    "weights": "029aa38e8a21b7f4b1e91a5e7939e9a529f5c3ec63770da61592ca0af844a109",
+    "gold": "3b87d2af0f70abc30a0b0513ed5ba193a33a81daac465593ce69cc7556fe719f",
+    "ocr": "e4f4926b2d710b5d03006d2f17ed3cf80e5ff38fb63f8854746767a35fc57762",
+    "decoder": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "examples": "3a44683640e52f0a1235ffe11683f5e33eb7eecdc29a1aa10be116eb45014101",
+    "example_decoder": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1"
+  }
+}

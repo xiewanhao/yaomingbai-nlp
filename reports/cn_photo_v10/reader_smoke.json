@@ -1,0 +1,43 @@
+{
+  "image": {
+    "id": "1898-6",
+    "drug": "止咳宝片",
+    "page": "https://www.jianke.com/product/1898.html",
+    "url": "https://image.jianke.com/mall/product/202607/204f65c1044f4557a88ab943c705374a.jpg",
+    "path": "data/raw/cn_photo_v11_holdout/images/1898-6.jpeg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "e707c4f0c8b5c1f018b08a48c496b101a7cad1ec9cccb8f1730376c55f94213d"
+  },
+  "engine": "中文 BERT-CRF · 照片 V10",
+  "line": "【用法用量】：口服。一次2片，一日3次；或遵医嘱。",
+  "entities": [
+    {
+      "start": 362,
+      "end": 364,
+      "label": "ROUTE",
+      "text": "口服"
+    },
+    {
+      "start": 367,
+      "end": 369,
+      "label": "DOSE",
+      "text": "2片"
+    },
+    {
+      "start": 370,
+      "end": 374,
+      "label": "FREQ",
+      "text": "一日3次"
+    },
+    {
+      "start": 376,
+      "end": 379,
+      "label": "MODAL",
+      "text": "遵医嘱"
+    }
+  ],
+  "plain_engine": "中文 BERT-CRF"
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "2331-1",
+    "file": "2331-1.jpeg",
+    "drug": "前列通片",
+    "pid": 2331,
+    "page": "https://www.jianke.com/product/2331.html",
+    "url": "https://img.tianditao.com/mall/product/202312/cf0ccb0f3b64465c9a073b4fdbcf7ac4.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "2d8b135ffcfdb293b075af04c0565e1377ca38687db7167784102397c8bfef79",
+    "entities": []
+  },
+  {
+    "id": "75355-7",
+    "file": "75355-7.jpeg",
+    "drug": "葡萄糖酸锌口服溶液",
+    "pid": 75355,
+    "page": "https://www.jianke.com/product/75355.html",
+    "url": "https://image.jianke.com/upload/prodimage/201610/20161025153130445.jpg",
+    "sha256": "981b926ffadc64a33b0f7ed6e9cf4447d4fdd2f065a7ce377829b2a01540c9ac",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "20毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "DOSE",
+        "text": "10~15毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "15~20毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "20~25毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "25~30毫升"
+      }
+    ]
+  },
+  {
+    "id": "3223-1",
+    "file": "3223-1.jpeg",
+    "drug": "维胺酯胶囊",
+    "pid": 3223,
+    "page": "https://www.jianke.com/product/3223.html",
+    "url": "https://img.tianditao.com/mall/product/202406/25bf68e505aa40c0a636b26215b90c87.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "9ea10ee03a9542ad87bd69d82da73b9229b3e818c3764b1a74e3ac4e8c04b58b",
+    "entities": []
+  },
+  {
+    "id": "1765-2",
+    "file": "1765-2.jpeg",
+    "drug": "多维元素片(29)",
+    "pid": 1765,
+    "page": "https://www.jianke.com/product/1765.html",
+    "url": "https://image.jianke.com/mall/product/202412/0a04f341e96442da9c24e18a952d739f.jpg",
+    "sha256": "3cc88b23ab6b0a672293707a2c2d63fb39d3a95854d20c43c2387bf0c1593957",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1片"
+      }
+    ]
+  },
+  {
+    "id": "50509-3",
+    "file": "50509-3.jpeg",
+    "drug": "还少胶囊",
+    "pid": 50509,
+    "page": "https://www.jianke.com/product/50509.html",
+    "url": "https://image.jianke.com/mall/product/202603/2f403fafbcd44d12b8f84aeac5536a48.jpg",
+    "sha256": "b2630b399c24f5f187eb47689cce3e0a0a0a20962afaf7b05771d3f95c3f2a7f",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      }
+    ]
+  },
+  {
+    "id": "6904-1",
+    "file": "6904-1.jpeg",
+    "drug": "阿德福韦酯片",
+    "pid": 6904,
+    "page": "https://www.jianke.com/product/6904.html",
+    "url": "https://img.tianditao.com/mall/product/202006/b3cb7938da17439bbdd57b8551b26e9a.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "1341177853bf50ccdc6e3a18c52d064327481ece989615070ae524f9a3056e03",
+    "entities": []
+  },
+  {
+    "id": "196-5",
+    "file": "196-5.jpeg",
+    "drug": "多维元素片(21)",
+    "pid": 196,
+    "page": "https://www.jianke.com/product/196.html",
+    "url": "https://image.jianke.com/mall/product/202403/77351b38b35c494a963a071be5d314fd.jpg",
+    "sha256": "36342c0609d76bc48f2534e15a60ea812c028853218a2bf251018e1bafad1abd",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2片"
+      },
+      {
+        "label": "DOSE",
+        "text": "1片"
+      }
+    ]
+  },
+  {
+    "id": "623-0",
+    "file": "623-0.jpeg",
+    "drug": "葡萄糖酸氯己定软膏",
+    "pid": 623,
+    "page": "https://www.jianke.com/product/623.html",
+    "url": "https://image.jianke.com/mall/product/202107/c8b4a6600cc24b05be1a5c25e3a5779d.jpg",
+    "sha256": "2184201bc1175a143556bc943f89fa93b1b5cec8b4b9cef402b8c9ded7a74910",
+    "entities": []
+  },
+  {
+    "id": "166527-5",
+    "file": "166527-5.jpeg",
+    "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+    "pid": 166527,
+    "page": "https://www.jianke.com/product/166527.html",
+    "url": "https://image.jianke.com/mall/product/202601/546668e2110a4b3cb345bd3ca15133bf.jpg",
+    "sha256": "655e631aa971b30652ae89a9a859289300132060040677f7ff3a4c8924dfee6b",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日1~2次"
+      },
+      {
+        "label": "DOSE",
+        "text": "1片"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日1~2次"
+      }
+    ]
+  },
+  {
+    "id": "11267-2",
+    "file": "11267-2.jpeg",
+    "drug": "脑立清丸",
+    "pid": 11267,
+    "page": "https://www.jianke.com/product/11267.html",
+    "url": "https://image.jianke.com/upload/prodimage/201606/20166716349359.jpg",
+    "sha256": "bef3f7554b9b31bc3eda12e8a4c12655f134310b183d6159189684d191add76c",
+    "entities": []
+  },
+  {
+    "id": "183108-1",
+    "file": "183108-1.jpeg",
+    "drug": "贞芪扶正胶囊",
+    "pid": 183108,
+    "page": "https://www.jianke.com/product/183108.html",
+    "url": "https://img.tianditao.com/mall/watermark/202311/dcc173f0080c4e5caf28dd52a81433d8.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "7021665701d7628b53d904260daadb701b13b169894da7100be4ebf92b5bd296",
+    "entities": []
+  },
+  {
+    "id": "53745-1",
+    "file": "53745-1.jpeg",
+    "drug": "转移因子口服溶液",
+    "pid": 53745,
+    "page": "https://www.jianke.com/product/53745.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/201621415832228.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "1d84776ff2c3c0f4ad25c9e9cf775bd79886895c7528df9180be6c0c1e1cc231",
+    "entities": []
+  },
+  {
+    "id": "903833-1",
+    "file": "903833-1.png",
+    "drug": "阿司匹林肠溶片",
+    "pid": 903833,
+    "page": "https://www.jianke.com/product/903833.html",
+    "url": "https://img.tianditao.com/mall/product/202512/6932f82f4dce42dda763b170844484c0.png?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "bdfab8e812f500af51f7bee0d5fad1cfd21049030769e250908828d126e7a7ed",
+    "entities": []
+  },
+  {
+    "id": "18378-1",
+    "file": "18378-1.jpeg",
+    "drug": "枸橼酸莫沙必利片",
+    "pid": 18378,
+    "page": "https://www.jianke.com/product/18378.html",
+    "url": "https://img.tianditao.com/upload/prodimage/201601/2016129163219587.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "f0fd2f84effa92563c16d4bd7a0f5f445cb5e6dbc649010291884693739a64d5",
+    "entities": []
+  },
+  {
+    "id": "4478-5",
+    "file": "4478-5.jpeg",
+    "drug": "香砂六君丸",
+    "pid": 4478,
+    "page": "https://www.jianke.com/product/4478.html",
+    "url": "https://image.jianke.com/mall/product/202408/322c1f4ba57647828d7442318152687d.jpg",
+    "sha256": "6879074a9670b0f4e0a7a5615b9f0e93f2661445b15b7ba7a2772ae84eb979af",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "12丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "73440-1",
+    "file": "73440-1.jpeg",
+    "drug": "恩替卡韦分散片",
+    "pid": 73440,
+    "page": "https://www.jianke.com/product/73440.html",
+    "url": "https://img.tianditao.com/mall/watermark/202309/9962952bdb474bbaa80fc8a2c31f729f.jpg?x-oss-process=image/watermark,image_cHJlc2NyaXB0aW9uX3dhdGVybWFyay5wbmc,g_center",
+    "sha256": "a45d33d753d67dd332cf712ca15bcb94ac788b5f79c2965199e03f12c44a6278",
+    "entities": []
+  }
+]

@@ -1,0 +1,53 @@
+药明白｜中文药品实体识别跨数据集实验
+
+本次比较同一 BERT-CRF 检查点在小样本领域微调前后的结果。新权重在两个来源的说明书短句上识别出更多正确实体。换到糖尿病指南的剂量抽取，严格 F1 下降。保留旧模型作为原任务基线，另存新模型作为说明书实验版本。
+
+一、数据和评测范围
+
+· 万创杯中药说明书：从固定版本的 cn_ner 镜像下载 1,255 份记录。发布版标注包含人群、药品、药物成分、剂型等类别。只有“人群”在本实验中直接对照 POP。剂型没有转为 DOSE。
+· 瑞金医院 MMC 糖尿病文本：同一镜像的另一套来源，3,498 条中文记录，含 301 个 Amount 起始标签。移除 1 条与先前数据归一化相同的文本，再按完全相同原文去重 243 条，保留 3,254 段、301 个剂量实体。仅对照 Amount→DOSE。Frequency 也可能指症状频率，Method 也包含餐前餐后，本次没有将它们与给药频次、途径混算。MMC 全程只作外部测试。
+· 台湾食药署全部药品许可证：本地快照 72,134 条许可记录。从有用法用量文字且未填写注销日期的记录中，固定种子抽取 46 条原始繁体短句，每条来自不同许可证及不同的原始主成分字段。按有无数字或指定中文数词分层抽取 32 和 14 条。短句限制为 10–70 字。来源本身不提供七类字符跨度，由助手在运行该集预测前逐条指定参考答案，共 99 个实体。该集全程只作外部测试。成分字符串去重不等于已经消除所有同义药物。
+
+二、优化方法
+
+· 基线为第二轮 BERT-CRF（models/yaomingbai-ner-v2-silver-dev-b8/best）。按项目既有药名族归一化规则处理万创杯药名。排除无法可靠解析的药名，沿用旧训练药名族中的部分片段补标，留出的开发和测试药名族均未出现在旧数据药名族清单中。
+· 从万创杯用法用量、注意事项、规格等章节取短句。保留原文，按原项目规范预先指定七类参考跨度。其中 71 条用于微调，跨 50 个药名族；17 条用于选择训练轮次，跨 8 个药名族；44 条留作七类任务测试，跨 19 个药名族，含 68 个参考实体。三者药名族互斥，归一化后剔除与旧数据完全相同的短句。另用 30 个留出药名族的 32 份完整说明书评估原数据自带的人群标注，共 50 个人群实体。这两项来自同一来源，有重叠药品，不宜合并为独立样本。
+· 每轮混合 512 条固定抽取的旧银标训练样本与 71 条新样本，新样本各重复三次，共 725 条训练记录。继续更新 BERT、分类层和 CRF；学习率分别为 8e-6、4e-5、1e-4，AdamW，批量 8，训练种子 42。共训练 5 轮、455 次更新。按 17 条新验证样本的严格实体微 F1 选第 4 轮（85.11%）。训练程序以 validation-only 模式运行。
+
+三、主结果
+
+严格微平均 F1 同时要求字符起点、终点和类型一致。每行只统计所列类别。原七类银标是规则生成的参考答案。万创杯短句和食药署繁体短句的七类参考答案由助手复核，尚无第二位独立标注者。MMC 和万创杯全文人群沿用发布版标签。
+
+数据与任务                             数量        原 BERT-CRF    微调 BERT-CRF
+万创杯留出短句／七类                    44 段          78.63%          85.71%
+食药署繁体用法用量／七类                46 段          46.90%          54.55%
+万创杯留出完整说明书／仅人群            32 份          60.78%          59.41%
+MMC 糖尿病文本／仅剂量               3,254 段          17.51%          15.26%
+原 MNBVC 测试集／七类银标             3,600 段          99.19%          98.71%
+
+· 万创杯 44 段的整段完全正确数由 25 增至 31。严格匹配的途径由 7/14 增至 11/14，频次由 15/18 增至 17/18。对比旧语料及本轮训练、验证短句，以归一化字符三元组 Jaccard 相似度 0.8 为阈值，额外剔除 3 条近似片段；剩余 41 条严格 F1 为 78.57% → 85.95%。药名族规则和字符相似度仍可能漏掉别名、改写及共同模板。
+· 食药署新来源的 99 个实体中，精确匹配从 34 个增至 42 个，整段完全正确从 12/46 增至 13/46。另单独测试了逐字繁转简再按原文偏移返回实体：原 BERT-CRF 为 43.66%，微调模型为 48.65%，均低于各自直接读取繁体原文的分数。因此该选项默认关闭。
+· 在 5,000 次配对分组重采样中，万创杯七类测试的微 F1 差值 95% 百分位区间为 +2.49 至 +13.44 个百分点（按药名族抽样）。食药署为 +2.45 至 +13.78（按抽样许可证）。这些区间反映固定标注、小样本和固定模型下的波动，不含人工标注分歧、阶段选择或随机训练种子的影响。
+· MMC 有剂量实体的段落仅 139 条。微调模型在 301 个参考实体中精确匹配 29 个，基线为 33 个。原标签常把“/d”计入剂量边界；在一些样本上模型只抽到数值和 mg。万创杯全文的人群标签既有简短的“过敏者”，也有人群词出现在储存提示里，和本项目“实际用药对象”的口径有差别。
+· 原 MNBVC 测试集整段正确率从 95.44% 降到 92.28%。完整 3,600 条退化回归已保存。原先选定的 BERT-Softmax 另作未微调对照：万创杯七类 78.63%、全文人群 60.78%、MMC 剂量 12.43%。
+
+四、后续实验应验证什么
+
+优先补充独立训练来源中按日或按体重计量的剂量标注；统一指南中剂量与频次交界的处理。另请独立人员盲标一批新说明书，尤其是人群嵌套、禁忌表达和破损原文，记录分歧。已看过结果的本轮测试集可作回归集；后续宣称泛化提升需要另外留出新来源或新指南。
+
+五、文件与复现
+
+原始快照：data/raw/transfer_cn/。版本与文件 SHA256 在 scripts/fetch_cn_transfer.py。
+七类数据、原文字符位置和源记录索引：data/processed/cn_transfer/。助手机读前给出的跨度记录位于 data/curation/cn_transfer_annotations.txt 和 tfda_transfer_annotations.txt。
+权重：models/yaomingbai-crf-wanchuang-pilot/best/。同级的 run_config.json、history.json、validation_selection.json 包含实际训练配置和选择记录。
+逐条预测、每类指标：本报告目录的 baseline/、adapted/、softmax_control/、tfda_metrics.json 和 adapted_original_silver/。paired_group_intervals.json 保存重采样设置与结果。
+从项目根目录，以项目虚拟环境运行 scripts/fetch_cn_transfer.py、scripts/prepare_cn_transfer.py、scripts/label_cn_transfer.py，再运行 scripts/fetch_cn_transfer.py --sample-tfda 即可恢复冻结样本。繁体实验使用可选依赖 opencc-python-reimplemented==0.1.7。
+新增训练复现命令（请指定新的输出目录）：
+python -m yaomingbai.train --resume-model models/yaomingbai-ner-v2-silver-dev-b8/best --decoder crf --data-dir data/processed/cn_transfer --output-dir models/cn-transfer-reproduction --validation-only --epochs 5 --patience 2 --batch-size 8 --eval-batch-size 8 --lr 0.000008 --head-lr 0.00004 --crf-lr 0.0001 --device cuda --save-training-state none
+外部评测命令：python scripts/evaluate_cn_transfer.py --model models/yaomingbai-crf-wanchuang-pilot/best --output reports/cn_transfer/reproduction
+繁体交叉对照：python scripts/check_tfda_transfer.py
+
+数据出处
+万创杯、MMC 固定镜像及标签说明：https://huggingface.co/datasets/ttxy/cn_ner/tree/6923878eceadfb3f8756e5a0592bfc3449fe9486
+瑞金医院 MMC 任务与原类别说明：https://github.com/beader/ruijin_round1
+台湾食药署全部药品许可证（政府开放资料平台，数据集 9122）：https://data.gov.tw/dataset/9122

@@ -1,0 +1,540 @@
+{
+  "model_name": "药明白：中文药品说明书七类实体识别 v1",
+  "generated_at_utc": "2026-10-19T13:19:41.822055+00:00",
+  "task": "character_aligned_7class_ner",
+  "entity_types": [
+    "DOSE",
+    "FREQ",
+    "ROUTE",
+    "DURATION",
+    "POP",
+    "COND",
+    "MODAL"
+  ],
+  "supervision": "silver_regex_v1",
+  "interpretation_limit": "主测试集是规则银标，分数衡量对留出银标的恢复，不是人工金标准确率或临床事实正确率。",
+  "checkpoint": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best",
+  "checkpoint_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+  "architecture": "BertCharNER",
+  "decoder": "crf",
+  "data_source": "liwu/MNBVC medical/20250624",
+  "data_source_sha256": "b4928f883728ad9981dcfc371f4c332f63d22d7b45fc8f13eed2a8c012d81b2b",
+  "source_statistics": {
+    "raw_records_scanned": 114367,
+    "eligible_name_families": 12175,
+    "selected_documents": 12000
+  },
+  "prepared_splits": {
+    "train": {
+      "samples": 16800,
+      "documents": 7104,
+      "groups": 6819,
+      "entities": {
+        "POP": 19419,
+        "MODAL": 21314,
+        "ROUTE": 5075,
+        "DOSE": 6424,
+        "FREQ": 5923,
+        "COND": 3459,
+        "DURATION": 1664
+      },
+      "fields": {
+        "warnings": 5330,
+        "contraindications": 1921,
+        "dosage": 6139,
+        "specification": 836,
+        "pregnancy": 959,
+        "storage": 304,
+        "elderly": 505,
+        "children": 776,
+        "validity": 30
+      },
+      "negative_samples": 1680
+    },
+    "validation": {
+      "samples": 3600,
+      "documents": 1461,
+      "groups": 1430,
+      "entities": {
+        "POP": 4079,
+        "MODAL": 4340,
+        "COND": 672,
+        "ROUTE": 1178,
+        "DOSE": 1321,
+        "FREQ": 1294,
+        "DURATION": 382
+      },
+      "fields": {
+        "warnings": 1105,
+        "specification": 158,
+        "children": 152,
+        "contraindications": 469,
+        "dosage": 1376,
+        "pregnancy": 197,
+        "elderly": 99,
+        "storage": 42,
+        "validity": 2
+      },
+      "negative_samples": 360
+    },
+    "test": {
+      "samples": 3600,
+      "documents": 1513,
+      "groups": 1487,
+      "entities": {
+        "POP": 4160,
+        "MODAL": 4469,
+        "FREQ": 1179,
+        "DOSE": 1255,
+        "ROUTE": 1064,
+        "COND": 642,
+        "DURATION": 337
+      },
+      "fields": {
+        "warnings": 1116,
+        "dosage": 1355,
+        "children": 163,
+        "contraindications": 466,
+        "specification": 170,
+        "pregnancy": 190,
+        "elderly": 90,
+        "storage": 47,
+        "validity": 3
+      },
+      "negative_samples": 360
+    }
+  },
+  "actual_sample_counts": {
+    "train": 16800,
+    "validation": 3600,
+    "test": 3600
+  },
+  "data_verification": {
+    "train": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\train.jsonl",
+      "sha256": "fc604abf2d7d12452fb3ed469219a2c243927707a8d3f60de2b00ab136fb95c3",
+      "prepared_samples": 16800,
+      "used_samples": 16800,
+      "full_prepared_split_used": true
+    },
+    "validation": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\validation.jsonl",
+      "sha256": "3a828bc8206cb5a54a2e929fbbd8fd192d111d40dd501c30278ba09ac90caf65",
+      "prepared_samples": 3600,
+      "used_samples": 3600,
+      "full_prepared_split_used": true
+    },
+    "test": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\test.jsonl",
+      "sha256": "aaead7df81402282cb66f9c581093f3ffb3fbd98ae35e7ebd4580a56346063bc",
+      "prepared_samples": 3600,
+      "used_samples": 3600,
+      "full_prepared_split_used": true
+    }
+  },
+  "label_quality_counts": {
+    "train": {
+      "silver_regex_v1": 16800
+    },
+    "validation": {
+      "silver_regex_v1": 3600
+    },
+    "test": {
+      "silver_regex_v1": 3600
+    }
+  },
+  "hardware": {
+    "device": "cuda",
+    "cuda_device": "NVIDIA GeForce RTX 4070 SUPER",
+    "cuda_memory_bytes": 12878086144,
+    "amp_dtype": "torch.bfloat16",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.1",
+    "cuda_runtime": "12.8"
+  },
+  "training_arguments": {
+    "data_dir": "data\\processed\\v1",
+    "base_model": "models\\base\\bert-base-chinese",
+    "output_dir": "models\\yaomingbai-ner-v1",
+    "decoder": "crf",
+    "epochs": 5,
+    "batch_size": 32,
+    "eval_batch_size": 32,
+    "max_length": 256,
+    "lr": 3e-05,
+    "head_lr": 0.0001,
+    "crf_lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "dropout": 0.1,
+    "seed": 42,
+    "patience": 2,
+    "min_delta": 0.0,
+    "grad_clip": 1.0,
+    "device": "cuda",
+    "cpu_threads": 8,
+    "num_workers": 0,
+    "log_every": 100,
+    "max_train_samples": null,
+    "max_validation_samples": null,
+    "max_test_samples": null,
+    "resume_model": null,
+    "resume_training_state": null,
+    "save_training_state": "best",
+    "save_last": false
+  },
+  "trainable_parameters": 101688846,
+  "epochs_completed": 5,
+  "completed_epoch_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "best_epoch": 5,
+  "selection_rule": "Best validation strict micro entity F1; test evaluated once after selection",
+  "training_seconds_this_invocation": 800.4446991999976,
+  "sum_epoch_seconds": 793.834183899995,
+  "global_steps_completed": 2625,
+  "optimizer_updates_completed": 2625,
+  "peak_cuda_memory_bytes": 4115079168,
+  "best_validation": {
+    "precision": 0.9845718118804502,
+    "recall": 0.9957786823458465,
+    "f1": 0.9901435370835363,
+    "support": 13266,
+    "predicted": 13417,
+    "tp": 13210,
+    "fp": 207,
+    "fn": 56,
+    "macro_f1": 0.9810287216246041,
+    "token_accuracy": 0.996001026052526,
+    "sentence_exact_match": 0.9455555555555556,
+    "sentence_count": 3600,
+    "character_count": 304078,
+    "per_type": {
+      "COND": {
+        "precision": 0.950509461426492,
+        "recall": 0.9717261904761905,
+        "f1": 0.961000735835173,
+        "support": 672,
+        "predicted": 687,
+        "tp": 653,
+        "fp": 34,
+        "fn": 19
+      },
+      "DOSE": {
+        "precision": 0.9705232129697863,
+        "recall": 0.9969719909159728,
+        "f1": 0.9835698282300225,
+        "support": 1321,
+        "predicted": 1357,
+        "tp": 1317,
+        "fp": 40,
+        "fn": 4
+      },
+      "DURATION": {
+        "precision": 0.940149625935162,
+        "recall": 0.9869109947643979,
+        "f1": 0.962962962962963,
+        "support": 382,
+        "predicted": 401,
+        "tp": 377,
+        "fp": 24,
+        "fn": 5
+      },
+      "FREQ": {
+        "precision": 0.9953810623556582,
+        "recall": 0.999227202472952,
+        "f1": 0.9973004242190513,
+        "support": 1294,
+        "predicted": 1299,
+        "tp": 1293,
+        "fp": 6,
+        "fn": 1
+      },
+      "MODAL": {
+        "precision": 0.9963260619977038,
+        "recall": 0.9997695852534563,
+        "f1": 0.9980448533640023,
+        "support": 4340,
+        "predicted": 4355,
+        "tp": 4339,
+        "fp": 16,
+        "fn": 1
+      },
+      "POP": {
+        "precision": 0.992442710872745,
+        "recall": 0.9980387349840647,
+        "f1": 0.9952328566189953,
+        "support": 4079,
+        "predicted": 4102,
+        "tp": 4071,
+        "fp": 31,
+        "fn": 8
+      },
+      "ROUTE": {
+        "precision": 0.9539473684210527,
+        "recall": 0.9847198641765704,
+        "f1": 0.9690893901420217,
+        "support": 1178,
+        "predicted": 1216,
+        "tp": 1160,
+        "fp": 56,
+        "fn": 18
+      }
+    },
+    "loss": 0.45547740936279296
+  },
+  "silver_test": {
+    "precision": 0.9866172690155753,
+    "recall": 0.9956508469403327,
+    "f1": 0.9911134740999545,
+    "support": 13106,
+    "predicted": 13226,
+    "tp": 13049,
+    "fp": 177,
+    "fn": 57,
+    "macro_f1": 0.9813447699557182,
+    "token_accuracy": 0.9961509607391237,
+    "sentence_exact_match": 0.9513888888888888,
+    "sentence_count": 3600,
+    "character_count": 295918,
+    "per_type": {
+      "COND": {
+        "precision": 0.9585889570552147,
+        "recall": 0.9735202492211839,
+        "f1": 0.9659969088098918,
+        "support": 642,
+        "predicted": 652,
+        "tp": 625,
+        "fp": 27,
+        "fn": 17
+      },
+      "DOSE": {
+        "precision": 0.9622205088666153,
+        "recall": 0.9944223107569721,
+        "f1": 0.9780564263322884,
+        "support": 1255,
+        "predicted": 1297,
+        "tp": 1248,
+        "fp": 49,
+        "fn": 7
+      },
+      "DURATION": {
+        "precision": 0.9401709401709402,
+        "recall": 0.9792284866468842,
+        "f1": 0.9593023255813953,
+        "support": 337,
+        "predicted": 351,
+        "tp": 330,
+        "fp": 21,
+        "fn": 7
+      },
+      "FREQ": {
+        "precision": 0.9924242424242424,
+        "recall": 1.0,
+        "f1": 0.9961977186311787,
+        "support": 1179,
+        "predicted": 1188,
+        "tp": 1179,
+        "fp": 9,
+        "fn": 0
+      },
+      "MODAL": {
+        "precision": 0.9979892761394102,
+        "recall": 0.9995524725889461,
+        "f1": 0.9987702627166016,
+        "support": 4469,
+        "predicted": 4476,
+        "tp": 4467,
+        "fp": 9,
+        "fn": 2
+      },
+      "POP": {
+        "precision": 0.9947267497603068,
+        "recall": 0.9975961538461539,
+        "f1": 0.9961593855016803,
+        "support": 4160,
+        "predicted": 4172,
+        "tp": 4150,
+        "fp": 22,
+        "fn": 10
+      },
+      "ROUTE": {
+        "precision": 0.963302752293578,
+        "recall": 0.9868421052631579,
+        "f1": 0.9749303621169917,
+        "support": 1064,
+        "predicted": 1090,
+        "tp": 1050,
+        "fp": 40,
+        "fn": 14
+      }
+    },
+    "loss": 0.4104273298051622
+  },
+  "test_evaluation_count": 1,
+  "independent_synthetic_challenge": {
+    "precision": 0.9428571428571428,
+    "recall": 0.9565217391304348,
+    "f1": 0.9496402877697843,
+    "support": 69,
+    "predicted": 70,
+    "tp": 66,
+    "fp": 4,
+    "fn": 3,
+    "macro_f1": 0.9413919413919414,
+    "token_accuracy": 0.9810725552050473,
+    "sentence_exact_match": 0.9,
+    "sentence_count": 40,
+    "character_count": 634,
+    "per_type": {
+      "COND": {
+        "precision": 0.7142857142857143,
+        "recall": 0.7142857142857143,
+        "f1": 0.7142857142857143,
+        "support": 7,
+        "predicted": 7,
+        "tp": 5,
+        "fp": 2,
+        "fn": 2
+      },
+      "DOSE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9,
+        "predicted": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "DURATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4,
+        "predicted": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "FREQ": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.923076923076923,
+        "support": 6,
+        "predicted": 7,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0
+      },
+      "MODAL": {
+        "precision": 0.9523809523809523,
+        "recall": 0.9523809523809523,
+        "f1": 0.9523809523809523,
+        "support": 21,
+        "predicted": 21,
+        "tp": 20,
+        "fp": 1,
+        "fn": 1
+      },
+      "POP": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16,
+        "predicted": 16,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "ROUTE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6,
+        "predicted": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "label_quality": "assistant_authored_not_human_gold",
+    "source_dataset": "assistant_authored_synthetic_challenge_v1",
+    "evaluation_kind": "independent_assistant_authored_synthetic_diagnostic",
+    "limitation": "Assistant-authored synthetic diagnostic set, not human gold, not clinical evaluation. It must not be used for training, tuning or checkpoint selection. Small designed examples do not estimate real-world drug-label performance.",
+    "checkpoint_selection": "Exactly one previously selected checkpoint supplied by caller; no selection performed here",
+    "model_path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best",
+    "model_sha256": "85543ec67ad4c28f8325f89fa84b5a89a2f585c2038b70073901cd41f29be961",
+    "ner_config_sha256": "4be1e3b557fdddf9231e56a564d58daaa5fc2e9aa3f09475cc8072d1b51f052e",
+    "decoder": "crf",
+    "tokenizer_path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best",
+    "input_path": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\evaluation\\challenge_v1.jsonl",
+    "input_sha256": "54bc2b19d99a5bd1c20cdca1cec84ab1a7e99b70956ce8d57f132ca782d3939a",
+    "evaluated_at_utc": "2026-10-19T13:18:35.961440+00:00",
+    "device": "cuda",
+    "batch_size": 16,
+    "max_length": 256,
+    "truncated_examples": 0,
+    "entity_exact_match_count": 36,
+    "tag_exact_match_count": 36,
+    "all_negative_examples": 12,
+    "all_negative_examples_with_false_positive": 2,
+    "reference_entity_distribution": {
+      "POP": 16,
+      "ROUTE": 6,
+      "DOSE": 9,
+      "FREQ": 6,
+      "DURATION": 4,
+      "MODAL": 21,
+      "COND": 7
+    }
+  },
+  "audit": {
+    "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\reports\\v1\\data_audit_results.json",
+    "exists": true,
+    "matches_current_dataset_hashes": true,
+    "reported_status": "PASS_STRUCTURE_WITH_SILVER_LABEL_LIMITATIONS",
+    "reported_errors": []
+  },
+  "leakage_checks_reported_by_preparation": {
+    "shared_group_ids": 0,
+    "cross_split_exact_or_normalized_texts": 0,
+    "near_duplicate_filter": "64-bit character-trigram SimHash; distance <=3 filtered from later splits"
+  },
+  "leakage_checks_reported_by_training": {
+    "cross_split_shared_group_ids": 0,
+    "cross_split_identical_texts": 0
+  },
+  "input_evidence": {
+    "evaluation": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\evaluation.json",
+      "sha256": "95f02f3414124a4aa0aeea4d228e8394a79883be77b87231fadd85e60c882794"
+    },
+    "history": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\history.json",
+      "sha256": "8910add3f55b662258571d7e738a3ad2d8e0c8bf43f1d49eb6cd8b819ed32eb5"
+    },
+    "run_config": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\run_config.json",
+      "sha256": "caa720cf883a9f42461e6401f75b77bdec7fb4df858f43c70176214a6462cd20"
+    },
+    "manifest": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v1\\manifest.json",
+      "sha256": "a09716799599400bf42f992a37fb451922fe60f0ece06cca16cec5e08761d4c8"
+    },
+    "challenge_metrics": {
+      "path": "D:\\My Documents\\ChatGPT\\NLP大作业\\reports\\challenge_v1\\metrics.json",
+      "sha256": "5438962492c8bba25a86b16b29369610d0aa4b81d4ad3458e83f6cdf023c2314"
+    }
+  },
+  "commands": {
+    "inference": "& 'D:\\My Documents\\ChatGPT\\NLP大作业\\.venv\\Scripts\\python.exe' -m yaomingbai.predict --model 'D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best' --text '口服，每次2片，每日2次。' --device cpu",
+    "continued_finetuning_example": "& 'D:\\My Documents\\ChatGPT\\NLP大作业\\.venv\\Scripts\\python.exe' -m yaomingbai.train --resume-model 'D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v1\\best' --data-dir 'D:\\My Documents\\ChatGPT\\NLP大作业\\data\\processed\\v2' --output-dir 'D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-ner-v2' --decoder crf --epochs 3 --lr 1e-5 --head-lr 3e-5 --crf-lr 1e-4 --device cuda"
+  }
+}

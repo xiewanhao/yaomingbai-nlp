@@ -1,0 +1,29 @@
+{
+  "id": "cc0825c5-e5c3-4a59-aa26-d818384439ed",
+  "object": "chat.completion",
+  "created": 1796232717,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\"entities\": [{\"label\": \"DURATION\", \"text\": \"3天\", \"evidence\": \"用药3天症状无缓解\"}]}\n```"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 36,
+    "total_tokens": 774,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "fa363d2f703a5af55cca56408c3444feae5b438b1e46027a639201f3da1f9553"
+}

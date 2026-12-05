@@ -1,0 +1,112 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v7\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v8_holdout",
+  "photo_refinement": true,
+  "device": "cpu",
+  "photos": 93,
+  "regions": 172,
+  "strict": {
+    "tp": 154,
+    "fp": 13,
+    "fn": 31,
+    "support": 185,
+    "predicted": 167,
+    "precision": 0.9221556886227545,
+    "recall": 0.8324324324324325,
+    "f1": 0.875
+  },
+  "normalized_content": {
+    "tp": 154,
+    "fp": 13,
+    "fn": 31,
+    "support": 185,
+    "predicted": 167,
+    "precision": 0.9221556886227545,
+    "recall": 0.8324324324324325,
+    "f1": 0.875
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 38,
+      "fp": 2,
+      "fn": 5,
+      "support": 43,
+      "predicted": 40,
+      "precision": 0.95,
+      "recall": 0.8837209302325582,
+      "f1": 0.9156626506024096
+    },
+    "FREQ": {
+      "tp": 31,
+      "fp": 6,
+      "fn": 8,
+      "support": 39,
+      "predicted": 37,
+      "precision": 0.8378378378378378,
+      "recall": 0.7948717948717948,
+      "f1": 0.8157894736842105
+    },
+    "ROUTE": {
+      "tp": 28,
+      "fp": 2,
+      "fn": 2,
+      "support": 30,
+      "predicted": 30,
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1": 0.9333333333333333
+    },
+    "DURATION": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "support": 4,
+      "predicted": 1,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    },
+    "POP": {
+      "tp": 33,
+      "fp": 1,
+      "fn": 6,
+      "support": 39,
+      "predicted": 34,
+      "precision": 0.9705882352941176,
+      "recall": 0.8461538461538461,
+      "f1": 0.9041095890410958
+    },
+    "COND": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "support": 6,
+      "predicted": 3,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    "MODAL": {
+      "tp": 20,
+      "fp": 2,
+      "fn": 4,
+      "support": 24,
+      "predicted": 22,
+      "precision": 0.9090909090909091,
+      "recall": 0.8333333333333334,
+      "f1": 0.8695652173913043
+    }
+  },
+  "drug_count": 38,
+  "sha256": {
+    "weights": "f729aba17f686334fcd08764c4bbff8b3037351fe46cc6c31b943c00de979c73",
+    "gold": "40c6f738b6965fc5cf15212c88460d8a0d9bbbb313fd08a13645159eb4267a07",
+    "ocr": "d0521d968d718185068aa9d1d1147c1bf0f8e85142a2d2f4c792f5c255af04ba",
+    "decoder": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "examples": "3a44683640e52f0a1235ffe11683f5e33eb7eecdc29a1aa10be116eb45014101",
+    "example_decoder": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "clauses": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "layout": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1"
+  }
+}

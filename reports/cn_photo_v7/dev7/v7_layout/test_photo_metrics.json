@@ -1,0 +1,112 @@
+{
+  "model": "models\\yaomingbai-cn-photo-v7\\best",
+  "split": "test",
+  "corpus": "data\\processed\\cn_photo_v7_holdout",
+  "photo_refinement": true,
+  "device": "cpu",
+  "photos": 83,
+  "regions": 152,
+  "strict": {
+    "tp": 155,
+    "fp": 1,
+    "fn": 1,
+    "support": 156,
+    "predicted": 156,
+    "precision": 0.9935897435897436,
+    "recall": 0.9935897435897436,
+    "f1": 0.9935897435897436
+  },
+  "normalized_content": {
+    "tp": 155,
+    "fp": 1,
+    "fn": 1,
+    "support": 156,
+    "predicted": 156,
+    "precision": 0.9935897435897436,
+    "recall": 0.9935897435897436,
+    "f1": 0.9935897435897436
+  },
+  "per_label": {
+    "DOSE": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "support": 24,
+      "predicted": 24,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "FREQ": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "support": 30,
+      "predicted": 30,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ROUTE": {
+      "tp": 29,
+      "fp": 0,
+      "fn": 0,
+      "support": 29,
+      "predicted": 29,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DURATION": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "support": 8,
+      "predicted": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "POP": {
+      "tp": 25,
+      "fp": 0,
+      "fn": 1,
+      "support": 26,
+      "predicted": 25,
+      "precision": 1.0,
+      "recall": 0.9615384615384616,
+      "f1": 0.9803921568627451
+    },
+    "COND": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "support": 7,
+      "predicted": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "MODAL": {
+      "tp": 32,
+      "fp": 1,
+      "fn": 0,
+      "support": 32,
+      "predicted": 33,
+      "precision": 0.9696969696969697,
+      "recall": 1.0,
+      "f1": 0.9846153846153847
+    }
+  },
+  "drug_count": 39,
+  "sha256": {
+    "weights": "f729aba17f686334fcd08764c4bbff8b3037351fe46cc6c31b943c00de979c73",
+    "gold": "2c2367713a9003e6fad67a9ba080aa4ee36e7434c589de6ccc928520dc054613",
+    "ocr": "bb4cd3125e7c635e47cd2ada98253667c4b93b8365217e126bd02295eef9171d",
+    "decoder": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "examples": "3a44683640e52f0a1235ffe11683f5e33eb7eecdc29a1aa10be116eb45014101",
+    "example_decoder": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "clauses": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "layout": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1"
+  }
+}

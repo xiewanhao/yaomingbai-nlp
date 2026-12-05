@@ -1,0 +1,29 @@
+{
+  "id": "79ac3e00-995f-437c-956c-2f9af307ab04",
+  "object": "chat.completion",
+  "created": 1796228472,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"适量\", \"evidence\": \"【用法用量】局部外用。取本品适量涂于患处\"}, {\"label\": \"FREQ\", \"text\": \"每日1次\", \"evidence\": \"【用法用量】局部外用。取本品适量涂于患处，每日1次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 77,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 594
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "5aae0af15b52e1af6e7e74f8ad2e08210c9dce4e9f0e23c17f858fe618116a75"
+}

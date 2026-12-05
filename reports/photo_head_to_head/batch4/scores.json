@@ -1,0 +1,499 @@
+{
+  "totals": {
+    "local": {
+      "tp": 30,
+      "fp": 6,
+      "fn": 2,
+      "exact": 10,
+      "n": 16,
+      "unreadable": 0
+    },
+    "deepseek": {
+      "tp": 26,
+      "fp": 4,
+      "fn": 6,
+      "exact": 12,
+      "n": 16,
+      "unreadable": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "4602-4",
+      "drug": "杏苏止咳糖浆",
+      "gold": [
+        "DOSE 10~15",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DURATION 1"
+        ]
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "521590-3",
+      "drug": "铝碳酸镁咀嚼片",
+      "gold": [
+        "DOSE 1~2",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "FREQ 1~2"
+        ]
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "9398-1",
+      "drug": "清瘟解毒丸",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "1827-3",
+      "drug": "西咪替丁片",
+      "gold": [
+        "DOSE 1",
+        "FREQ 2",
+        "FREQ 24~4"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 10.2"
+        ]
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "FREQ 24~4"
+        ],
+        "extra": [
+          "DOSE 4"
+        ]
+      }
+    },
+    {
+      "id": "12101-5",
+      "drug": "妇科千金片",
+      "gold": [
+        "DOSE 6",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "2072-1",
+      "drug": "绞股蓝总甙片",
+      "gold": [
+        "DOSE 2~3",
+        "DOSE 2~3",
+        "FREQ 3",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DOSE 2~3"
+        ],
+        "extra": [
+          "DOSE 2~0"
+        ]
+      },
+      "deepseek": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 3,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DOSE 2~3",
+          "DOSE 2~3",
+          "FREQ 3"
+        ],
+        "extra": [
+          "DOSE 1~2"
+        ]
+      }
+    },
+    {
+      "id": "68926-3",
+      "drug": "天舒胶囊",
+      "gold": [
+        "DOSE 4",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "2994-5",
+      "drug": "龟鹿补肾丸",
+      "gold": [
+        "DOSE 4.5~9",
+        "DOSE 1~2",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DOSE 1~2"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "id": "1218-6",
+      "drug": "维生素AD软胶囊",
+      "gold": [
+        "DOSE 1",
+        "FREQ 1~2"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": [
+          "DURATION 24"
+        ]
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "347-3",
+      "drug": "复合维生素B片",
+      "gold": [
+        "DOSE 1~3",
+        "DOSE 1~2",
+        "FREQ 3"
+      ],
+      "local": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "914242-2",
+      "drug": "金嗓开音丸",
+      "gold": [
+        "DOSE 60~120",
+        "DOSE 6~12",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DOSE 6~12"
+        ],
+        "extra": [
+          "DOSE 6"
+        ]
+      },
+      "deepseek": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "158557-1",
+      "drug": "健肾生发丸",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "4424-6",
+      "drug": "温胃舒颗粒",
+      "gold": [
+        "DOSE 1~2",
+        "FREQ 2"
+      ],
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "159710-1",
+      "drug": "银耳孢糖胶囊",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "1688-6",
+      "drug": "维生素B6片",
+      "gold": [
+        "DOSE 1~2",
+        "DOSE 0.5~1",
+        "DURATION 3",
+        "DURATION 3"
+      ],
+      "local": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 1,
+        "exact": 0,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [
+          "DURATION 3"
+        ],
+        "extra": [
+          "FREQ 1",
+          "FREQ 1"
+        ]
+      }
+    },
+    {
+      "id": "870138-1",
+      "drug": "小麦纤维素颗粒",
+      "gold": [],
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "n": 1,
+        "unreadable": 0,
+        "missing": [],
+        "extra": []
+      }
+    }
+  ]
+}
