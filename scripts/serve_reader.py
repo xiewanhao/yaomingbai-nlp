@@ -21,6 +21,8 @@ ASSETS = {'/': ('index.html', 'text/html; charset=utf-8'),
 LIMIT = 12 * 1024 * 1024
 PHOTO_VERSION = 11
 PHOTO_MODEL = ROOT / 'models' / f'yaomingbai-cn-photo-v{PHOTO_VERSION}' / 'best'
+ENGLISH_VERSION = 2 if (ROOT / 'models/yaozhidao-english-v2/best/model.safetensors').is_file() else 5
+ENGLISH_MODEL = ROOT / 'models' / f'yaozhidao-english-v{ENGLISH_VERSION}' / 'best'
 lock = Lock()
 
 
@@ -66,7 +68,7 @@ def model_for(lang):
         path = PHOTO_MODEL if lang=='zh-photo' else ROOT/'models/yaomingbai-ner-v2-silver-dev-b8/best'
         return NERPredictor(path)
     from transformers import AutoModelForTokenClassification, AutoTokenizer
-    path = ROOT / 'models/yaozhidao-english-v2/best'
+    path = ENGLISH_MODEL
     return AutoTokenizer.from_pretrained(path, local_files_only=True), AutoModelForTokenClassification.from_pretrained(path, local_files_only=True)
 
 
@@ -125,7 +127,7 @@ def analyze(data):
         from yaomingbai.english_context import enrich
         found = enrich(text, extract(text, *model_for(lang)))
         entities = found['entities'] + found['context']
-        engine = '英文 BERT V2 + 上下文规则'
+        engine = f'英文 BERT V{ENGLISH_VERSION} + 上下文规则'
     return {'text': text, 'entities': sorted(entities, key=lambda item: item['start']),
             'language': lang, 'engine': engine}
 

@@ -2,404 +2,41 @@
   "tag": "project-2026-12-05",
   "archives": [
     {
-      "directory": "models/smoke-v1",
-      "files": 12,
-      "archive": "models-smoke-v1.zip",
-      "sha256": "cbb46c372c2446f27af1481fd8dc600358268082874c280657224844e1781602",
-      "assets": [
-        {
-          "name": "models-smoke-v1.zip",
-          "bytes": 407045857,
-          "sha256": "cbb46c372c2446f27af1481fd8dc600358268082874c280657224844e1781602"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-context-v9",
-      "files": 5,
-      "archive": "models-yaomingbai-cn-photo-context-v9.zip",
-      "sha256": "cb7dd943953c3d0eaf028354ee26deed5f4e1ff76dbb2e798f651180eda43c15",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-context-v9.zip",
-          "bytes": 327995380,
-          "sha256": "cb7dd943953c3d0eaf028354ee26deed5f4e1ff76dbb2e798f651180eda43c15"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v1",
-      "files": 11,
-      "archive": "models-yaomingbai-cn-photo-v1.zip",
-      "sha256": "2f786fdcf60c6018f89ca142a1980dcea7f6a9f9c9505cf359db5db495bd06c1",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v1.zip",
-          "bytes": 407036420,
-          "sha256": "2f786fdcf60c6018f89ca142a1980dcea7f6a9f9c9505cf359db5db495bd06c1"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v10",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v10.zip",
-      "sha256": "916fae3d2d8731e774956920a159dea45528554e0e032697ec38e5caf1fc909d",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v10.zip",
-          "bytes": 407079106,
-          "sha256": "916fae3d2d8731e774956920a159dea45528554e0e032697ec38e5caf1fc909d"
-        }
-      ]
-    },
-    {
       "directory": "models/yaomingbai-cn-photo-v11",
       "files": 12,
       "archive": "models-yaomingbai-cn-photo-v11.zip",
-      "sha256": "82d46a7712e5ab5f1edf2dc477aa3258e9ef51d3d22d116cb81d11d8f26ff5c7",
+      "sha256": "0737358d283c54c9a168e6aff140e6f28199f6d18e9514ff7c004901c8c6822e",
       "assets": [
         {
           "name": "models-yaomingbai-cn-photo-v11.zip",
-          "bytes": 407077784,
-          "sha256": "82d46a7712e5ab5f1edf2dc477aa3258e9ef51d3d22d116cb81d11d8f26ff5c7"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v2",
-      "files": 11,
-      "archive": "models-yaomingbai-cn-photo-v2.zip",
-      "sha256": "7c59be648ef5a536b48dd8700e6fa929ecd5cad99987cf1d3eef3351cfa4ee8d",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v2.zip",
-          "bytes": 407036509,
-          "sha256": "7c59be648ef5a536b48dd8700e6fa929ecd5cad99987cf1d3eef3351cfa4ee8d"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v3",
-      "files": 11,
-      "archive": "models-yaomingbai-cn-photo-v3.zip",
-      "sha256": "0a5128661cb2611896dd09e24b6c092bc7f83ae3ff99e00844ee94af8f4aebb0",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v3.zip",
-          "bytes": 407036534,
-          "sha256": "0a5128661cb2611896dd09e24b6c092bc7f83ae3ff99e00844ee94af8f4aebb0"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v4",
-      "files": 11,
-      "archive": "models-yaomingbai-cn-photo-v4.zip",
-      "sha256": "33f5c0ae6d42145dba49e698a3b6eac24fcf35efe6dd6f89ef21c7a3783d8478",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v4.zip",
-          "bytes": 407037216,
-          "sha256": "33f5c0ae6d42145dba49e698a3b6eac24fcf35efe6dd6f89ef21c7a3783d8478"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v5",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v5.zip",
-      "sha256": "1de3bcd9dfdb44c81bd962ed6aab162fc9fa4e33f90c77b69acf28644694aba4",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v5.zip",
-          "bytes": 407048906,
-          "sha256": "1de3bcd9dfdb44c81bd962ed6aab162fc9fa4e33f90c77b69acf28644694aba4"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v6",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v6.zip",
-      "sha256": "59a77bf5ed97352bf0d7fd7eed6671f643809e263dc04a8c199c98c087cd1321",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v6.zip",
-          "bytes": 407052017,
-          "sha256": "59a77bf5ed97352bf0d7fd7eed6671f643809e263dc04a8c199c98c087cd1321"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v7",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v7.zip",
-      "sha256": "fa846ca8a1a229be8c114e9a028c14eef347bb9f91b809fe91edf3c47f4a8193",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v7.zip",
-          "bytes": 407052091,
-          "sha256": "fa846ca8a1a229be8c114e9a028c14eef347bb9f91b809fe91edf3c47f4a8193"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v8",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v8.zip",
-      "sha256": "cbe97610780197b80eff2bfb1c12ded0bb5f1f6607e618322f7bee4d602708d1",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v8.zip",
-          "bytes": 407059962,
-          "sha256": "cbe97610780197b80eff2bfb1c12ded0bb5f1f6607e618322f7bee4d602708d1"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-cn-photo-v9",
-      "files": 12,
-      "archive": "models-yaomingbai-cn-photo-v9.zip",
-      "sha256": "ec69313cd68bf002ecd9bc92c98590bad1fc697b060738a53abdbce2d0ecf66b",
-      "assets": [
-        {
-          "name": "models-yaomingbai-cn-photo-v9.zip",
-          "bytes": 407070787,
-          "sha256": "ec69313cd68bf002ecd9bc92c98590bad1fc697b060738a53abdbce2d0ecf66b"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-crf-wanchuang-pilot",
-      "files": 11,
-      "archive": "models-yaomingbai-crf-wanchuang-pilot.zip",
-      "sha256": "f61510fa58e4871f7ebbffb93c9f285bb13a656fdcbd10139f793f6349a0cd4e",
-      "assets": [
-        {
-          "name": "models-yaomingbai-crf-wanchuang-pilot.zip",
-          "bytes": 407038154,
-          "sha256": "f61510fa58e4871f7ebbffb93c9f285bb13a656fdcbd10139f793f6349a0cd4e"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-ner-v1",
-      "files": 13,
-      "archive": "models-yaomingbai-ner-v1.zip",
-      "sha256": "e43f7511b2b3a80b7770e0a19b56b95334239d33681bfa8cee93a2ec800945e4",
-      "assets": [
-        {
-          "name": "models-yaomingbai-ner-v1.zip",
-          "bytes": 1221697373,
-          "sha256": "e43f7511b2b3a80b7770e0a19b56b95334239d33681bfa8cee93a2ec800945e4"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-ner-v2-silver-dev",
-      "files": 2,
-      "archive": "models-yaomingbai-ner-v2-silver-dev.zip",
-      "sha256": "a94899688f51108c0ab0a1fa3a174b493ab62aa034b5333b94a964cf9e439ab3",
-      "assets": [
-        {
-          "name": "models-yaomingbai-ner-v2-silver-dev.zip",
-          "bytes": 2258,
-          "sha256": "a94899688f51108c0ab0a1fa3a174b493ab62aa034b5333b94a964cf9e439ab3"
+          "sha256": "0737358d283c54c9a168e6aff140e6f28199f6d18e9514ff7c004901c8c6822e",
+          "bytes": 407040396
         }
       ]
     },
     {
       "directory": "models/yaomingbai-ner-v2-silver-dev-b8",
-      "files": 12,
+      "files": 11,
       "archive": "models-yaomingbai-ner-v2-silver-dev-b8.zip",
-      "sha256": "42f06b67b4def24a8b8ad14c6d75dd89f2748a407ba022d5b9553654ec8c302d",
+      "sha256": "4e208bfa76c4e799a537ecf7fe717ac4ccbf2feb3518a11cfab413d0e8d4f539",
       "assets": [
         {
           "name": "models-yaomingbai-ner-v2-silver-dev-b8.zip",
-          "bytes": 1220748650,
-          "sha256": "42f06b67b4def24a8b8ad14c6d75dd89f2748a407ba022d5b9553654ec8c302d"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaomingbai-softmax-round2-b8",
-      "files": 12,
-      "archive": "models-yaomingbai-softmax-round2-b8.zip",
-      "sha256": "9ddd82d136b0ffeffabea09b3e36578e83415ee6f65f6210633f703b3adcba79",
-      "assets": [
-        {
-          "name": "models-yaomingbai-softmax-round2-b8.zip",
-          "bytes": 1220744658,
-          "sha256": "9ddd82d136b0ffeffabea09b3e36578e83415ee6f65f6210633f703b3adcba79"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaozhidao-english-v1",
-      "files": 8,
-      "archive": "models-yaozhidao-english-v1.zip",
-      "sha256": "100c4b1523166cb8cce438f2eb916f459740e98dc0b894a7a5409b65e023003f",
-      "assets": [
-        {
-          "name": "models-yaozhidao-english-v1.zip",
-          "bytes": 44838285,
-          "sha256": "100c4b1523166cb8cce438f2eb916f459740e98dc0b894a7a5409b65e023003f"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaozhidao-english-v2",
-      "files": 8,
-      "archive": "models-yaozhidao-english-v2.zip",
-      "sha256": "3ca214968db2ffc55bca6efe6b8857fb334c47df31abb8c3577a2059408e05ec",
-      "assets": [
-        {
-          "name": "models-yaozhidao-english-v2.zip",
-          "bytes": 44837989,
-          "sha256": "3ca214968db2ffc55bca6efe6b8857fb334c47df31abb8c3577a2059408e05ec"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaozhidao-english-v3",
-      "files": 8,
-      "archive": "models-yaozhidao-english-v3.zip",
-      "sha256": "cd94ea9f5858edc016472a7164d268c4fb8933bfab866f9a952b9f2c544867c7",
-      "assets": [
-        {
-          "name": "models-yaozhidao-english-v3.zip",
-          "bytes": 44838056,
-          "sha256": "cd94ea9f5858edc016472a7164d268c4fb8933bfab866f9a952b9f2c544867c7"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaozhidao-english-v4",
-      "files": 8,
-      "archive": "models-yaozhidao-english-v4.zip",
-      "sha256": "a7ccb1818376665b8c6de31baceb6c9c8a08896337fedcb501629cfb780d4c78",
-      "assets": [
-        {
-          "name": "models-yaozhidao-english-v4.zip",
-          "bytes": 44838871,
-          "sha256": "a7ccb1818376665b8c6de31baceb6c9c8a08896337fedcb501629cfb780d4c78"
-        }
-      ]
-    },
-    {
-      "directory": "models/yaozhidao-english-v4-replay",
-      "files": 8,
-      "archive": "models-yaozhidao-english-v4-replay.zip",
-      "sha256": "45ccc6d6931021eb8bc4c7f597583ad6f83d6ff630da298eaaa539d470291734",
-      "assets": [
-        {
-          "name": "models-yaozhidao-english-v4-replay.zip",
-          "bytes": 44837474,
-          "sha256": "45ccc6d6931021eb8bc4c7f597583ad6f83d6ff630da298eaaa539d470291734"
+          "sha256": "4e208bfa76c4e799a537ecf7fe717ac4ccbf2feb3518a11cfab413d0e8d4f539",
+          "bytes": 407014819
         }
       ]
     },
     {
       "directory": "models/yaozhidao-english-v5",
-      "files": 8,
+      "files": 7,
       "archive": "models-yaozhidao-english-v5.zip",
-      "sha256": "7abb583b8f1f7c1a26a2dff3104c29c4d191238f938cd2bdcb626eabba0c0e7a",
+      "sha256": "0f3853082c8391406eed5e817dfaf1acad2e6780d8b2a1803003119bc49d5177",
       "assets": [
         {
           "name": "models-yaozhidao-english-v5.zip",
-          "bytes": 44837024,
-          "sha256": "7abb583b8f1f7c1a26a2dff3104c29c4d191238f938cd2bdcb626eabba0c0e7a"
-        }
-      ]
-    },
-    {
-      "directory": "models/base/bert-base-chinese",
-      "files": 7,
-      "archive": "base-bert-base-chinese.zip",
-      "sha256": "11c29190ec48aea641d142f4e6dd52421779a6b2ddfa53513f473f5a684495e8",
-      "assets": [
-        {
-          "name": "base-bert-base-chinese.zip",
-          "bytes": 411733968,
-          "sha256": "11c29190ec48aea641d142f4e6dd52421779a6b2ddfa53513f473f5a684495e8"
-        }
-      ]
-    },
-    {
-      "directory": "models/base/bert-mini-english",
-      "files": 4,
-      "archive": "base-bert-mini-english.zip",
-      "sha256": "1c07d3d6627cd73671ce7e014a0708f129882a019b3207fca60795996df06ecc",
-      "assets": [
-        {
-          "name": "base-bert-mini-english.zip",
-          "bytes": 45211790,
-          "sha256": "1c07d3d6627cd73671ce7e014a0708f129882a019b3207fca60795996df06ecc"
-        }
-      ]
-    },
-    {
-      "directory": "models/base/bert-mini-english-ranged",
-      "files": 4,
-      "archive": "base-bert-mini-english-ranged.zip",
-      "sha256": "547239ebfaa55a2c7317c3bfddbf89103e1531c8957a9b3e2ad9d98e8b43c435",
-      "assets": [
-        {
-          "name": "base-bert-mini-english-ranged.zip",
-          "bytes": 45211576,
-          "sha256": "547239ebfaa55a2c7317c3bfddbf89103e1531c8957a9b3e2ad9d98e8b43c435"
-        }
-      ]
-    },
-    {
-      "directory": "models/base/qwen3-4b-instruct-2507",
-      "files": 13,
-      "archive": "base-qwen3-4b-instruct-2507.zip",
-      "sha256": "55452573bee528f85955fa1e11ab620bb38c22b0b219c4184755773946ca35b6",
-      "assets": [
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.001",
-          "bytes": 1572864000,
-          "sha256": "23ace597cd9d83edc7f9082691c4a17d11bfd2aee1becff309d77c761a325238"
-        },
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.002",
-          "bytes": 1572864000,
-          "sha256": "06b3a36581ce2f5061f823d8deccd3e5eb70c149532a04615ada2012a5fb00f1"
-        },
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.003",
-          "bytes": 1572864000,
-          "sha256": "2f9c6e4345f7f8c356569c5ad4c7b61ec834193172abe6ced4dcd09dbc129d25"
-        },
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.004",
-          "bytes": 1572864000,
-          "sha256": "0174529c8c07c0f126e27ba4efb4d8918107b056a70d3d6582c89944805cc08c"
-        },
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.005",
-          "bytes": 1572864000,
-          "sha256": "d7f5ff7fe467d019c9a3ef0b0f943fa95ebb8ac5105c7cdf78ecb7864630cdc3"
-        },
-        {
-          "name": "base-qwen3-4b-instruct-2507.zip.006",
-          "bytes": 185279211,
-          "sha256": "3963ca724c3938982c8bf4f06adac036e7062dada4c6ba4a676b1cd700343911"
-        }
-      ]
-    },
-    {
-      "directory": "models/base/rapidocr-v5",
-      "files": 1,
-      "archive": "base-rapidocr-v5.zip",
-      "sha256": "4ccedeb04d57f71ad371e6b5259d968843f53e06cef04130af1e697822848e91",
-      "assets": [
-        {
-          "name": "base-rapidocr-v5.zip",
-          "bytes": 84577222,
-          "sha256": "4ccedeb04d57f71ad371e6b5259d968843f53e06cef04130af1e697822848e91"
+          "sha256": "0f3853082c8391406eed5e817dfaf1acad2e6780d8b2a1803003119bc49d5177",
+          "bytes": 44759302
         }
       ]
     },

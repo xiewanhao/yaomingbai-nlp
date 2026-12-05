@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = {
     "models/yaomingbai-cn-photo-v11",
     "models/yaomingbai-ner-v2-silver-dev-b8",
-    "models/yaozhidao-english-v2",
+    "models/yaozhidao-english-v5",
 }
 
 
@@ -65,7 +65,7 @@ def restore(entry, assets, root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("assets", type=Path, help="Directory containing downloaded assets")
-    parser.add_argument("--all", action="store_true", help="Restore training data and historical models too")
+    parser.add_argument("--all", action="store_true", help="Also restore datasets and API evaluation records")
     args = parser.parse_args()
     manifest = json.loads((ROOT / "docs/release-manifest.json").read_text(encoding="utf8"))
     for entry in manifest["archives"]:

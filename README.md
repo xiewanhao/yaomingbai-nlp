@@ -8,13 +8,15 @@
 
 仓库内有前端、服务端、训练与评测代码、逐图报告和[课题汇报 PPT](docs/药明白_课题与进展汇报.pptx)。[当前中文模型复测报告](reports/photo_head_to_head/v11_confirmation/复测结果.txt)记录了 16 张新图上的数字命中情况。
 
-模型和数据的发布标签为 `project-2026-12-05`。在 Releases 下载附件到同一个目录。只启动工作台时，下载 `models-yaomingbai-cn-photo-v11.zip`、`models-yaomingbai-ner-v2-silver-dev-b8.zip`、`models-yaozhidao-english-v2.zip`，用 Python 3.11 或更高版本执行以下命令。
+模型和数据的发布标签为 `project-2026-12-05`。在 Releases 下载附件到同一个目录。只启动工作台时，下载 `models-yaomingbai-cn-photo-v11.zip`、`models-yaomingbai-ner-v2-silver-dev-b8.zip`、`models-yaozhidao-english-v5.zip`，用 Python 3.11 或更高版本执行以下命令。
 
 ```powershell
 python scripts/restore_release.py "D:/Downloads/yaomingbai-assets"
 ```
 
-完整恢复时下载[清单](docs/release-manifest.json)内所有附件，在命令末尾加 `--all`。脚本会校验 SHA-256，再将文件恢复到训练和推理代码使用的目录。第三方语料和基础模型的来源、使用说明见 [DATA_SOURCES.md](DATA_SOURCES.md)。
+GitHub 仅附中文照片 V11、中文文本 V2 和英文 V5 的推理权重。本地原工作台仍优先使用已安装的英文 V2，按本备份新装时自动使用 V5。
+
+恢复模型、数据和评测记录时下载[清单](docs/release-manifest.json)内所有附件，在命令末尾加 `--all`。脚本会校验 SHA-256，再将文件恢复到训练和推理代码使用的目录。第三方语料和基础模型的来源、使用说明见 [DATA_SOURCES.md](DATA_SOURCES.md)。
 
 ## 拍照识别工作台
 
