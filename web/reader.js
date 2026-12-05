@@ -5,6 +5,9 @@ const names = {
   DOSE: "剂量", FREQ: "频次", ROUTE: "给药途径", DURATION: "疗程",
   POP: "人群", COND: "条件", MODAL: "限制性表述"
 };
+const summaryFields = [
+  ["DOSE", "单次剂量"], ["FREQ", "用药频次"], ["ROUTE", "给药途径"], ["DURATION", "疗程"]
+];
 const mobile = matchMedia("(max-width: 680px)");
 function primaryInput() {
   const cameraFirst = mobile.matches;
@@ -29,6 +32,16 @@ function say(message) {
   el("status").textContent = message;
 }
 
+function progress(step) {
+  const steps = [...el("progress").children];
+  const index = steps.findIndex(item => item.dataset.step === step);
+  el("progress").hidden = index < 0;
+  steps.forEach((item, i) => {
+    item.classList.toggle("done", i < index);
+    item.classList.toggle("current", i === index);
+  });
+}
+
 async function run(action) {
   if (busy) return;
   busy = true;
@@ -45,13 +58,19 @@ async function run(action) {
     controls.forEach((control, i) => { control.disabled = previous[i]; });
     el("source").readOnly = false;
     el("status").classList.remove("working");
+    progress(null);
     busy = false;
   }
 }
 
 async function api(path, body, type) {
-  const response = await fetch("/api/" + path, {method: "POST", headers: {"Content-Type": type}, body});
-  const data = await response.json();
+  let response;
+  try {
+    response = await fetch("/api/" + path, {method: "POST", headers: {"Content-Type": type}, body});
+  } catch {
+    throw new Error("连接不上本机识别服务，请确认 serve_reader.py 仍在运行。");
+  }
+  const data = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(data.error || "识别失败，请重试。");
   return data;
 }
@@ -86,7 +105,15 @@ function home() {
   el("source").value = "";
   el("home").hidden = false;
   el("work").hidden = el("recover").hidden = el("results").hidden = true;
+  el("engine").hidden = el("copy").hidden = true;
+  countChars();
   say("");
+}
+
+function countChars() {
+  const length = Array.from(el("source").value).length;
+  el("charCount").textContent = length.toLocaleString("zh-CN") + " / 12,000";
+  el("charCount").classList.toggle("over", length > 12000);
 }
 
 function showEditor() {
@@ -97,6 +124,8 @@ function showEditor() {
   el("results").hidden = el("review").hidden = el("toggleSource").hidden = true;
   el("cancelEdit").hidden = !result;
   el("go").textContent = result ? "重新提取" : "提取信息";
+  el("copy").hidden = el("engine").hidden = true;
+  countChars();
   say("");
   el("source").focus();
 }
@@ -129,10 +158,14 @@ function renderEvidence(active = null) {
   el("evidence").replaceChildren(fragment);
 }
 
-function locate(item, button) {
+function chipText(item) {
+  return item.table_unit && !item.text.endsWith(item.table_unit) ? item.text + item.table_unit : item.text;
+}
+
+function locate(item) {
   renderEvidence(item);
-  for (const other of el("groups").querySelectorAll("button")) {
-    other.setAttribute("aria-pressed", String(other === button));
+  for (const other of el("results").querySelectorAll("button[aria-pressed]")) {
+    other.setAttribute("aria-pressed", String(other.entity === item));
   }
   showSource(true);
   showPhotoLines(item);
@@ -168,6 +201,11 @@ function showResults(data) {
   el("work").hidden = el("results").hidden = false;
   el("home").hidden = el("recover").hidden = el("editor").hidden = true;
   el("count").textContent = (data.language === "zh" ? "中文" : "英文") + " · " + data.entities.length + " 项";
+  el("engine").textContent = data.engine || "";
+  el("engine").hidden = !data.engine;
+  el("copy").hidden = !data.entities.length;
+  renderSummary(data.entities);
+  renderLegend(data.entities);
   renderEvidence();
   showPhotoLines(null);
   const groups = el("groups");
@@ -184,10 +222,10 @@ function showResults(data) {
     for (const item of found) {
       const button = document.createElement("button");
       button.className = "chip";
-      button.textContent = item.table_unit && !item.text.endsWith(item.table_unit)
-        ? item.text + item.table_unit : item.text;
+      button.textContent = chipText(item);
+      button.entity = item;
       button.setAttribute("aria-pressed", "false");
-      button.onclick = () => locate(item, button);
+      button.onclick = () => locate(item);
       list.append(button);
     }
     row.append(heading, list);
@@ -199,6 +237,76 @@ function showResults(data) {
   el("resultTitle").focus({preventScroll: true});
 }
 
+function renderSummary(entities) {
+  const summary = el("summary");
+  summary.replaceChildren();
+  summary.hidden = !entities.some(item => summaryFields.some(([label]) => item.label === label));
+  for (const [label, title] of summaryFields) {
+    const found = entities.filter(item => item.label === label);
+    const cell = document.createElement("div");
+    const term = document.createElement("dt");
+    const value = document.createElement("dd");
+    cell.dataset.type = label;
+    term.textContent = title;
+    if (found.length) {
+      value.textContent = chipText(found[0]);
+      if (found.length > 1) {
+        const more = document.createElement("span");
+        more.className = "more";
+        more.textContent = "等 " + found.length + " 处";
+        value.append(more);
+      }
+      const button = document.createElement("button");
+      button.entity = found[0];
+      button.setAttribute("aria-pressed", "false");
+      button.setAttribute("aria-label", title + "：" + chipText(found[0]) + "，定位到原文");
+      button.onclick = () => locate(found[0]);
+      button.append(term, value);
+      cell.append(button);
+    } else {
+      value.className = "empty";
+      value.textContent = "原文未写明";
+      cell.append(term, value);
+    }
+    summary.append(cell);
+  }
+}
+
+function renderLegend(entities) {
+  const legend = el("legend");
+  legend.replaceChildren();
+  for (const [label, title] of Object.entries(names)) {
+    if (!entities.some(item => item.label === label)) continue;
+    const key = document.createElement("li");
+    key.dataset.type = label;
+    key.textContent = title;
+    legend.append(key);
+  }
+}
+
+async function copyResults() {
+  const lines = ["药明白 · 说明书提取结果"];
+  for (const [label, title] of Object.entries(names)) {
+    const found = result.entities.filter(item => item.label === label).map(chipText);
+    if (found.length) lines.push(title + "：" + [...new Set(found)].join("；"));
+  }
+  lines.push("", "原文：", result.text, "", "以上为文字抽取结果，不构成用药建议。");
+  try {
+    await navigator.clipboard.writeText(lines.join("\n"));
+  } catch {
+    say("浏览器不允许写入剪贴板，请手动选择原文复制。");
+    return;
+  }
+  const button = el("copy");
+  button.classList.add("copied");
+  button.lastElementChild.textContent = "已复制";
+  clearTimeout(copyResults.timer);
+  copyResults.timer = setTimeout(() => {
+    button.classList.remove("copied");
+    button.lastElementChild.textContent = "复制结果";
+  }, 1800);
+}
+
 async function extract() {
   const text = el("source").value;
   if (!text.trim() || Array.from(text).length > 12000) {
@@ -206,6 +314,7 @@ async function extract() {
     say("请输入 1 至 12000 字的说明书原文。");
     return;
   }
+  progress("extract");
   say("正在提取用药信息…");
   const language = el("language").value;
   const source = transcription ? "photo" : "text";
@@ -220,6 +329,7 @@ async function readPhoto(blob) {
   home();
   setPhoto(blob);
   el("home").hidden = true;
+  progress("ocr");
   say("正在识别文字…");
   let data;
   try {
@@ -325,6 +435,8 @@ el("example").onclick = () => run(async () => {
   if (!response.ok) throw new Error("示例图片未能载入，请重新打开页面。");
   await readPhoto(await response.blob());
 });
+el("copy").onclick = copyResults;
+el("source").addEventListener("input", countChars);
 el("toggleSource").onclick = () => showSource(el("review").hidden);
 mobile.addEventListener("change", () => {
   if (result && el("editor").hidden) showSource(!mobile.matches);
