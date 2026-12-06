@@ -1,0 +1,29 @@
+{
+  "id": "4fd48465-9b85-47f7-a1c0-d0e493cd5a80",
+  "object": "chat.completion",
+  "created": 1796485939,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"成人：餐时或餐后1小时内口服1粒。\"},{\"label\":\"FREQ\",\"text\":\"1小时内\",\"evidence\":\"成人：餐时或餐后1小时内口服1粒。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 58,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "0679f8060317236d3f2aa5a392258b403092772fc1bd55cab12807b30357b7b1"
+}

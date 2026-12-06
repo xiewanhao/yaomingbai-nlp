@@ -1,0 +1,222 @@
+[
+  {
+    "id": "907261-1",
+    "file": "907261-1.jpeg",
+    "drug": "碳酸钙D3片（Ⅰ）",
+    "url": "https://image.jianke.com/mall/product/202606/baeda71b763a4207be6d6daa12cfd825.jpg",
+    "page": "https://www.jianke.com/product/907261.html",
+    "sha256": "cca5fe58f767403e20b93e45f6ffa98a3c9a386d58cd92d2339d70cf11bc61b4",
+    "entities": []
+  },
+  {
+    "id": "50755-3",
+    "file": "50755-3.png",
+    "drug": "槐杞黄颗粒",
+    "url": "https://image.jianke.com/mall/product/202607/60b89be501c6434fa0d23eb80334c4dc.png",
+    "page": "https://www.jianke.com/product/50755.html",
+    "sha256": "b888d1d924e15517453dbc315606cd797ff0de2e4556ffe276fc8c33d1456043",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "半袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "10g"
+      },
+      {
+        "label": "DOSE",
+        "text": "1袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "10~20g"
+      },
+      {
+        "label": "DOSE",
+        "text": "1~2袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "51335-4",
+    "file": "51335-4.jpeg",
+    "drug": "参苓白术颗粒",
+    "url": "https://image.jianke.com/upload/prodimage/201704/2017412165843949.jpg",
+    "page": "https://www.jianke.com/product/51335.html",
+    "sha256": "366469c3a27bb23956714550c9b77dc339cb47303fa2d09105e82dda957ea118",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "530-4",
+    "file": "530-4.jpeg",
+    "drug": "静心助眠口服液",
+    "url": "https://image.jianke.com/mall/product/202512/75ede7c584754e77b09fe731cbf55483.jpg",
+    "page": "https://www.jianke.com/product/530.html",
+    "sha256": "df3d2b89ff75c54f9dd6eeba71f5c4fed5619d22c8cddc890fbe574b6ef4f397",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1支"
+      }
+    ]
+  },
+  {
+    "id": "363-4",
+    "file": "363-4.jpeg",
+    "drug": "蛤蚧大补胶囊",
+    "url": "https://image.jianke.com/upload/prodimage/201604/201641316648929.jpg",
+    "page": "https://www.jianke.com/product/363.html",
+    "sha256": "6dc8a98359307b549becd87e43d69f926b6cfdf16ddf5ded0af7677dbfe5f005",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "3~5粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "9786-4",
+    "file": "9786-4.jpeg",
+    "drug": "导赤丸",
+    "url": "https://image.jianke.com/upload/prodimage/201701/20171611835344.jpg",
+    "page": "https://www.jianke.com/product/9786.html",
+    "sha256": "975765c8572ac6035911c6560ada6872d338adc525bb5fe8d88869db927b6828",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1丸"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      }
+    ]
+  },
+  {
+    "id": "9421-2",
+    "file": "9421-2.jpeg",
+    "drug": "附子理中丸",
+    "url": "https://image.jianke.com/upload/prodimage/201610/2016102210222775.jpg",
+    "page": "https://www.jianke.com/product/9421.html",
+    "sha256": "98e0494886efa1340aeed11922e79927c33f831474e8374368fd557cd6f71213",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "60粒"
+      },
+      {
+        "label": "DOSE",
+        "text": "6克"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      }
+    ]
+  },
+  {
+    "id": "650-3",
+    "file": "650-3.jpeg",
+    "drug": "咳速停糖浆",
+    "url": "https://image.jianke.com/upload/prodimage/201709/20179129450838.jpg",
+    "page": "https://www.jianke.com/product/650.html",
+    "sha256": "c11368c5349ea1afed883a083b158993fc3792a2043e736c95152ffe9d28d0c7",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10~20毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "4703-7",
+    "file": "4703-7.jpeg",
+    "drug": "北京人参蜂王浆口服液",
+    "url": "https://image.jianke.com/upload/prodimage/201901/2019131115159849.jpg",
+    "page": "https://www.jianke.com/product/4703.html",
+    "sha256": "0b853c6045a48e74afb3fb23fbb123e3e729f05b113a1f00d532d5e9b6846447",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "10ml"
+      },
+      {
+        "label": "FREQ",
+        "text": "每日1~2次"
+      }
+    ]
+  },
+  {
+    "id": "166501-1",
+    "file": "166501-1.jpeg",
+    "drug": "小儿热速清口服液",
+    "url": "https://image.jianke.com/mall/product/202205/1ccfcba1392143259da392201371fbf8.jpg",
+    "page": "https://www.jianke.com/product/166501.html",
+    "sha256": "308a3cbe1bb71088059ea6ef945431cf0c5655d01348af35606c550f730e5084",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2.5~5毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5~10毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10~15毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "15~20毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3~4次"
+      }
+    ]
+  },
+  {
+    "id": "1492-3",
+    "file": "1492-3.jpeg",
+    "drug": "补中益气丸",
+    "url": "https://image.jianke.com/upload/prodimage/201402/2014289453995.jpg",
+    "page": "https://www.jianke.com/product/1492.html",
+    "sha256": "f4e5867bf029174176ee9bb4dd39878059e602f41ffba2f261e91136bdae9112",
+    "entities": []
+  }
+]

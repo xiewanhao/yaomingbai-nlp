@@ -1,0 +1,29 @@
+{
+  "id": "54679a11-6dc4-4569-8101-fc43420c3717",
+  "object": "chat.completion",
+  "created": 1796483077,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1片\",\"evidence\":\"用于预防：成人一日1片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"用于预防：成人一日1片\"},{\"label\":\"DOSE\",\"text\":\"2片\",\"evidence\":\"孕妇一日2片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"孕妇一日2片\"},{\"label\":\"DOSE\",\"text\":\"0.5片\",\"evidence\":\"儿童一日0.5片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"儿童一日0.5片\"},{\"label\":\"DOSE\",\"text\":\"2～4片\",\"evidence\":\"用于治疗：成人一日2～4片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"用于治疗：成人一日2～4片\"},{\"label\":\"DOSE\",\"text\":\"1～3片\",\"evidence\":\"儿童一日1～3片\"},{\"label\":\"FREQ\",\"text\":\"一日\",\"evidence\":\"儿童一日1～3片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 215,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "19695cb4cacd86acf86644ddd26aeef2fc1e6184bd754fdf601e8d2bafa7f745"
+}

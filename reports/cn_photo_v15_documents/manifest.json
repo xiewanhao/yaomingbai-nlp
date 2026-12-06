@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lactulose",
+    "file": "lactulose.png",
+    "drug": "乳果糖口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/a7f8954df3f3b43d2fa6dd96614aec44.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/a7f8954df3f3b43d2fa6dd96614aec44.pdf",
+    "pdf_sha256": "dfbb8916de5e538cff3d0a7e546b7725edeef15fe5492b60a7f7401c83ad34b5",
+    "sha256": "be48f9eb8984cc509443d5c67fd464569d088c50f30fd0ed079ad5ef999fb03c"
+  },
+  {
+    "id": "kcl",
+    "file": "kcl.png",
+    "drug": "氯化钾口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/05ba3ba466fbbbed9876b7614aefbbac.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/05ba3ba466fbbbed9876b7614aefbbac.pdf",
+    "pdf_sha256": "ecee0e8a084d24f112ccfaf8fcadb171190904b9b9e51da5276740c6c84dc245",
+    "sha256": "f2b12c62391678c78dfda522cc9c1a5995f1f0b0653f841baca42c99e1ec6c08"
+  }
+]

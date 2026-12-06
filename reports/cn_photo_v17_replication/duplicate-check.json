@@ -1,0 +1,6 @@
+{
+  "reference_images": 3366,
+  "holdout_images": 18,
+  "algorithm": "ink-cropped 16x16 dHash, Hamming distance <=5",
+  "candidate_matches": []
+}

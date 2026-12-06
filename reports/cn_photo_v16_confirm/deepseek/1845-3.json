@@ -1,0 +1,29 @@
+{
+  "id": "15f94559-2c60-44d8-880b-0114b310f9fa",
+  "object": "chat.completion",
+  "created": 1796485468,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"3.5～7克\",\"evidence\":\"【用法用量】开水冲服。一次3.5～7克，一日3次。\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"【用法用量】开水冲服。一次3.5～7克，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 77,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "8a6ce8e26eeb6ebb6467be22b4e2d988b2c5f94471611d6d079c58515e44b297"
+}

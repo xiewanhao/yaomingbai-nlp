@@ -1,0 +1,29 @@
+{
+  "id": "818af3f3-6785-47d6-ae94-5770d62d9666",
+  "object": "chat.completion",
+  "created": 1796485041,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"30 丸\",\"evidence\":\"【用法用量】口服。水蜜丸一次 30 丸\"},{\"label\":\"DOSE\",\"text\":\"6 克\",\"evidence\":\"【用法用量】口服。水蜜丸一次 30 丸（6 克）\"},{\"label\":\"FREQ\",\"text\":\"2～3 次\",\"evidence\":\"一日 2～3 次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 93,
+    "total_tokens": 651,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2065b0eb6b94c5500dc023571de97e71e4504b52bc8414260c3ad0e5e6b36401"
+}

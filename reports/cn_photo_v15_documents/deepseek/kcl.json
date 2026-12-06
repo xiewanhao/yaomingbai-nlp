@@ -1,0 +1,29 @@
+{
+  "id": "ac497dc3-77ba-4eed-928a-137528117019",
+  "object": "chat.completion",
+  "created": 1796484869,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"0.5~1.5g(6.7~20mmol)\", \"evidence\": \"常规剂量成人每次0.5~1.5g(6.7~20mmol)\"}, {\"label\": \"FREQ\", \"text\": \"1~3次\", \"evidence\": \"每日1~3次\"}, {\"label\": \"DURATION\", \"text\": \"每日\", \"evidence\": \"每日1~3次\"}, {\"label\": \"DOSE\", \"text\": \"6g(80mmol)\", \"evidence\": \"一般成人每日最大剂量为6g(80mmol)\"}, {\"label\": \"DURATION\", \"text\": \"每日\", \"evidence\": \"一般成人每日最大剂量为6g(80mmol)\"}, {\"label\": \"DOSE\", \"text\": \"15g(200mmol)\", \"evidence\": \"不应超过15g(200mmol)\"}, {\"label\": \"DOSE\", \"text\": \"0.15~0.3g/kg/天(2-4mmol/kg/天)\", \"evidence\": \"治疗：起始剂量为0.15~0.3g/kg/天(2-4mmol/kg/天)\"}, {\"label\": \"DURATION\", \"text\": \"天\", \"evidence\": \"0.15~0.3g/kg/天\"}, {\"label\": \"DOSE\", \"text\": \"0.075g/kg(1mmol/kg)\", \"evidence\": \"单次剂量不超过0.075g/kg(1mmol/kg)\"}, {\"label\": \"DOSE\", \"text\": \"3g(40mmol)\", \"evidence\": \"或3g(40mmol)\"}, {\"label\": \"DOSE\", \"text\": \"7.5g(100mmol)\", \"evidence\": \"最大日剂量不应超过7.5g(100mmol)\"}, {\"label\": \"DURATION\", \"text\": \"日\", \"evidence\": \"最大日剂量\"}, {\"label\": \"DOSE\", \"text\": \"0.075g/kg/天(1mmol/kg/天)\", \"evidence\": \"预防：常规剂量为0.075g/kg/天(1mmol/kg/天)\"}, {\"label\": \"DURATION\", \"text\": \"天\", \"evidence\": \"0.075g/kg/天\"}, {\"label\": \"DOSE\", \"text\": \"0.225g/kg/天(3mmol/kg/天)\", \"evidence\": \"不超过0.225g/kg/天(3mmol/kg/天)\"}, {\"label\": \"DURATION\", \"text\": \"天\", \"evidence\": \"0.225g/kg/天\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 333,
+    "completion_tokens": 569,
+    "total_tokens": 902,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 333
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "f2b12c62391678c78dfda522cc9c1a5995f1f0b0653f841baca42c99e1ec6c08"
+}

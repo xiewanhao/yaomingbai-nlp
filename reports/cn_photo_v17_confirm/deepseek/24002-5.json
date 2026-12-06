@@ -1,0 +1,29 @@
+{
+  "id": "d9320961-54bc-46a8-bb92-08a6b26abe03",
+  "object": "chat.completion",
+  "created": 1796485933,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"6克\",\"evidence\":\"【用法用量】口服。水蜜丸一次6克\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"【用法用量】口服。水蜜丸一次6克，一日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 63,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "93f576364584a5afc539ae829fa8086492d18e2d4a92d0037aa6b63a095c1fdc"
+}

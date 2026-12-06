@@ -1,0 +1,29 @@
+{
+  "id": "114f217c-18ed-4004-b668-e44d7c7a1f25",
+  "object": "chat.completion",
+  "created": 1796485439,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"FREQ\",\"text\":\"1日2次\",\"evidence\":\"用法用量：局部外用。取适量本品涂于患处，1日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 40,
+    "total_tokens": 778,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "0a95d579c2b97af5d888168b385f82de98b98a2c67f07a6a43038d550af0462c"
+}

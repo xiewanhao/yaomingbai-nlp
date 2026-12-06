@@ -1,0 +1,29 @@
+{
+  "id": "982bbee3-6c9d-4231-ae96-90dd88dce0b4",
+  "object": "chat.completion",
+  "created": 1796485047,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10ml~20ml\",\"evidence\":\"【食用方法及食用量】每日二次，每次10ml~20ml\"},{\"label\":\"FREQ\",\"text\":\"每日二次\",\"evidence\":\"【食用方法及食用量】每日二次，每次10ml~20ml\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 69,
+    "total_tokens": 807,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2fd47787cc315b2795739298a9b33bea24852e4dab6ad5a7dac8d3472a052971"
+}

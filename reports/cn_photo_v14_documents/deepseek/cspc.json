@@ -1,0 +1,29 @@
+{
+  "id": "a3d3e509-9f34-44eb-b0b0-768b73f21ad1",
+  "object": "chat.completion",
+  "created": 1796484406,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"0.5 包\", \"evidence\": \"4～8 岁儿童，一次 0.5 包\"}, {\"label\": \"DOSE\", \"text\": \"1 包\", \"evidence\": \"8 岁以上儿童及成人，一次 1 包\"}, {\"label\": \"FREQ\", \"text\": \"间隔 4～6 小时\", \"evidence\": \"可间隔 4～6 小时重复用药 1 次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 323,
+    "completion_tokens": 113,
+    "total_tokens": 436,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 323
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "5c7859b5f4512ebaba591c401a6096837b08f9270cad3029058c143a94260680"
+}

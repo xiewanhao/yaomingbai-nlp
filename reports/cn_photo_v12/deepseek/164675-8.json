@@ -1,0 +1,29 @@
+{
+  "id": "a4e2fe25-1c61-413b-96c8-c9dc654653cf",
+  "object": "chat.completion",
+  "created": 1796483022,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1-2片\",\"evidence\":\"成人一次2-4片，一日1-3次，饭后服。\"},{\"label\":\"FREQ\",\"text\":\"一日1-3次\",\"evidence\":\"成人一次2-4片，一日1-3次，饭后服。\"},{\"label\":\"DOSE\",\"text\":\"一日1片\",\"evidence\":\"儿童：应遵医嘱调整给药剂量，一般情况下，体重小于5千克：一日1片\"},{\"label\":\"DOSE\",\"text\":\"一日2片\",\"evidence\":\"体重5-9千克：一日2片\"},{\"label\":\"DOSE\",\"text\":\"按成人剂量\",\"evidence\":\"体重大于9千克：按成人剂量\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 150,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a5618e6a152d68998402f55d6ff23732ba545870d9864312ee735b5607e06ce2"
+}

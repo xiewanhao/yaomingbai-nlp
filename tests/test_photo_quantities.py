@@ -1,6 +1,53 @@
 from yaomingbai.photo_quantities import dose_tables, order_table_notes, refine_quantities
 
 
+def test_vertical_barcode_stays_out_of_wrapped_amount():
+    from yaomingbai.photo_quantities import reading_columns
+    blocks = [
+        dict(text='儿童每日',box=[.10,.30,.40,.35]),
+        dict(text='123456789',box=[.7,.30,.73,.62]),
+        dict(text='0.25片',box=[.10,.36,.40,.40]),
+    ]
+    assert reading_columns(blocks)==[blocks[0],blocks[2],blocks[1]]
+
+
+def test_weight_units_and_timed_doses_keep_their_source_spans():
+    from yaomingbai.photo_phases import phase_entities
+    text='最初4天，一日剂量按体重8mg/kg。此后每\n12小时0.4g（2袋）。'
+    found=phase_entities(text,[])
+    assert [(e['label'],e['text']) for e in found]==[
+        ('DURATION','4天'),('DOSE','8mg/kg'),('FREQ','每\n12小时'),('DOSE','0.4g'),('DOSE','2袋')]
+    assert all(text[e['start']:e['end']]==e['text'] for e in found)
+
+
+def test_standalone_strength_heading_does_not_remove_following_dose():
+    from yaomingbai.photo_phases import phase_entities
+    text='【规格】\n0.4克\n【用法用量】\n一次2片。'
+    raw=[dict(start=text.index(v),end=text.index(v)+len(v),label='DOSE',text=v) for v in ('0.4克','2片')]
+    assert phase_entities(text,raw)==raw[1:]
+
+
+def test_caps_and_equivalents_keep_per_weight_denominators():
+    from yaomingbai.photo_units import unit_entities
+    text='最大日剂量不超过0.2g/kg/天（2mmol/kg/天）。规格18mmol/瓶。'
+    found=unit_entities(text,[])
+    assert [(e['text'],e['label']) for e in found]==[('0.2g/kg/天','DOSE'),('2mmol/kg/天','DOSE')]
+    assert all(text[e['start']:e['end']]==e['text'] for e in found)
+
+
+def test_millilitre_ocr_repair_requires_a_printed_dose_cue():
+    from yaomingbai.photo_units import read_volume_unit
+    assert read_volume_unit('每次2m1～4m1。')=='每次2ml～4ml。'
+    assert read_volume_unit('批号B2m1')=='批号B2m1'
+
+
+def test_numeric_observation_is_separate_from_prescribed_amount():
+    from yaomingbai.photo_units import exclude_study_observations
+    text='口服一次2片。在每天15毫克的推荐剂量下，本品未见明显的镇静作用。'
+    raw=[dict(start=text.index(v),end=text.index(v)+len(v),text=v,label='DOSE') for v in ('2片','15毫克')]
+    assert exclude_study_observations(text,raw)==raw[:1]
+
+
 def test_table_doses_require_aligned_headers_and_printed_units():
     def block(word, x, y):
         return dict(text=word, box=[x,y,x+.08,y+.03])
@@ -50,3 +97,23 @@ def test_distinguishes_explicit_course_cap_from_review_deadline():
     start = text.index('3天')
     raw = [dict(label='DURATION', text='3天', start=start, end=start+2)]
     assert [e['text'] for e in refine_quantities(text, [], raw)] == ['5天']
+
+
+def test_daily_total_keeps_amount_separate_from_frequency():
+    from yaomingbai.photo_quantities import daily_amounts
+    text = '儿童每日总量为2.5毫升，分2次。'
+    assert daily_amounts(text, []) == [
+        dict(label='DOSE', text='2.5毫升', start=7, end=12)
+    ]
+
+
+def test_dose_equivalents_require_administration_context():
+    text = '每片含钙（以钙计：300毫克）。一次2片（以钙计：600毫克）。'
+    assert [(e['label'],e['text']) for e in refine_quantities(text,[],[])] == [('DOSE','600毫克')]
+
+
+def test_explicit_fraction_and_cap():
+    text = '预防剂量为治疗量的1/5。连续使用一般不超过2周。'
+    assert [(e['label'],e['text']) for e in refine_quantities(text,[],[])] == [
+        ('DOSE','1/5'),('DURATION','2周')
+    ]

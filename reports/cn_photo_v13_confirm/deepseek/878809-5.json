@@ -1,0 +1,29 @@
+{
+  "id": "c589052b-5383-415b-bb05-4b64cf285cdb",
+  "object": "chat.completion",
+  "created": 1796483641,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": []}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 5,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 594
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "0744c103cc41abca8b2ca3daa4ec1d40c78be0984e7c44704c84dc7870d80807"
+}

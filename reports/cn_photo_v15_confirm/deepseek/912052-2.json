@@ -1,0 +1,29 @@
+{
+  "id": "200eb7ba-6cf5-4f68-ac58-66216eb449c0",
+  "object": "chat.completion",
+  "created": 1796484983,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"一次2片\", \"evidence\": \"新规格 一次2片\"}, {\"label\": \"DOSE\", \"text\": \"一次3片\", \"evidence\": \"“经典”规格 一次3片\"}, {\"label\": \"DOSE\", \"text\": \"每天只需吃6片\", \"evidence\": \"全新上市·每天只需吃6片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 90,
+    "total_tokens": 828,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "09c7917d50d1d1f3e26d8bc114cb35c3e7b469366197ece3adf178111af1887e"
+}

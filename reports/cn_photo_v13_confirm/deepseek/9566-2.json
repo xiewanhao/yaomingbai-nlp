@@ -1,0 +1,29 @@
+{
+  "id": "75f66b66-1762-4b35-a1b6-fb62eb778c76",
+  "object": "chat.completion",
+  "created": 1796483645,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1丸\", \"evidence\": \"大蜜丸一次1丸\"}, {\"label\": \"FREQ\", \"text\": \"2~3次\", \"evidence\": \"一日2~3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 58,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a4e7e9aba80fc2aa9fd16a024f73b9440de69b0a0547159913b754f8a3600edc"
+}

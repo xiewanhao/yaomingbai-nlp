@@ -1,0 +1,29 @@
+{
+  "id": "020b8dfc-fc2a-4e7b-871a-0364481c25b3",
+  "object": "chat.completion",
+  "created": 1796484986,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"0.5~1袋\",\"evidence\":\"1~3岁，一次用量(袋)：0.5~1\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"1~3岁，一日次数：一日3次\"},{\"label\":\"DOSE\",\"text\":\"1~1.5袋\",\"evidence\":\"4~6岁，一次用量(袋)：1~1.5\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"4~6岁，一日次数：一日3次\"},{\"label\":\"DOSE\",\"text\":\"1.5~2袋\",\"evidence\":\"7~9岁，一次用量(袋)：1.5~2\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"7~9岁，一日次数：一日3次\"},{\"label\":\"DOSE\",\"text\":\"2~2.5袋\",\"evidence\":\"10~12岁，一次用量(袋)：2~2.5\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"10~12岁，一日次数：一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 245,
+    "total_tokens": 983,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "566e25da120d4241edb3ecbc0cace2993cc8d8b0c40b74eb23a14e45e7364f36"
+}

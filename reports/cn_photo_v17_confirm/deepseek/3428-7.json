@@ -1,0 +1,29 @@
+{
+  "id": "9735f974-fe3c-4821-848f-f31bcc744b73",
+  "object": "chat.completion",
+  "created": 1796485947,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1丸\",\"evidence\":\"【用法用量】口服，一次1丸，一日2次。\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"【用法用量】口服，一次1丸，一日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 61,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "80a55c5bae00ffa9f090b4cd39a6e687ad965e37504cae57ee2115379e30ae83"
+}

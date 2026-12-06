@@ -1,0 +1,133 @@
+{
+  "arguments": {
+    "data_dir": "data\\processed\\cn_photo_v15",
+    "base_model": null,
+    "output_dir": "models\\yaomingbai-cn-photo-v15",
+    "decoder": "crf",
+    "epochs": 2,
+    "batch_size": 12,
+    "eval_batch_size": 32,
+    "max_length": 256,
+    "lr": 2.5e-06,
+    "head_lr": 1e-05,
+    "crf_lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "dropout": 0.1,
+    "seed": 12515,
+    "patience": 2,
+    "min_delta": 0.0,
+    "grad_clip": 1.0,
+    "device": "cuda",
+    "cpu_threads": 8,
+    "num_workers": 0,
+    "log_every": 20,
+    "max_train_samples": null,
+    "max_validation_samples": null,
+    "max_test_samples": null,
+    "resume_model": "models\\yaomingbai-cn-photo-v13\\best",
+    "resume_training_state": null,
+    "save_training_state": "none",
+    "validation_only": true,
+    "save_last": false
+  },
+  "hardware": {
+    "device": "cuda",
+    "cuda_device": "NVIDIA GeForce RTX 4070 SUPER",
+    "cuda_memory_bytes": 12878086144,
+    "amp_dtype": "torch.bfloat16",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.1",
+    "cuda_runtime": "12.8"
+  },
+  "dataset_sha256": {
+    "train": "85e3ce5219cd0a99c4ee7756ce2b62ec7a7de6898985219ba0c09bfbb6f17555",
+    "validation": "bb97db21f9ec49276dfa969dc01e137123a60678615ecd5607e7ecbe16192455",
+    "labels": "f30642618fd57cfbe518412ff503099d6c016ab1f9c1affe998bde10b5c7a79d"
+  },
+  "leakage_check": {
+    "cross_split_shared_group_ids": 0,
+    "cross_split_identical_texts": 0
+  },
+  "sample_counts": {
+    "train": 2635,
+    "validation": 173
+  },
+  "source_counts": {
+    "train": {
+      "synthetic_photo_v2": 16,
+      "reviewed_original_ocr_context": 249,
+      "constructed_numeric_contrast": 365,
+      "legacy_clause_curriculum": 29,
+      "mnbvc_reviewed_photo_v8": 71,
+      "noisy_span_substitution": 122,
+      "reviewed_span_substitution": 255,
+      "cn_photo_v1": 32,
+      "legacy_leaflet_photo_enrichment": 19,
+      "WanChuang/cn_ner": 12,
+      "perturbed_reviewed_leaflets": 33,
+      "mixed_reviewed_photo_lines": 5,
+      "liwu/MNBVC medical/20250624": 23,
+      "cn_photo_v5_holdout": 11,
+      "retired_photo_consensus": 14,
+      "rewrapped_reviewed_photo_lines": 9,
+      "v12_daily_total_contrast": 420,
+      "v13_dose_equivalent_contrast": 430,
+      "v15_regimen_contrast": 520
+    },
+    "validation": {
+      "reviewed_original_ocr_context": 173
+    }
+  },
+  "label_quality_counts": {
+    "train": {
+      "synthetic": 1763,
+      "assistant_reviewed_photo_line": 292,
+      "unspecified": 365,
+      "grammar_silver": 48,
+      "assistant_reviewed_leaflet": 71,
+      "assistant_reviewed_before_inference": 12,
+      "augmented_reviewed": 47,
+      "silver_regex_v1": 23,
+      "two_checkpoint_silver": 14
+    },
+    "validation": {
+      "assistant_reviewed_photo_line": 173
+    }
+  },
+  "labels": {
+    "entity_types": [
+      "DOSE",
+      "FREQ",
+      "ROUTE",
+      "DURATION",
+      "POP",
+      "COND",
+      "MODAL"
+    ],
+    "labels": [
+      "O",
+      "B-DOSE",
+      "I-DOSE",
+      "B-FREQ",
+      "I-FREQ",
+      "B-ROUTE",
+      "I-ROUTE",
+      "B-DURATION",
+      "I-DURATION",
+      "B-POP",
+      "I-POP",
+      "B-COND",
+      "I-COND",
+      "B-MODAL",
+      "I-MODAL"
+    ]
+  },
+  "supervision_note": "银标/弱监督数据的指标仅衡量对现有标注的拟合，不能等同于人工金标或临床事实正确率。",
+  "selection_rule": "Best validation strict micro entity F1; test evaluated once after selection",
+  "training_steps_planned": 440,
+  "trainable_parameters": 101688846,
+  "reproducibility_note": "Fixed Python/NumPy/Torch/data-loader seeds; GPU numerical kernels may remain nondeterministic."
+}

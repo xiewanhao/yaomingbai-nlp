@@ -1,0 +1,29 @@
+{
+  "id": "f0b6ee08-d0d3-4266-b2e5-88e117c7221f",
+  "object": "chat.completion",
+  "created": 1796484975,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1～2滴\", \"evidence\": \"用法用量】滴入眼睑内，一次1～2滴\"}, {\"label\": \"FREQ\", \"text\": \"3～5次\", \"evidence\": \"一日3～5次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 68,
+    "total_tokens": 806,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "79bb1be2030b10f702900a3bed454411bdfa7b75db65e37c59837c4491b157bc"
+}

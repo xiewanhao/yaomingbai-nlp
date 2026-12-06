@@ -1,0 +1,29 @@
+{
+  "id": "4ebac89d-8299-45b2-b42f-08239718b060",
+  "object": "chat.completion",
+  "created": 1796483655,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"FREQ\", \"text\": \"一日1~2次\", \"evidence\": \"【用法用量】外用。一日1~2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 40,
+    "total_tokens": 778,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "22216e014972501cc4a1404c93b6e94f78b64858f81bf7549790aa558f46eb8d"
+}

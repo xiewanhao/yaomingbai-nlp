@@ -1,0 +1,29 @@
+{
+  "id": "3a4badea-04d9-4964-a01c-d416279e99b5",
+  "object": "chat.completion",
+  "created": 1796484145,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"1-3周岁 每日用量\", \"text\": \"2~3次\", \"evidence\": \"1-3周岁 一日2~3次 每次5g(半袋)\"}, {\"label\": \"1-3周岁 每次用量\", \"text\": \"5g\", \"evidence\": \"1-3周岁 一日2~3次 每次5g(半袋)\"}, {\"label\": \"3~12周岁 每日用量\", \"text\": \"2次\", \"evidence\": \"3~12周岁 一日2次 每次10g(1袋)\"}, {\"label\": \"3~12周岁 每次用量\", \"text\": \"10g\", \"evidence\": \"3~12周岁 一日2次 每次10g(1袋)\"}, {\"label\": \"成人 每日用量\", \"text\": \"2次\", \"evidence\": \"成人 一日2次 每次10~20g(1~2袋)\"}, {\"label\": \"成人 每次用量\", \"text\": \"10~20g\", \"evidence\": \"成人 一日2次 每次10~20g(1~2袋)\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 249,
+    "total_tokens": 987,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b888d1d924e15517453dbc315606cd797ff0de2e4556ffe276fc8c33d1456043"
+}

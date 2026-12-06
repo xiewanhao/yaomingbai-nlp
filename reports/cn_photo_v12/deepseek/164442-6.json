@@ -1,0 +1,29 @@
+{
+  "id": "a406b15d-9411-434e-b5f3-5ffa67f6a2d8",
+  "object": "chat.completion",
+  "created": 1796483088,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1包（5克）\",\"evidence\":\"【用法用量】口服。成人一次1包（5克）\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"【用法用量】口服。成人一次1包（5克），一日3次\"},{\"label\":\"DURATION\",\"text\":\"饭后服用\",\"evidence\":\"【用法用量】口服。成人一次1包（5克），一日3次，饭后服用。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 105,
+    "total_tokens": 663,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b8d9c87cbb8baf57279c45440be7f210c47067f0a70e6de4a18bc6f26f775b2d"
+}

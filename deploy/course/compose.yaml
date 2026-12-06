@@ -1,0 +1,25 @@
+name: yaomingbai-course
+services:
+  reader:
+    build:
+      context: ../..
+      dockerfile: deploy/course/Dockerfile
+    restart: unless-stopped
+    volumes:
+      - archive:/var/lib/reader
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - reader
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy-config:/config
+volumes:
+  archive:
+  certificates:
+  caddy-config:

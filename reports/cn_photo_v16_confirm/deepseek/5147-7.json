@@ -1,0 +1,29 @@
+{
+  "id": "64c9772d-c68e-4cc0-82da-18cf404e6a9f",
+  "object": "chat.completion",
+  "created": 1796485398,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10毫克\",\"evidence\":\"【规格】10毫克\"},{\"label\":\"DOSE\",\"text\":\"1次1片(10毫克)\",\"evidence\":\"成人及12岁以上儿童：一日1次，一次1片(10毫克)\"},{\"label\":\"FREQ\",\"text\":\"一日1次\",\"evidence\":\"成人及12岁以上儿童：一日1次，一次1片(10毫克)\"},{\"label\":\"DOSE\",\"text\":\"1次1片(10毫克)\",\"evidence\":\"体重>30公斤：一日1次，一次1片(10毫克)\"},{\"label\":\"FREQ\",\"text\":\"一日1次\",\"evidence\":\"体重>30公斤：一日1次，一次1片(10毫克)\"},{\"label\":\"DOSE\",\"text\":\"半片(5毫克)\",\"evidence\":\"体重≤30公斤：一日1次，一次半片(5毫克)\"},{\"label\":\"FREQ\",\"text\":\"一日1次\",\"evidence\":\"体重≤30公斤：一日1次，一次半片(5毫克)\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 222,
+    "total_tokens": 780,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "cde6b28ea0b59b2dec3ca4b30221453fbc33844d6c63d6f04e6b2a3f3fef8036"
+}

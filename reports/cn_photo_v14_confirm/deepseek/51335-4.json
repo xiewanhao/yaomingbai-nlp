@@ -1,0 +1,29 @@
+{
+  "id": "e2943709-7780-443c-b96b-d7e0fdab800b",
+  "object": "chat.completion",
+  "created": 1796484168,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1袋\", \"evidence\": \"【用法用量】开水冲服。一次1袋，一日3次。\"}, {\"label\": \"FREQ\", \"text\": \"一日3次\", \"evidence\": \"【用法用量】开水冲服。一次1袋，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 77,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "366469c3a27bb23956714550c9b77dc339cb47303fa2d09105e82dda957ea118"
+}

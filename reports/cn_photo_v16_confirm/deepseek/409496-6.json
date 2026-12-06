@@ -1,0 +1,29 @@
+{
+  "id": "42ff4824-96e8-4512-80a7-ab684ca82724",
+  "object": "chat.completion",
+  "created": 1796485400,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1袋(5～10克)\",\"evidence\":\"开水冲服。一次1袋(5～10克)\"},{\"label\":\"FREQ\",\"text\":\"一日3～4次\",\"evidence\":\"一日3～4次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 60,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "105e2d46539380bbe67f3d4fbd88b8450bcb51482cdcd3898ee0ca0b48e8014f"
+}

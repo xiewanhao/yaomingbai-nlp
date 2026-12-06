@@ -1,0 +1,29 @@
+{
+  "id": "08b7e1da-a1ba-407c-91aa-ba6c36d0cd37",
+  "object": "chat.completion",
+  "created": 1796484411,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"5ml\", \"evidence\": \"儿童:口服,2到5岁一次5ml\"}, {\"label\": \"FREQ\", \"text\": \"4次\", \"evidence\": \"2到5岁一次5ml,一日4次\"}, {\"label\": \"DOSE\", \"text\": \"10ml\", \"evidence\": \"5到12岁一次10ml\"}, {\"label\": \"FREQ\", \"text\": \"3次\", \"evidence\": \"5到12岁一次10ml,一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 124,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 353
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "4b204618529d6313b48c494f54c91f7011e89a79b7a2ad542f3423cb2d56baeb"
+}

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="hero"><view class="title">说明书识别</view><view>拍下说明书，再逐条核对原文。</view></view>
+  <view class="card"><view class="row"><button class="primary" bindtap="choose" data-source="camera" disabled="{{busy}}">拍照识别</button><button class="secondary" bindtap="choose" data-source="album" disabled="{{busy}}">从相册选择</button></view>
+  <view class="sub">联网识别会将原图发送至药明白后端。课程演示请使用公开说明书。</view>
+  <button class="secondary" bindtap="toggleEditor" disabled="{{busy}}">{{editing?'收起文字输入':'粘贴说明书文字'}}</button>
+  <view wx:if="{{editing}}" class="field"><textarea placeholder="输入或粘贴说明书原文" maxlength="12000" value="{{input}}" bindinput="type"/><button class="primary" bindtap="analyze" disabled="{{busy}}">提取信息</button></view>
+  <button class="secondary" bindtap="sample" disabled="{{busy}}">查看离线教学样张</button></view>
+  <view wx:if="{{status}}" class="card">{{status}}</view><view wx:if="{{error}}" class="error">{{error}}</view>
+  <view wx:if="{{title}}" class="card"><view class="heading">{{title}}</view><view class="sub" wx:if="{{offline}}">本项目模型预先识别的结果，可离线核对。</view>
+  <view wx:if="{{image}}" class="photo"><image src="{{image}}" mode="widthFix"/><view wx:for="{{selected.boxes}}" wx:key="id" class="box" style="{{item.style}}"/></view>
+  <view wx:if="{{selected}}" class="quote"><text selectable>{{selected.quote}}</text><view wx:if="{{selected.review}}" class="sub">小字复读有差异，请核对原图。</view></view>
+  <button wx:for="{{points}}" wx:key="id" class="pick {{selected.id===item.id?'selected':''}}" data-id="{{item.id}}" bindtap="select">{{item.title}} · {{item.value}}</button>
+  <view wx:if="{{!points.length}}" class="sub">已识别文字，未提取到分类条目。</view>
+  <button class="secondary" bindtap="toggleFull">{{showFull?'收起':'查看'}}识别全文</button><text wx:if="{{showFull}}" selectable>{{fullText}}</text>
+  <button wx:if="{{!offline}}" class="primary" bindtap="save">存档 / 加入每日计划</button></view>
+</view>

@@ -1,0 +1,7 @@
+{
+  "reference_images": 3341,
+  "holdout_images": 25,
+  "method": "对亮度小于221的像素包围框计算16×16差异哈希，与本地历史报告和原始数据图片逐一比较。",
+  "maximum_hamming_distance": 5,
+  "candidate_matches": 0
+}

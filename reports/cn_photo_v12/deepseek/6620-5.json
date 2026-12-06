@@ -1,0 +1,29 @@
+{
+  "id": "1ca3a8cc-8e2d-4a79-abe6-83f46469b7b3",
+  "object": "chat.completion",
+  "created": 1796483059,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"FREQ\",\"text\":\"一日2—3次\",\"evidence\":\"【用法用量】外用。一日2—3次，涂搽患处。\"},{\"label\":\"DURATION\",\"text\":\"1周\",\"evidence\":\"4. 连续使用一般不得超过1周，症状未见好转，请向医师咨询\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 73,
+    "total_tokens": 631,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "617f619d2801aff89451c7f81274019ee2142c5e63e6416b6bfbd43afcf786bc"
+}

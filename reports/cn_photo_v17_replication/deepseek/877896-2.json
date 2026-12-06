@@ -1,0 +1,29 @@
+{
+  "id": "a22aeb02-39a0-47ec-8ca4-78504f105581",
+  "object": "chat.completion",
+  "created": 1796486518,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10克\",\"evidence\":\"用法用量：开水冲服，一次10克\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"用法用量：开水冲服，一次10克，一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 58,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "9dd67afc521dd956f658a51fd6facd3efbe9a4c64988da6984ac8f8a1ce76399"
+}

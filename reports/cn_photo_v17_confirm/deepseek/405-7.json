@@ -1,0 +1,29 @@
+{
+  "id": "d3c0cd09-575d-4569-92e5-f00c340d2e96",
+  "object": "chat.completion",
+  "created": 1796485959,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4~5片\",\"evidence\":\"口服。一次4~5片\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"一日3次\"},{\"label\":\"DURATION\",\"text\":\"7天\",\"evidence\":\"7天为一疗程\"},{\"label\":\"DURATION\",\"text\":\"2~3个疗程\",\"evidence\":\"必要时可连服2~3个疗程\"},{\"label\":\"DURATION\",\"text\":\"3天\",\"evidence\":\"每疗程之间停药3天\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 113,
+    "total_tokens": 851,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "6fdde54bb1176b3094ad438678eda2e828b89cc4d3b0c35206fa01e008f3c8b9"
+}

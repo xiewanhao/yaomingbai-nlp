@@ -1,0 +1,29 @@
+{
+  "id": "784f6977-352c-4efb-b35f-64e2b3832a3c",
+  "object": "chat.completion",
+  "created": 1796483639,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1支\", \"evidence\": \"1-3岁：每日2次，每次1支\"}, {\"label\": \"FREQ\", \"text\": \"每日2次\", \"evidence\": \"1-3岁：每日2次\"}, {\"label\": \"DOSE\", \"text\": \"1支\", \"evidence\": \"4-17岁：每日3次，每次1支\"}, {\"label\": \"FREQ\", \"text\": \"每日3次\", \"evidence\": \"4-17岁：每日3次\"}, {\"label\": \"DOSE\", \"text\": \"1支\", \"evidence\": \"成人/孕妇/乳母：每日3次，每次1支\"}, {\"label\": \"FREQ\", \"text\": \"每日3次\", \"evidence\": \"成人/孕妇/乳母：每日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 190,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "1fe6d9f1e342ed369fb57ccc34010b9514b5fc9b350aea41410174878e245bcf"
+}

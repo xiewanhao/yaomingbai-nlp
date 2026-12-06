@@ -4,21 +4,39 @@
 
 模型权重、数据和环境均在本地。网络下载不要求上传训练语料，也不调用付费模型 API。
 
-## GitHub 备份与恢复
+## 课程交付与本机运行
 
-仓库内有前端、服务端、训练与评测代码、逐图报告和[课题汇报 PPT](docs/药明白_课题与进展汇报.pptx)。[当前中文模型复测报告](reports/photo_head_to_head/v11_confirmation/复测结果.txt)记录了 16 张新图上的数字命中情况。
+[下载 V17 完整交付包](https://github.com/xiewanhao/yaomingbai-nlp/releases/download/course-v17/yaomingbai-v17-course.zip) · [实验报告](docs/药明白_项目实验报告_V17_部署测试修订版_20261207.docx) · [部署与验收流程](docs/药明白_部署与验收操作流程_20261207.docx) · [课题汇报 PPT](docs/药明白_课题与进展汇报.pptx)
 
-模型和数据的发布标签为 `project-2026-12-05`。在 Releases 下载附件到同一个目录。只启动工作台时，下载 `models-yaomingbai-cn-photo-v11.zip`、`models-yaomingbai-ner-v2-silver-dev-b8.zip`、`models-yaozhidao-english-v5.zip`，用 Python 3.11 或更高版本执行以下命令。
+完整交付包内有前后端、运行所需的模型权重、教学样张、实验报告和部署流程。Windows 用户完整解压，在含有 `pyproject.toml` 的目录中运行：
 
 ```powershell
-python scripts/restore_release.py "D:/Downloads/yaomingbai-assets"
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install ".[web]"
+.\.venv\Scripts\python.exe scripts/serve_reader.py --photo-version 17 --port 8772
 ```
 
-GitHub 仅附中文照片 V11、中文文本 V2 和英文 V5 的推理权重。本地原工作台仍优先使用已安装的英文 V2，按本备份新装时自动使用 V5。
+打开[本机工作台](http://127.0.0.1:8772/preview/)注册演示账号。[课程展示页](https://xiewanhao.github.io/yaomingbai-nlp/)可直接核对预存样张。上传自己的图片需启动完整工作台。服务器配置在 [deploy/course](deploy/course)；小程序开发中的代码在 [miniprogram](miniprogram)，本次验收对象为网页。
 
-恢复模型、数据和评测记录时下载[清单](docs/release-manifest.json)内所有附件，在命令末尾加 `--all`。脚本会校验 SHA-256，再将文件恢复到训练和推理代码使用的目录。第三方语料和基础模型的来源、使用说明见 [DATA_SOURCES.md](DATA_SOURCES.md)。
+## 训练与评测材料
+
+源码在 [src](src)、[scripts](scripts)、[web](web)，自动化测试在 [tests](tests)。照片 V17 使用中文照片 V15 权重，另有中文文本模型、英文 V2 和 OCRv5 复核权重。43 张同图对照的逐图记录见[首批 25 张](reports/cn_photo_v17_confirm/)和[复验 18 张](reports/cn_photo_v17_replication/)。
+
+[本次 Release](https://github.com/xiewanhao/yaomingbai-nlp/releases/tag/course-v17) 另附 `v17-training-data.zip`，解压到项目根目录可恢复 V12、V13、V15 的处理后训练与验证数据。V15 训练配置、日志和选模记录在 [models/yaomingbai-cn-photo-v15](models/yaomingbai-cn-photo-v15/)。使用 Git 克隆源码的同学可从完整交付包复制 `models/` 至克隆目录运行推理。
+
+[历史数据发布](https://github.com/xiewanhao/yaomingbai-nlp/releases/tag/project-2026-12-05)保留原始语料、先前处理集、基准、标注与 API 评测附件；对应校验值见[历史清单](docs/release-manifest.json)，可用 `scripts/restore_release.py` 在独立目录恢复该快照。数据来源见 [DATA_SOURCES.md](DATA_SOURCES.md)。
 
 ## 拍照识别工作台
+
+### 个人账号与每日计划
+
+本机入口为 [药明白工作台](http://127.0.0.1:8772/)。首次打开选择“注册新账号”。重新打开或刷新页面需再次登录。账号的加盐密码摘要、会话摘要与按用户隔离的存档保存在 Windows 用户目录的 `%LOCALAPPDATA%\Yaomingbai\private\archive.sqlite3`。浏览器只在当前页面内存保存登录凭证。
+
+在“药品说明书识别”上传图片或粘贴文字后，点击“存档 / 加入每日计划”，核对药名、活性成分及用法原文。可仅存档，或按已经确认的医嘱记录每日时刻、餐时和用量。餐次工具可按实际用餐时刻及指定间隔计算参考时间。编辑、移出每日计划或删除药品后，时间表和综合提示同步更新。
+
+全部存档参与成分和说明书联用文字比对，仅每日计划内的药品参与饮食、生活和时间表汇总。警示区区分原文明令禁止、成分重复和待核对原文。覆盖范围取决于录入的说明书、核对后的成分与有限的别名和类别映射，并非完整的临床药物相互作用数据库。请勿根据无提示或时间先后自行决定能否合用。
+
+手机真机的 HTTPS 部署和验收步骤见[部署指南](deploy/course/README.md)。
 
 中文实拍图片的训练轮次、各批新图上的实体精确率与召回表现见[中文照片迭代验收](reports/中文照片迭代验收.md)。工作台根据输入来源选择中文模型，照片走实拍模型，手动粘贴文本走原中文模型。
 
@@ -28,6 +46,8 @@ GitHub 仅附中文照片 V11、中文文本 V2 和英文 V5 的推理权重。�
 .\.venv\Scripts\python.exe -m pip install -e ".[web]"
 .\.venv\Scripts\python.exe scripts/serve_reader.py
 ```
+
+默认启动时，如果本地已安装 V15 照片权重和 OCRv5，工作台会自动启用 V17。也可以指定版本和端口，运行 `.\.venv\Scripts\python.exe scripts/serve_reader.py --photo-version 17 --port 8772`，打开[照片识别 V17](http://127.0.0.1:8772/)。此版本使用本地 `models/yaomingbai-cn-photo-v15/best` 的 BERT-CRF 权重，以及 `models/base/rapidocr-v5/ch_PP-OCRv5_rec_server.onnx` 复读疑似缺字的数值行。只安装公开发布的 V11 照片权重时，默认启动命令会使用 V11。[RapidOCR 模型清单](https://rapidai.github.io/RapidOCRDocs/main/model_list/)
 
 服务默认监听本机的 8765 端口。终端显示地址后即可打开，演示期间保持服务运行；按 Ctrl+C 可停止。需要其他端口时可在启动命令后加 `--port 8766`，使用终端显示的新地址。
 
@@ -145,6 +165,16 @@ scripts/evaluate_chinese_content.py 忽略字符位置并归一化常见等价�
 第一版的七类跨度是 **silver_regex_v1 银标**。公开来源没有直接提供完全相同的七类人工 NER 标签，不能把派生标签称为人工金标准。留出集 F1 反映模型复现既定标注规范的能力，不能直接解读为真实用药事实正确率。
 
 切分先按药名族及完整说明书重复/近重复分组，再形成句段。跨集合完全相同、规范化相同和规定 SimHash 阈值内的近重复句段被过滤。具体数量及每类实体分布见 `data/processed/v1/manifest.json`。
+
+### 照片 OCR 的显卡加速
+
+在已安装 CUDA 12 版 PyTorch 的 Windows 服务主机上，可将 GPU 版 ONNX Runtime 安装到项目虚拟环境的独立目录，然后重启识别服务。
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install --only-binary=:all: --no-deps --target .venv/ocr-cuda onnxruntime-gpu==1.23.2
+```
+
+服务首次处理照片时为文字检测、方向分类、文字识别和小字复核选择设备。日志中的 `CUDAExecutionProvider` 表示对应模型启用了显卡。普通 CPU 环境仍可使用默认安装。在 PowerShell 中设置 `$env:YAOMINGBAI_OCR_DEVICE='cpu'` 后重启服务，可复测 CPU 基线。
 
 ## 后续人工标注和继续微调
 

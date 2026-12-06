@@ -1,0 +1,68 @@
+{
+  "totals": {
+    "v15": {
+      "tp": 13,
+      "fp": 1,
+      "fn": 9,
+      "exact": 0
+    },
+    "v16": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "exact": 2
+    },
+    "deepseek": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 1,
+      "exact": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "lactulose",
+      "n": 3,
+      "v15": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0
+      },
+      "v16": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0
+      }
+    },
+    {
+      "id": "kcl",
+      "n": 19,
+      "v15": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 8,
+        "exact": 0
+      },
+      "v16": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      },
+      "deepseek": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1
+      }
+    }
+  ]
+}

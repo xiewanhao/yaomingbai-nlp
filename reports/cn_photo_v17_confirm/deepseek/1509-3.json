@@ -1,0 +1,29 @@
+{
+  "id": "7575e97f-f6d0-490d-af0a-dd2e3431f6f8",
+  "object": "chat.completion",
+  "created": 1796485962,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1片\", \"evidence\": \"儿童，一次1片\"}, {\"label\": \"DOSE\", \"text\": \"300毫克\", \"evidence\": \"儿童，一次1片（以钙计：300毫克）\"}, {\"label\": \"DOSE\", \"text\": \"2片\", \"evidence\": \"成人，一次2片\"}, {\"label\": \"DOSE\", \"text\": \"600毫克\", \"evidence\": \"成人，一次2片（以钙计：600毫克）\"}, {\"label\": \"FREQ\", \"text\": \"1次\", \"evidence\": \"一日1次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 141,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2a0d44b4f9cf865fe0cb2ecf5c51b410140749b53be425529ae8f016dd012d5b"
+}

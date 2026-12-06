@@ -1,0 +1,9 @@
+yaomingbai.help {
+    reverse_proxy reader:7860 {
+        flush_interval -1
+    }
+}
+
+www.yaomingbai.help {
+    redir https://yaomingbai.help{uri} permanent
+}

@@ -1,0 +1,29 @@
+{
+  "id": "010bbc2d-ce71-4d82-86ed-48f902f7d56c",
+  "object": "chat.completion",
+  "created": 1796483091,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10~20毫升\",\"evidence\":\"12岁以上儿童及成人，一次10~20毫升\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"12岁以上儿童及成人，一次10~20毫升，一日3次\"},{\"label\":\"DOSE\",\"text\":\"3~5毫升\",\"evidence\":\"1-3岁 一次用量(毫升) 3~5\"},{\"label\":\"DOSE\",\"text\":\"5~7毫升\",\"evidence\":\"4-6岁 一次用量(毫升) 5~7\"},{\"label\":\"DOSE\",\"text\":\"7~9毫升\",\"evidence\":\"7-9岁 一次用量(毫升) 7~9\"},{\"label\":\"DOSE\",\"text\":\"9~11毫升\",\"evidence\":\"10-12岁 一次用量(毫升) 9~11\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"12岁以下儿童用量见下表 一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 209,
+    "total_tokens": 947,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "754b6cf19bfec81f64cf8de19147c383ea49de30a85c5ccdee87e09c0e1dc664"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "2021-4",
+  "original": "16丸",
+  "corrected": "8～10丸",
+  "reason": "放大同一原图后可读为一次8～10丸；原始标注误读。所有系统统一重新打分。",
+  "before_sha256": "eb0402cd7aacf89c4805ecfd9fbf2d3a8786f0d02b1e1ed1ef4a863331b8029a",
+  "after_sha256": "65b391eff05f3980f86874887a99e45ff4388b8ba093afa3af5ead79bcdbdc73"
+}

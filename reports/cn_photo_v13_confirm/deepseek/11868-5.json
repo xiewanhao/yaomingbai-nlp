@@ -1,0 +1,29 @@
+{
+  "id": "3fff82ad-2b6f-4d93-98a8-f31621f8f5a0",
+  "object": "chat.completion",
+  "created": 1796483650,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"0.5~1包\",\"evidence\":\"口服，成年人每次0.5~1包\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 52,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "152077e6c4ff923875187eb95453c12ee859415b86c1c30918f4c8d03d4b547e"
+}

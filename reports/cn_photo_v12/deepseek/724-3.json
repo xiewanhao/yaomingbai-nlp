@@ -1,0 +1,29 @@
+{
+  "id": "b18137ef-09f0-49ab-af9c-b5ffecc06955",
+  "object": "chat.completion",
+  "created": 1796483081,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"60～120丸\",\"evidence\":\"水蜜丸一次60～120丸(6克～12克)\"},{\"label\":\"DOSE\",\"text\":\"6克～12克\",\"evidence\":\"水蜜丸一次60～120丸(6克～12克)\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"一日2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 85,
+    "total_tokens": 823,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2a3a3cc36735e6d6425fb2b7bf1254f4bc18bda5ecb8ee704b279dc6e98a3f78"
+}

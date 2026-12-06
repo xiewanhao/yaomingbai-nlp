@@ -1,0 +1,29 @@
+{
+  "id": "03d96ab4-2adc-405a-8d54-c3ec30438370",
+  "object": "chat.completion",
+  "created": 1796484978,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1～2滴\", \"evidence\": \"一次1～2滴\"}, {\"label\": \"FREQ\", \"text\": \"3～5次\", \"evidence\": \"一日3～5次\"}]}\n```"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 63,
+    "total_tokens": 801,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2533e9fe28e497a6c43e4adae888e55f943f9537b2ade8a69f8481e2e10aa152"
+}

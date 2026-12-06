@@ -1,0 +1,29 @@
+{
+  "id": "6f8e57c9-2291-4391-9f4c-c369ff2482f6",
+  "object": "chat.completion",
+  "created": 1796485042,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"6克\",\"evidence\":\"用法用量】口服，一次6克，一日3次。\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"用法用量】口服，一次6克，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 59,
+    "total_tokens": 617,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "e4041ffd722c23835f1bd7c8f352d1487afb2f3b5f80e700c29c82dc48aae0ba"
+}

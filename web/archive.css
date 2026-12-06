@@ -1,0 +1,35 @@
+#authGate[hidden],#signedIn[hidden],#readerPane[hidden],#archivePane[hidden],#regimenFields[hidden] {display:none}
+.account-card,.plan-block,#medicineDialog {background:var(--card);border:1px solid var(--line);border-radius:16px}
+.account-card {max-width:430px;margin:5vh auto;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}
+.account-card h1,.patient-title h1 {font-family:var(--serif);line-height:1.25}
+.account-card p,.subtle,.advice-item small {color:var(--muted);font-size:14px}
+.account-card form {display:grid;gap:12px;margin-top:20px}
+.account-card label,#medicineForm label {display:grid;gap:4px;font-weight:600;font-size:14px}
+.account-card input,#medicineForm input:not([type=checkbox]),#medicineForm select,#medicineForm textarea {width:100%;min-width:0;box-sizing:border-box;font:inherit;background:white;color:var(--ink);padding:9px;border:1px solid var(--line);border-radius:7px}
+.patient-nav,.patient-title,.medicine-actions {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.patient-nav {margin:0 0 20px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.patient-nav button {font-size:14px}.patient-nav button[aria-current=page] {background:var(--green);color:white}
+#signedName {margin-left:auto;overflow-wrap:anywhere}
+.patient-title {justify-content:space-between;margin-bottom:16px}
+.patient-columns {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.patient-columns>div {min-width:0}
+.plan-block,.drug-alert {margin-bottom:18px;padding:clamp(16px,3vw,26px);overflow-wrap:anywhere}
+.plan-block h2,.drug-alert h2 {font:700 21px/1.4 var(--serif);margin:0 0 12px}
+.plan-block h3 {font-size:16px;margin:0 0 4px}
+.medicine-item,.advice-group,.time-list li {border-top:1px solid var(--line-soft);padding:12px 0}
+.medicine-actions {margin-top:8px}.medicine-actions button {padding:4px 11px;font-size:14px}
+.time-list li {display:flex;gap:14px}.time-list time {color:var(--green);font-weight:700;font-variant-numeric:tabular-nums}
+.advice-item {margin-top:8px}.advice-item small {display:block}
+.drug-alert {color:#7b231d;background:#fff1ec;border:2px solid #a43e2e;border-radius:14px}
+.drug-alert>div+div {border-top:1px solid #e9b7aa;margin-top:9px;padding-top:9px}
+.high-risk strong,.warning-text,#medicineError,#authMessage {color:#922b20}
+.food-idea {border-top:1px solid var(--line);padding-top:10px}
+#medicineDialog {max-width:min(560px,96vw);width:100%;padding:20px;max-height:88vh;color:var(--ink)}
+#medicineForm {display:grid;gap:12px}#medicineForm details {padding:8px;border:1px solid var(--line);border-radius:6px}
+#medicineForm summary {cursor:pointer}#medSource {white-space:pre-wrap;max-height:170px;overflow:auto}
+#medDirections {font-size:14px;padding:8px;background:var(--mint);border-radius:6px}
+#regimenFields {display:grid;gap:10px}#medicineForm .check-line,#medicineForm .anchor-line {display:flex;align-items:center;gap:8px}
+#mealAnchors {display:grid;gap:6px;margin:8px 0}
+#medicineDialog button {display:inline-block;margin:0}#medicineDialog .guide-head {display:flex;justify-content:space-between}
+#archiveMessage:not(:empty) {margin-bottom:12px}
+@media(max-width:700px){.patient-columns{grid-template-columns:1fr;gap:0}.patient-nav{gap:5px}.patient-nav button{padding:6px}.patient-title h1{font-size:26px}.account-card{margin:20px auto}.patient-title button{font-size:14px}}

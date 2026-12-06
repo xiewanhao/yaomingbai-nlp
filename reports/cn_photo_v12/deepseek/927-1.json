@@ -1,0 +1,29 @@
+{
+  "id": "d2f3e3a6-d282-4847-bc6d-5df4cd40c532",
+  "object": "chat.completion",
+  "created": 1796483053,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1~2粒\",\"evidence\":\"成人一次1~2粒\"},{\"label\":\"FREQ\",\"text\":\"早晚各1次\",\"evidence\":\"成人一次1~2粒，早晚各1次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 55,
+    "total_tokens": 613,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "930ccf50cc8465d8875e641f885357ca48540451aa9037b2fcbe640a658533aa"
+}

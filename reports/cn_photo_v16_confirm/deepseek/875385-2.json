@@ -1,0 +1,29 @@
+{
+  "id": "33a459e6-9ca4-4830-9efd-b210ad458c4c",
+  "object": "chat.completion",
+  "created": 1796485413,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1袋（6克）\",\"evidence\":\"一次1袋（6克）\"},{\"label\":\"FREQ\",\"text\":\"2～3次\",\"evidence\":\"一日2～3次\"},{\"label\":\"DURATION\",\"text\":\"\",\"evidence\":\"\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 65,
+    "total_tokens": 803,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "697cfa532f5f84de0073e87e7601562c43ee929170b1c7bc717698f6ee34bc08"
+}

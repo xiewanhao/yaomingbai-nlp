@@ -1,0 +1,29 @@
+{
+  "id": "a5be1a41-c475-41b7-86d8-900439bb59aa",
+  "object": "chat.completion",
+  "created": 1796485394,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"FREQ\", \"text\": \"一日2～3次\", \"evidence\": \"外用，喷于患处，一日2～3次。\"}, {\"label\": \"DURATION\", \"text\": \"1～2周\", \"evidence\": \"疗程1～2周。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 69,
+    "total_tokens": 807,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "e2a983505879d3d4b2aa02dd69a231fe618841f82b4da6d58d459e4eea19a9f8"
+}

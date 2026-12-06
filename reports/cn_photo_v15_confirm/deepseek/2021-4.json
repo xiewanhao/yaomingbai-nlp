@@ -1,0 +1,29 @@
+{
+  "id": "396fe9d8-3091-4cce-8315-d6256a70bd6e",
+  "object": "chat.completion",
+  "created": 1796484986,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"8～10丸\",\"evidence\":\"【用法用量】口服。一次8～10丸，一日3次。\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"【用法用量】口服。一次8～10丸，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 67,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7f12171793fcb1129680c6e3999338a2ab393f520c2ccc2aa3719e029c30e8c6"
+}

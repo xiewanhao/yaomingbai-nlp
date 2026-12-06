@@ -1,0 +1,29 @@
+{
+  "id": "83f9f0df-101b-43da-8d8f-b6e3550015fe",
+  "object": "chat.completion",
+  "created": 1796485961,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"9～15克\",\"evidence\":\"【用法用量】口服。一次9～15克\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"【用法用量】口服。一次9～15克，一日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 63,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "89b0ad0c1bb2e21cb3891a2abe17dc90667343b5a35da1709856247aa54d903c"
+}

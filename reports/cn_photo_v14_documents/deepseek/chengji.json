@@ -1,0 +1,29 @@
+{
+  "id": "bdbf8b18-5e9b-4935-ac36-a987982c6c98",
+  "object": "chat.completion",
+  "created": 1796484407,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4毫升\",\"evidence\":\"1-3岁，体重10-15公斤，一次用量4毫升\"},{\"label\":\"DOSE\",\"text\":\"5毫升\",\"evidence\":\"4-6岁，体重16-21公斤，一次用量5毫升\"},{\"label\":\"DOSE\",\"text\":\"8毫升\",\"evidence\":\"7-9岁，体重22-27公斤，一次用量8毫升\"},{\"label\":\"DOSE\",\"text\":\"10毫升\",\"evidence\":\"10-12岁，体重28-32公斤，一次用量10毫升\"},{\"label\":\"DURATION\",\"text\":\"间隔4-6小时\",\"evidence\":\"若持续疼痛或发热，可间隔4-6小时重复用药1次\"},{\"label\":\"FREQ\",\"text\":\"24小时不超过4次\",\"evidence\":\"24小时不超过4次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 178,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 346
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "4df4efd4f66b07f9195480aad057f22381906eff02c936652b295ae0cf03b635"
+}

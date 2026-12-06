@@ -1,0 +1,294 @@
+[
+  {
+    "id": "cspc",
+    "file": "cspc.png",
+    "drug": "布洛芬颗粒",
+    "page": "https://www.e-cspc.com/upload/神经系统药品/files/0.2g布洛芬颗粒说明书.pdf",
+    "url": "https://www.e-cspc.com/upload/神经系统药品/files/0.2g布洛芬颗粒说明书.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      39,
+      350,
+      452,
+      405
+    ],
+    "pdf_sha256": "fdf446bc69916faf70c7f46fc84d5839c97a8c58c5e20307bc8b1eb00d9cdaf6",
+    "sha256": "5c7859b5f4512ebaba591c401a6096837b08f9270cad3029058c143a94260680",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "0.5包"
+      },
+      {
+        "label": "DOSE",
+        "text": "1包"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  },
+  {
+    "id": "chengji",
+    "file": "chengji.png",
+    "drug": "布洛芬混悬液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241025/0fe0531acdaa1687c66c736c3306ba00.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241025/0fe0531acdaa1687c66c736c3306ba00.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      27,
+      183,
+      316,
+      269
+    ],
+    "pdf_sha256": "a0cc2abd6c19ed6cae8d4527ddd29adb7ec94ae19d07de307264aaa561948f9a",
+    "sha256": "4df4efd4f66b07f9195480aad057f22381906eff02c936652b295ae0cf03b635",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "4毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "5毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "8毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "间隔4~6小时重复用药1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "24小时不超过4次"
+      }
+    ]
+  },
+  {
+    "id": "hospital",
+    "file": "hospital.png",
+    "drug": "布洛芬缓释胶囊",
+    "page": "https://www.sustech-hospital.cn/UploadFiles/jyzn/2025/3/布洛芬缓释胶囊说明书.pdf",
+    "url": "https://www.sustech-hospital.cn/UploadFiles/jyzn/2025/3/布洛芬缓释胶囊说明书.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      65,
+      274,
+      360,
+      315
+    ],
+    "pdf_sha256": "1d4c3da1441a40e94600bc37ecabe35fdd7f56e6003a5a0f8ef974ebb2443090",
+    "sha256": "b9055ba0cd8af8f4d0ac8318196fc0f1a551c1ea06faf9290822c8c1d3fe6657",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "1粒"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "FREQ",
+        "text": "早晚各一次"
+      }
+    ]
+  },
+  {
+    "id": "amox",
+    "file": "amox.png",
+    "drug": "阿莫西林颗粒",
+    "page": "https://www.e-cspc.com/upload/抗感染药品/files/0.125g阿莫颗粒说明书.pdf",
+    "url": "https://www.e-cspc.com/upload/抗感染药品/files/0.125g阿莫颗粒说明书.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      70,
+      477,
+      448,
+      586
+    ],
+    "pdf_sha256": "37cc285f8e6bbaabe95f98e7542f8d4e191571833ab8b896e95edf567bb7aa08",
+    "sha256": "93ae759685b5e532ba366e115e798c7e51045a8940a7ad40322a154926c5f299",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "0.5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "4袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "4g"
+      },
+      {
+        "label": "DOSE",
+        "text": "32袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "20~40mg/kg"
+      },
+      {
+        "label": "DOSE",
+        "text": "50mg"
+      },
+      {
+        "label": "DOSE",
+        "text": "30mg/kg"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.25~0.5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "2~4袋"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.25~0.5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "2~4袋"
+      },
+      {
+        "label": "FREQ",
+        "text": "每6~8小时1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "每8小时1次"
+      },
+      {
+        "label": "FREQ",
+        "text": "每12小时"
+      },
+      {
+        "label": "FREQ",
+        "text": "每24小时"
+      }
+    ]
+  },
+  {
+    "id": "carbo",
+    "file": "carbo.png",
+    "drug": "羧甲司坦口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/076a867ac4cc67cd7e283757121aa174.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/076a867ac4cc67cd7e283757121aa174.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      17,
+      326,
+      344,
+      358
+    ],
+    "pdf_sha256": "3b6677472115968db79c67745dce7e4add857e52c948a891028193fca4aa9ddf",
+    "sha256": "4b204618529d6313b48c494f54c91f7011e89a79b7a2ad542f3423cb2d56baeb",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "5ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "10ml"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日4次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      }
+    ]
+  },
+  {
+    "id": "ambro",
+    "file": "ambro.png",
+    "drug": "氨溴特罗口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/44bfa86c2cedf2d3aad77e2893353861.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/44bfa86c2cedf2d3aad77e2893353861.pdf",
+    "page_number": 1,
+    "crop_in_720px_preview": [
+      40,
+      332,
+      193,
+      412
+    ],
+    "pdf_sha256": "01b0ebae40d5d5a35ca2e8b6ae944d96d31310b246d8d915cf92309ec2a940f2",
+    "sha256": "2c4320b648489756c4f94baf505e1b9a81c1a24ef23bfbfbcb525a4747453e47",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "2.5~15ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "2.5ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "5.0ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "7.5ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "10.0ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "15.0ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "20ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "10ml"
+      },
+      {
+        "label": "DOSE",
+        "text": "20ml"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日2~3次"
+      },
+      {
+        "label": "FREQ",
+        "text": "一日3次"
+      },
+      {
+        "label": "DURATION",
+        "text": "最初2~3天"
+      }
+    ]
+  }
+]

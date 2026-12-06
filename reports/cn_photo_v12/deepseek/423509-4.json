@@ -1,0 +1,29 @@
+{
+  "id": "9beab6e1-7d12-4b30-b6f5-a254e5888502",
+  "object": "chat.completion",
+  "created": 1796483061,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4粒\",\"evidence\":\"【用法用量】口服。一次4粒，一日3次，2周为一疗程。\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"【用法用量】口服。一次4粒，一日3次，2周为一疗程。\"},{\"label\":\"DURATION\",\"text\":\"2周\",\"evidence\":\"【用法用量】口服。一次4粒，一日3次，2周为一疗程。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 103,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "577dbfc4e67d1246eba8f4884cb6b59398a5e7b9a1fe0beaf9eacfe739b1ecba"
+}

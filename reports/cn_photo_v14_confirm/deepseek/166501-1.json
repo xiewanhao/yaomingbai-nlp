@@ -1,0 +1,29 @@
+{
+  "id": "2bf650e9-b3de-4cad-8c65-4e9e7b358cae",
+  "object": "chat.completion",
+  "created": 1796484178,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"2.5~5毫升\",\"evidence\":\"一岁以内一次2.5~5毫升\"},{\"label\":\"DOSE\",\"text\":\"5~10毫升\",\"evidence\":\"一岁至二岁一次5~10毫升\"},{\"label\":\"DOSE\",\"text\":\"10~15毫升\",\"evidence\":\"三岁至七岁一次10~15毫升\"},{\"label\":\"DOSE\",\"text\":\"15~20毫升\",\"evidence\":\"七岁至十二岁一次15~20毫升\"},{\"label\":\"FREQ\",\"text\":\"一日3~4次\",\"evidence\":\"一日3~4次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 134,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "308a3cbe1bb71088059ea6ef945431cf0c5655d01348af35606c550f730e5084"
+}

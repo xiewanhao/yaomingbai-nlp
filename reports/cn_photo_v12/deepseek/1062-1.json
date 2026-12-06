@@ -1,0 +1,29 @@
+{
+  "id": "f046a6e3-549d-40b2-8c1f-5008d9785a19",
+  "object": "chat.completion",
+  "created": 1796483079,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"0.2克\",\"evidence\":\"用法用量：含服。一次0.2克（一小药匙）\"},{\"label\":\"FREQ\",\"text\":\"3～6次\",\"evidence\":\"用法用量：含服。一次0.2克（一小药匙），一日3～6次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 75,
+    "total_tokens": 633,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "10618b887a2f6b3122f872f788b73b6f8cd03e25ef44421df4c6e927a4e86091"
+}

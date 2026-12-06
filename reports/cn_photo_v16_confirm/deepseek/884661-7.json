@@ -1,0 +1,29 @@
+{
+  "id": "aa6637c6-36f3-4a2c-9313-5db432d1e524",
+  "object": "chat.completion",
+  "created": 1796485402,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"0.5-1片\",\"evidence\":\"6岁以上儿童一次0.5-1片\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"6岁以上儿童一次0.5-1片；成人一次1-2片，一日3次。详见说明书。\"},{\"label\":\"DOSE\",\"text\":\"1-2片\",\"evidence\":\"成人一次1-2片\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"成人一次1-2片，一日3次。详见说明书。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 124,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "c166451dfff61dd18741f3bd891b21086dc55eb9573885a51b7f96831e91313f"
+}

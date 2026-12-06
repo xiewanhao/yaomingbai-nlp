@@ -1,0 +1,29 @@
+{
+  "id": "6ccb43a7-f471-48e5-a29c-dd1c46ea70ea",
+  "object": "chat.completion",
+  "created": 1796485935,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"45丸\",\"evidence\":\"水蜜丸一次45丸\"},{\"label\":\"DOSE\",\"text\":\"9克\",\"evidence\":\"(9克)\"},{\"label\":\"FREQ\",\"text\":\"2次\",\"evidence\":\"一日2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 60,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7512cc23eea3df99d85d83127d06c13741898fa2fb78390c9d2caeb743dbef79"
+}

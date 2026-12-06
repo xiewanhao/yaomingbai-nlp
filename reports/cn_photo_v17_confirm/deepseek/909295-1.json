@@ -1,0 +1,29 @@
+{
+  "id": "d0349a60-fd9f-497d-a48d-631c46e72a90",
+  "object": "chat.completion",
+  "created": 1796485946,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"适量\",\"evidence\":\"用法用量：局部外用，取适量本品涂于患处\"},{\"label\":\"FREQ\",\"text\":\"每日早晚各1次\",\"evidence\":\"每日早晚各1次\"},{\"label\":\"DURATION\",\"text\":\"2-4周\",\"evidence\":\"治疗皮炎、湿疹时，疗程2-4周\"},{\"label\":\"DURATION\",\"text\":\"不超过4周\",\"evidence\":\"治疗炎症性真菌性疾病应持续至炎症反应消退，疗程不超过4周\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 114,
+    "total_tokens": 852,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7c0df0ecf8ee4c5f4373077be5cb489cd95e1b8e818ef99ba9c2622a079a906c"
+}

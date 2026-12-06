@@ -1,0 +1,508 @@
+{
+  "totals": {
+    "local": {
+      "tp": 13,
+      "fp": 3,
+      "fn": 4,
+      "exact": 13
+    },
+    "deepseek": {
+      "tp": 16,
+      "fp": 4,
+      "fn": 1,
+      "exact": 14
+    },
+    "v12": {
+      "tp": 17,
+      "fp": 1,
+      "fn": 0,
+      "exact": 15
+    }
+  },
+  "rows": [
+    {
+      "id": "2331-1",
+      "drug": "前列通片",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "75355-7",
+      "drug": "葡萄糖酸锌口服溶液",
+      "gold": 6,
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact": 0,
+        "missing": [
+          "DOSE 10~15",
+          "DOSE 15~20",
+          "DOSE 20~25",
+          "DOSE 25~30"
+        ],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "3223-1",
+      "drug": "维胺酯胶囊",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "1765-2",
+      "drug": "多维元素片(29)",
+      "gold": 1,
+      "local": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "FREQ 1"
+        ]
+      },
+      "v12": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "50509-3",
+      "drug": "还少胶囊",
+      "gold": 2,
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "6904-1",
+      "drug": "阿德福韦酯片",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "196-5",
+      "drug": "多维元素片(21)",
+      "gold": 2,
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "DOSE 2"
+        ],
+        "extra": [
+          "DOSE 1~2",
+          "FREQ 1",
+          "FREQ 1"
+        ]
+      },
+      "v12": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "623-0",
+      "drug": "葡萄糖酸氯己定软膏",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 10"
+        ]
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "166527-5",
+      "drug": "碳酸钙D3咀嚼片(Ⅱ)",
+      "gold": 4,
+      "local": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "11267-2",
+      "drug": "脑立清丸",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "183108-1",
+      "drug": "贞芪扶正胶囊",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 48",
+          "DOSE 48"
+        ]
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 48~48"
+        ]
+      }
+    },
+    {
+      "id": "53745-1",
+      "drug": "转移因子口服溶液",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "903833-1",
+      "drug": "阿司匹林肠溶片",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "18378-1",
+      "drug": "枸橼酸莫沙必利片",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "4478-5",
+      "drug": "香砂六君丸",
+      "gold": 2,
+      "local": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "73440-1",
+      "drug": "恩替卡韦分散片",
+      "gold": 0,
+      "local": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v12": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    }
+  ]
+}

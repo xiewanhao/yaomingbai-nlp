@@ -1,0 +1,112 @@
+[
+  {
+    "id": "lactulose",
+    "file": "lactulose.png",
+    "drug": "乳果糖口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/a7f8954df3f3b43d2fa6dd96614aec44.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/a7f8954df3f3b43d2fa6dd96614aec44.pdf",
+    "pdf_sha256": "dfbb8916de5e538cff3d0a7e546b7725edeef15fe5492b60a7f7401c83ad34b5",
+    "sha256": "be48f9eb8984cc509443d5c67fd464569d088c50f30fd0ed079ad5ef999fb03c",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "30毫升"
+      },
+      {
+        "label": "DOSE",
+        "text": "10~25毫升"
+      },
+      {
+        "label": "FREQ",
+        "text": "早餐时一次"
+      }
+    ]
+  },
+  {
+    "id": "kcl",
+    "file": "kcl.png",
+    "drug": "氯化钾口服溶液",
+    "page": "https://www.chengjipharm.com/upload/portal/20241010/05ba3ba466fbbbed9876b7614aefbbac.pdf",
+    "url": "https://www.chengjipharm.com/upload/portal/20241010/05ba3ba466fbbbed9876b7614aefbbac.pdf",
+    "pdf_sha256": "ecee0e8a084d24f112ccfaf8fcadb171190904b9b9e51da5276740c6c84dc245",
+    "sha256": "f2b12c62391678c78dfda522cc9c1a5995f1f0b0653f841baca42c99e1ec6c08",
+    "entities": [
+      {
+        "label": "DOSE",
+        "text": "0.5~1.5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "6.7~20mmol"
+      },
+      {
+        "label": "DOSE",
+        "text": "6g"
+      },
+      {
+        "label": "DOSE",
+        "text": "80mmol"
+      },
+      {
+        "label": "DOSE",
+        "text": "15g"
+      },
+      {
+        "label": "DOSE",
+        "text": "200mmol"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.15~0.3g/kg/天"
+      },
+      {
+        "label": "DOSE",
+        "text": "2~4mmol/kg/天"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.075g/kg"
+      },
+      {
+        "label": "DOSE",
+        "text": "1mmol/kg"
+      },
+      {
+        "label": "DOSE",
+        "text": "3g"
+      },
+      {
+        "label": "DOSE",
+        "text": "40mmol"
+      },
+      {
+        "label": "DOSE",
+        "text": "7.5g"
+      },
+      {
+        "label": "DOSE",
+        "text": "100mmol"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.075g/kg/天"
+      },
+      {
+        "label": "DOSE",
+        "text": "1mmol/kg/天"
+      },
+      {
+        "label": "DOSE",
+        "text": "0.225g/kg/天"
+      },
+      {
+        "label": "DOSE",
+        "text": "3mmol/kg/天"
+      },
+      {
+        "label": "FREQ",
+        "text": "每日1~3次"
+      }
+    ]
+  }
+]

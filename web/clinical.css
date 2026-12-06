@@ -1,0 +1,113 @@
+:root {
+  --sans: "Inter","Microsoft YaHei UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif: var(--sans);
+  --paper:#f5f8fa; --card:#fff; --ink:#102d49; --muted:#4f6475;
+  --green:#123856; --green-2:#23516a; --mint:#e4f3f4;
+  --line:#c8d5dc; --line-soft:#dbe5e9; --apricot:#f89142; --apricot-soft:#ffeadb;
+  --shadow:0 8px 32px -22px #15395455;
+  --action:#ff9a4e;
+}
+html {background:var(--paper)}
+.masthead {background:#fff;border-top:4px solid var(--ink);border-bottom-color:var(--line-soft)}
+.mast-inner,main,.foot {width:min(1224px,calc(100% - 80px))}
+.mast-inner {min-height:68px}
+.brand {gap:10px}
+.brand-name {letter-spacing:-.065em;font-weight:750}
+.brand-mark {border-radius:9px;background:var(--ink);box-shadow:none}
+.brand-mark::before {background:linear-gradient(white 50%,var(--action) 50%)}
+.local-badge {background:transparent;color:var(--muted)}
+.local-badge i {background:#107a78;box-shadow:none}
+main {padding-block:24px 52px}
+button {border-radius:8px}
+button:hover {background:#eaf2f5;border-color:#a8c0ce}
+button:active {transform:translateY(1px)}
+button:focus-visible,summary:focus-visible,input:focus-visible {outline:3px solid #16789b;outline-offset:3px}
+.primary,.primary:hover {color:#252018;border-color:transparent;box-shadow:none}
+.primary {background:var(--action)}
+.primary:hover {background:#ffad72;transform:translateY(-1px)}
+.primary:active {transform:translateY(1px)}
+.account-card {display:grid;grid-template-columns:1.22fr 1fr;max-width:1120px;padding:0;margin:clamp(12px,6vh,64px) auto;border-radius:18px;overflow:hidden;box-shadow:0 24px 64px -44px #14374b77;min-height:530px}
+.login-cover,.patient-title {background-color:#c3e7eb;background-image:url('/clinical-still.webp');background-size:cover;background-position:center}
+.login-cover {display:flex;flex-direction:column;justify-content:space-between;padding:clamp(32px,4vw,65px);position:relative}
+.account-card .cover-title {color:var(--ink);font:760 clamp(42px,4.9vw,74px)/1.15 var(--sans);letter-spacing:-.065em}
+.account-card .cover-caption {color:#153b4b;font-weight:600;font-size:15px;width:fit-content;background:#d8f2f3e8;padding:6px 10px;border-radius:4px}
+.login-panel {align-self:center;padding:clamp(28px,5.5vw,86px)}
+.login-panel h1 {font-size:clamp(27px,2.5vw,36px);letter-spacing:-.065em;margin-bottom:8px}
+.login-panel form {gap:12px;margin-top:30px}
+.login-panel label {gap:6px}
+.login-panel input {padding:12px 14px;border-radius:6px;background:#fcfdfe}
+.login-panel .password-field {position:relative;margin-top:-7px}
+.password-field input {padding-right:64px}
+.password-field button {position:absolute;right:4px;top:50%;transform:translateY(-50%);background:transparent;border:0;font-size:13px;color:var(--muted)}
+#authMessage:empty {display:none}
+#authSubmit {min-height:46px}
+.patient-nav {background:transparent;border-bottom:1px solid var(--line);gap:5px;margin-bottom:20px;padding-bottom:8px}
+.patient-nav button {background:transparent;border-color:transparent}
+.patient-nav button[aria-current=page] {background:var(--ink)}
+.patient-title {position:relative;isolation:isolate;overflow:hidden;min-height:245px;margin:0 0 24px;padding:32px 42px;border-radius:15px;background-position:right 48%;background-size:66% auto;background-repeat:no-repeat}
+.patient-title::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#c3e7eb 30%,transparent 55%)}
+.archive-date {font-size:14px;color:#244d62;font-weight:600}
+.patient-title h1 {font-size:clamp(32px,3.6vw,52px);letter-spacing:-.06em;margin:5px 0 6px}
+.archive-overview {color:#23485b;font-size:15px}
+#scanNext {margin-top:20px;padding:10px 19px}
+.patient-columns {grid-template-columns:minmax(0,1.38fr) minmax(270px,.82fr);gap:24px}
+.archive-switch {display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.archive-switch button {border:0;border-radius:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);font-weight:600;padding:10px 18px}
+.archive-switch button[aria-pressed=true] {border-color:var(--ink);color:var(--ink)}
+.plan-block {border-radius:12px;padding:22px 24px;box-shadow:none}
+.plan-block[hidden] {display:none}
+.archive-switch ~ .plan-block h2 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.time-list li {gap:24px;align-items:baseline}
+.time-list time {font:650 25px/1.3 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.time-list li:first-child,.medicine-item:first-child {border-top:0}
+.medicine-actions button {min-height:38px}
+.advice-panel {background:#ebf4f6;border-color:#d6e6eb}
+.advice-panel summary {font-weight:700;font-size:20px;cursor:pointer}
+.advice-panel details[open] summary {margin-bottom:14px}
+.drug-alert {border-width:1px;border-left-width:5px;background:#fff4f2;color:#75281f}
+#home {gap:clamp(24px,4vw,56px);padding:clamp(16px,3vw,42px);border:1px solid var(--line-soft);border-radius:15px;background:white}
+.intake h1 {font-size:clamp(35px,3.6vw,54px);letter-spacing:-.065em}
+.lead {margin-top:12px}
+.upload-zone {border-color:#97b9c8;background:#f3f9fa;box-shadow:none}
+.intake.dragging .upload-zone {background:#d7f1f5;border-color:#167898}
+.specimen {border-radius:12px;box-shadow:none}
+.specimen::before {display:none}
+.sample-photo {border-radius:6px}
+.sample-run,.sample-run:hover {background:#e5f3f4}
+.progress li[aria-current=step] {color:var(--ink)}
+.workspace>section,#medicineDialog,dialog {border-radius:12px}
+.foot {color:var(--muted)}
+@media (prefers-reduced-motion:no-preference) {
+  .account-card,.patient-page:not([hidden]),#readerPane:not([hidden]),.plan-block:not([hidden]),dialog[open] {animation:panel-in .24s ease-out both}
+  @keyframes panel-in {from {opacity:0;transform:translateY(5px)} to {opacity:1;transform:translateY(0)}}
+}
+@media (max-width:800px) {
+  .mast-inner,main,.foot {width:calc(100% - 36px)}
+  .account-card {grid-template-columns:1fr 1fr;min-height:440px}
+  .login-panel {padding:26px}
+  .patient-title {padding:26px;min-height:220px}
+}
+@media (max-width:700px) {
+  .masthead {position:static}
+  .mast-inner {min-height:52px}
+  main {padding-top:12px}
+  .account-card {grid-template-columns:1fr;margin:5px 0 18px}
+  .login-cover {min-height:156px;padding:18px 24px;background-position:center 45%}
+  .account-card .cover-title {font-size:35px}
+  .account-card .cover-caption {font-size:12px;padding:3px 6px}
+  .login-panel {padding:23px}
+  .login-panel form {margin-top:18px}
+  .patient-nav {gap:3px;flex-wrap:wrap;margin-bottom:12px}
+  .patient-nav button {padding:8px 7px;min-height:40px}
+  #signedName {font-size:12px;max-width:22%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .patient-title {padding:20px 15px;min-height:182px;background-size:auto 100%;background-position:calc(100% + 100px) center}
+  .patient-title::before {background:linear-gradient(90deg,#c3e7eb 28%,#c3e7ebec 48%,transparent 82%)}
+  .patient-title h1 {font-size:31px}
+  .archive-overview {font-size:13px}
+  #scanNext {margin-top:14px}
+  .patient-columns {display:block}
+  .plan-block {padding:18px}
+  #home {grid-template-columns:1fr;gap:22px;padding:18px}
+  .upload-zone {padding:12px}.action {min-height:44px}
+  .time-list li {gap:14px}
+}

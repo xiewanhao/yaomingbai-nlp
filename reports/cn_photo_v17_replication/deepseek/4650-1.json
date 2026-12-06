@@ -1,0 +1,29 @@
+{
+  "id": "f0486977-62d1-4197-aebb-8bb60446ca8d",
+  "object": "chat.completion",
+  "created": 1796486522,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"一片\",\"evidence\":\"成人、乘车（船、机）前半小时服一片\"},{\"label\":\"FREQ\",\"text\":\"4-5小时后再服一片\",\"evidence\":\"必要时4-5小时后再服一片\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 58,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "11337466bd2dca5f5fb47021cefe20d04a8851a18209439c05095e71918ae0cb"
+}

@@ -1,0 +1,182 @@
+{
+  "豆包 Seed 2.1 Lite": {
+    "samples": 3600,
+    "positive_samples": 1223,
+    "exact_positive_samples": 638,
+    "exact_positive_rate": 0.5216680294358136,
+    "overall": {
+      "matched": 2436,
+      "reference": 2771,
+      "predicted": 4816,
+      "target_hit_rate": 0.8791050162396247,
+      "precision": 0.5058139534883721
+    },
+    "fields": {
+      "DOSE": {
+        "matched": 1058,
+        "reference": 1255,
+        "predicted": 2312,
+        "target_hit_rate": 0.8430278884462151,
+        "precision": 0.45761245674740486
+      },
+      "FREQ": {
+        "matched": 1090,
+        "reference": 1179,
+        "predicted": 1614,
+        "target_hit_rate": 0.9245122985581001,
+        "precision": 0.6753407682775713
+      },
+      "DURATION": {
+        "matched": 288,
+        "reference": 337,
+        "predicted": 890,
+        "target_hit_rate": 0.8545994065281899,
+        "precision": 0.3235955056179775
+      }
+    }
+  },
+  "DeepSeek Flash": {
+    "samples": 3600,
+    "positive_samples": 1223,
+    "exact_positive_samples": 652,
+    "exact_positive_rate": 0.5331152902698283,
+    "overall": {
+      "matched": 2551,
+      "reference": 2771,
+      "predicted": 5190,
+      "target_hit_rate": 0.9206062793215446,
+      "precision": 0.49152215799614646
+    },
+    "fields": {
+      "DOSE": {
+        "matched": 1141,
+        "reference": 1255,
+        "predicted": 2676,
+        "target_hit_rate": 0.9091633466135458,
+        "precision": 0.4263826606875934
+      },
+      "FREQ": {
+        "matched": 1138,
+        "reference": 1179,
+        "predicted": 1683,
+        "target_hit_rate": 0.9652247667514843,
+        "precision": 0.6761734997029115
+      },
+      "DURATION": {
+        "matched": 272,
+        "reference": 337,
+        "predicted": 831,
+        "target_hit_rate": 0.8071216617210683,
+        "precision": 0.32731648616125153
+      }
+    }
+  },
+  "BERT-CRF": {
+    "samples": 3600,
+    "positive_samples": 1223,
+    "exact_positive_samples": 1184,
+    "exact_positive_rate": 0.9681112019623875,
+    "overall": {
+      "matched": 2758,
+      "reference": 2771,
+      "predicted": 2813,
+      "target_hit_rate": 0.9953085528690003,
+      "precision": 0.9804479203697121
+    },
+    "fields": {
+      "DOSE": {
+        "matched": 1249,
+        "reference": 1255,
+        "predicted": 1275,
+        "target_hit_rate": 0.9952191235059761,
+        "precision": 0.9796078431372549
+      },
+      "FREQ": {
+        "matched": 1179,
+        "reference": 1179,
+        "predicted": 1190,
+        "target_hit_rate": 1.0,
+        "precision": 0.9907563025210084
+      },
+      "DURATION": {
+        "matched": 330,
+        "reference": 337,
+        "predicted": 348,
+        "target_hit_rate": 0.9792284866468842,
+        "precision": 0.9482758620689655
+      }
+    }
+  },
+  "BERT-Softmax": {
+    "samples": 3600,
+    "positive_samples": 1223,
+    "exact_positive_samples": 1190,
+    "exact_positive_rate": 0.9730171708912511,
+    "overall": {
+      "matched": 2759,
+      "reference": 2771,
+      "predicted": 2801,
+      "target_hit_rate": 0.9956694334175388,
+      "precision": 0.9850053552302749
+    },
+    "fields": {
+      "DOSE": {
+        "matched": 1252,
+        "reference": 1255,
+        "predicted": 1274,
+        "target_hit_rate": 0.9976095617529881,
+        "precision": 0.9827315541601256
+      },
+      "FREQ": {
+        "matched": 1179,
+        "reference": 1179,
+        "predicted": 1187,
+        "target_hit_rate": 1.0,
+        "precision": 0.9932603201347936
+      },
+      "DURATION": {
+        "matched": 328,
+        "reference": 337,
+        "predicted": 340,
+        "target_hit_rate": 0.973293768545994,
+        "precision": 0.9647058823529412
+      }
+    }
+  },
+  "当前文本工作台": {
+    "samples": 3600,
+    "positive_samples": 1223,
+    "exact_positive_samples": 1123,
+    "exact_positive_rate": 0.9182338511856092,
+    "overall": {
+      "matched": 2757,
+      "reference": 2771,
+      "predicted": 2971,
+      "target_hit_rate": 0.9949476723204619,
+      "precision": 0.9279703803433188
+    },
+    "fields": {
+      "DOSE": {
+        "matched": 1249,
+        "reference": 1255,
+        "predicted": 1435,
+        "target_hit_rate": 0.9952191235059761,
+        "precision": 0.8703832752613241
+      },
+      "FREQ": {
+        "matched": 1179,
+        "reference": 1179,
+        "predicted": 1189,
+        "target_hit_rate": 1.0,
+        "precision": 0.9915895710681245
+      },
+      "DURATION": {
+        "matched": 329,
+        "reference": 337,
+        "predicted": 347,
+        "target_hit_rate": 0.9762611275964391,
+        "precision": 0.9481268011527377
+      }
+    }
+  }
+}

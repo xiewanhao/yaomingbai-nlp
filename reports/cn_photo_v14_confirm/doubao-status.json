@@ -1,0 +1,8 @@
+{
+  "provider": "豆包",
+  "model": "doubao-seed-2-1-lite-260915",
+  "status": "unscored",
+  "http_status": 403,
+  "code": "AccountOverdueError",
+  "successful_image_predictions": 0
+}

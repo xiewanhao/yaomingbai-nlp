@@ -1,0 +1,192 @@
+[
+  {
+    "epoch": 1,
+    "global_step": 220,
+    "train_loss": 0.14932004502878138,
+    "validation": {
+      "precision": 0.9054726368159204,
+      "recall": 0.8125,
+      "f1": 0.856470588235294,
+      "support": 224,
+      "predicted": 201,
+      "tp": 182,
+      "fp": 19,
+      "fn": 42,
+      "macro_f1": 0.801136442256378,
+      "token_accuracy": 0.9034090909090909,
+      "sentence_exact_match": 0.7687861271676301,
+      "sentence_count": 173,
+      "character_count": 2992,
+      "per_type": {
+        "COND": {
+          "precision": 0.75,
+          "recall": 0.2857142857142857,
+          "f1": 0.4137931034482759,
+          "support": 21,
+          "predicted": 8,
+          "tp": 6,
+          "fp": 2,
+          "fn": 15
+        },
+        "DOSE": {
+          "precision": 0.9444444444444444,
+          "recall": 0.8292682926829268,
+          "f1": 0.883116883116883,
+          "support": 41,
+          "predicted": 36,
+          "tp": 34,
+          "fp": 2,
+          "fn": 7
+        },
+        "DURATION": {
+          "precision": 0.6,
+          "recall": 0.8571428571428571,
+          "f1": 0.7058823529411764,
+          "support": 7,
+          "predicted": 10,
+          "tp": 6,
+          "fp": 4,
+          "fn": 1
+        },
+        "FREQ": {
+          "precision": 0.9333333333333333,
+          "recall": 0.8235294117647058,
+          "f1": 0.8749999999999999,
+          "support": 34,
+          "predicted": 30,
+          "tp": 28,
+          "fp": 2,
+          "fn": 6
+        },
+        "MODAL": {
+          "precision": 0.9487179487179487,
+          "recall": 0.8409090909090909,
+          "f1": 0.891566265060241,
+          "support": 44,
+          "predicted": 39,
+          "tp": 37,
+          "fp": 2,
+          "fn": 7
+        },
+        "POP": {
+          "precision": 0.8958333333333334,
+          "recall": 0.9148936170212766,
+          "f1": 0.9052631578947369,
+          "support": 47,
+          "predicted": 48,
+          "tp": 43,
+          "fp": 5,
+          "fn": 4
+        },
+        "ROUTE": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "support": 30,
+          "predicted": 30,
+          "tp": 28,
+          "fp": 2,
+          "fn": 2
+        }
+      },
+      "loss": 2.0497955163090213
+    },
+    "seconds": 20.68777700001374,
+    "best": true
+  },
+  {
+    "epoch": 2,
+    "global_step": 440,
+    "train_loss": 0.07531110067852725,
+    "validation": {
+      "precision": 0.9064039408866995,
+      "recall": 0.8214285714285714,
+      "f1": 0.8618266978922717,
+      "support": 224,
+      "predicted": 203,
+      "tp": 184,
+      "fp": 19,
+      "fn": 40,
+      "macro_f1": 0.8207112638716936,
+      "token_accuracy": 0.9064171122994652,
+      "sentence_exact_match": 0.7687861271676301,
+      "sentence_count": 173,
+      "character_count": 2992,
+      "per_type": {
+        "COND": {
+          "precision": 0.8,
+          "recall": 0.38095238095238093,
+          "f1": 0.5161290322580645,
+          "support": 21,
+          "predicted": 10,
+          "tp": 8,
+          "fp": 2,
+          "fn": 13
+        },
+        "DOSE": {
+          "precision": 0.9444444444444444,
+          "recall": 0.8292682926829268,
+          "f1": 0.883116883116883,
+          "support": 41,
+          "predicted": 36,
+          "tp": 34,
+          "fp": 2,
+          "fn": 7
+        },
+        "DURATION": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8571428571428571,
+          "f1": 0.75,
+          "support": 7,
+          "predicted": 9,
+          "tp": 6,
+          "fp": 3,
+          "fn": 1
+        },
+        "FREQ": {
+          "precision": 0.9333333333333333,
+          "recall": 0.8235294117647058,
+          "f1": 0.8749999999999999,
+          "support": 34,
+          "predicted": 30,
+          "tp": 28,
+          "fp": 2,
+          "fn": 6
+        },
+        "MODAL": {
+          "precision": 0.9487179487179487,
+          "recall": 0.8409090909090909,
+          "f1": 0.891566265060241,
+          "support": 44,
+          "predicted": 39,
+          "tp": 37,
+          "fp": 2,
+          "fn": 7
+        },
+        "POP": {
+          "precision": 0.8775510204081632,
+          "recall": 0.9148936170212766,
+          "f1": 0.8958333333333333,
+          "support": 47,
+          "predicted": 49,
+          "tp": 43,
+          "fp": 6,
+          "fn": 4
+        },
+        "ROUTE": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333,
+          "support": 30,
+          "predicted": 30,
+          "tp": 28,
+          "fp": 2,
+          "fn": 2
+        }
+      },
+      "loss": 2.0135931582809183
+    },
+    "seconds": 20.34852090012282,
+    "best": true
+  }
+]

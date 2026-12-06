@@ -1,0 +1,29 @@
+{
+  "id": "4247cf52-f825-4275-9edb-5cec355be65d",
+  "object": "chat.completion",
+  "created": 1796485956,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1片\",\"evidence\":\"【用法用量】口服，一次1片，一日1次，饭后即服。\"},{\"label\":\"FREQ\",\"text\":\"一日1次\",\"evidence\":\"【用法用量】口服，一次1片，一日1次，饭后即服。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 69,
+    "total_tokens": 807,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "f7469de73edab63f4311beb312b5180d6c17ba3883a81fdb4e5dc93d5533afc1"
+}

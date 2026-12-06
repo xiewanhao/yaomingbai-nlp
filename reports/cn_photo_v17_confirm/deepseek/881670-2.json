@@ -1,0 +1,29 @@
+{
+  "id": "cc7059c2-4bba-4f75-bfc5-d70779ba1f62",
+  "object": "chat.completion",
+  "created": 1796485958,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"5-15片\",\"evidence\":\"一次5-15片\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 44,
+    "total_tokens": 602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "d5629b6a03806db0959b7e091b55fcabceb1fb76beb0a537319ed8fda60efbdb"
+}

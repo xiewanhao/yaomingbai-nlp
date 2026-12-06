@@ -1,0 +1,29 @@
+{
+  "id": "b67a380d-f281-4e45-bfc2-ae475ed28bdc",
+  "object": "chat.completion",
+  "created": 1796485407,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\"entities\": [{\"label\": \"DOSE\", \"text\": \"每次一袋\", \"evidence\": \"1岁以下 一日一次，每次一袋\"}, {\"label\": \"FREQ\", \"text\": \"一日一次\", \"evidence\": \"1岁以下 一日一次，每次一袋\"}, {\"label\": \"DOSE\", \"text\": \"一次一袋\", \"evidence\": \"1岁以上 每日两次，一次一袋\"}, {\"label\": \"FREQ\", \"text\": \"每日两次\", \"evidence\": \"1岁以上 每日两次，一次一袋\"}]}\n```"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 126,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "89b65e11ce9ad2ca98d2ab976c0ba46846c4f777433d6e79f4493c4af40bcb7d"
+}

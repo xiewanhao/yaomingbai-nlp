@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "reports\\cn_photo_v13_confirm\\gold.json": "60bdd96a3932803d9bd068753005540642583ce05c61628ed7dc746845656942",
+    "scripts/serve_reader.py": "971c06a7e9a9032b06973ccecb304b784d7936b20e9c3dd156183c04eb0f88b8",
+    "src/yaomingbai/photo_quantities.py": "925643264d9544be00721ea3cfaa417f2cc98f9b6596795e475674a34c840180",
+    "models/yaomingbai-cn-photo-v13/best/model.pt": "d23b5f00fba8f9b75e38e80d9de24e1396d0e1768be3a9ca135195f193f16612",
+    "scripts/evaluate_photo_numeric.py": "b92d4e54ef12ef11eacf608f5e284e8bf69dae0d3f2a28f7f029a3f840b9b570",
+    "scripts/evaluate_chinese_numbers.py": "de162f8143752143c173e78b86d6c5badb629cc14833146db15118f46a8c8c0b",
+    "reports/random_photos_20261203/run.py": "1fc18ce916be4a3a4df06ac124ce0b7bf4d3815594075889d021b87383b996e5"
+  },
+  "primary": "Per-image and field numeric recall, precision and F1; normalize dose prefixes, parentheses and fractions. Separate patient groups count separately. Include unit equivalents, exclude water used for mixing and packaging sizes. All 15 products scored; 1 device certificate as negative control.",
+  "seed": 125130
+}

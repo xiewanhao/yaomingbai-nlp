@@ -1,0 +1,29 @@
+{
+  "id": "f747fc1c-e22c-48ec-8a66-9abc3e1147a1",
+  "object": "chat.completion",
+  "created": 1796485953,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"2粒\", \"evidence\": \"12岁以上的儿童、青少年和成年人开始时每日3次，每次2粒\"}, {\"label\": \"FREQ\", \"text\": \"每日3次\", \"evidence\": \"12岁以上的儿童、青少年和成年人开始时每日3次，每次2粒\"}, {\"label\": \"DOSE\", \"text\": \"6粒\", \"evidence\": \"每日服用量最大不能超过6粒\"}, {\"label\": \"DOSE\", \"text\": \"1粒\", \"evidence\": \"一段时间后，剂量可减至每日3次，每次1粒，维持剂量\"}, {\"label\": \"FREQ\", \"text\": \"每日3次\", \"evidence\": \"一段时间后，剂量可减至每日3次，每次1粒，维持剂量\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 179,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "108aa9cf185ac544c57c5ddf53cc6a8ff7c254d48bb57b5afec78b2be20bfd46"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "83f83ab9-0271-4e90-bb48-f6e96a518749",
+  "object": "chat.completion",
+  "created": 1796484868,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\"entities\": [{\"label\": \"DOSE\", \"text\": \"30毫升\", \"evidence\": \"成人起始剂量每日30毫升\"}, {\"label\": \"DOSE\", \"text\": \"10～25毫升\", \"evidence\": \"维持剂量每日10～25毫升\"}]}\n```"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 63,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 338
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "be48f9eb8984cc509443d5c67fd464569d088c50f30fd0ed079ad5ef999fb03c"
+}

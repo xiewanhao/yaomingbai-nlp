@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "src/yaomingbai/photo_context.py": "d863478982d60dccaad91c501f7595d494d321cc02d5a8a53198bce9c063bb60",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_noise.py": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750",
+    "src/yaomingbai/photo_quantities.py": "6e34315c9a3512021a25bf4451348316b8a4cefa0fafdcbe8af6824b1b30fc55",
+    "src/yaomingbai/photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "src/yaomingbai/photo_scopes.py": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "scripts/serve_reader.py": "3cda9681beaf11231834bab79fcf3efd097a1667a031ac3b1947f0f77e8d9468",
+    "scripts/evaluate_photo_numeric.py": "b92d4e54ef12ef11eacf608f5e284e8bf69dae0d3f2a28f7f029a3f840b9b570",
+    "scripts/evaluate_chinese_numbers.py": "de162f8143752143c173e78b86d6c5badb629cc14833146db15118f46a8c8c0b",
+    "reports/random_photos_20261203/run.py": "1fc18ce916be4a3a4df06ac124ce0b7bf4d3815594075889d021b87383b996e5",
+    "models/yaomingbai-cn-photo-v13/best/model.pt": "d23b5f00fba8f9b75e38e80d9de24e1396d0e1768be3a9ca135195f193f16612",
+    "models/base/rapidocr-v5/ch_PP-OCRv5_rec_server.onnx": "e09385400eaaaef34ceff54aeb7c4f0f1fe014c27fa8b9905d4709b65746562a",
+    "reports/cn_photo_v14_documents/gold.json": "cf4a1e4e872378044a744b225f343dd8f9e86d6e2c095db45a87c4cf51feaa2f"
+  },
+  "scope": "Three public sources, six PDFs; page one of each, preserving the layout of the single administration region. Each image annotated before running inference. The PDF text layer is unavailable to all systems. Compare separately from photographed boxes."
+}

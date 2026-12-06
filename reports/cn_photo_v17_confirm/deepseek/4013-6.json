@@ -1,0 +1,29 @@
+{
+  "id": "a84d7a8c-3deb-48eb-aad9-a5fede600243",
+  "object": "chat.completion",
+  "created": 1796485955,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"4粒\",\"evidence\":\"[用法用量] 口服。一次4粒\"},{\"label\":\"FREQ\",\"text\":\"一日3次\",\"evidence\":\"[用法用量] 口服。一次4粒，一日3次\"},{\"label\":\"DURATION\",\"text\":\"2周\",\"evidence\":\"[用法用量] 口服。一次4粒，一日3次，2周为一疗程。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 93,
+    "total_tokens": 651,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "8179619d02146547f664c7e10955690c0b60e77f892acdcb726cca03bf463b4b"
+}

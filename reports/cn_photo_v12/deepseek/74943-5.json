@@ -1,0 +1,29 @@
+{
+  "id": "4cd2fcd6-c2ab-4048-9ec5-22bc4d5b9274",
+  "object": "chat.completion",
+  "created": 1796483023,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"10~15毫升\",\"evidence\":\"成人，一次10~15毫升\"},{\"label\":\"DOSE\",\"text\":\"2~4毫升\",\"evidence\":\"婴儿，一次2~4毫升\"},{\"label\":\"DOSE\",\"text\":\"5~7毫升\",\"evidence\":\"2~7岁小儿，一次5~7毫升\"},{\"label\":\"DOSE\",\"text\":\"7~10毫升\",\"evidence\":\"7岁以上儿童，一次7~10毫升\"},{\"label\":\"FREQ\",\"text\":\"2次\",\"evidence\":\"均为一日2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 122,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "5a68c726a0faba9995b53537ea97a90894387ee50ddee03c5c77fa3c4e1f3095"
+}

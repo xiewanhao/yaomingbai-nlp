@@ -1,0 +1,29 @@
+{
+  "id": "b4903a4d-5bd0-4003-a0ca-8786b9cc7233",
+  "object": "chat.completion",
+  "created": 1796486508,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"成人：餐时或餐后1小时内口服1粒\"},{\"label\":\"FREQ\",\"text\":\"略一次\",\"evidence\":\"如果有一餐未进或食物中不含脂肪，则可省略一次服药\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 61,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "57a7e2f26c8bdeddec5560e9a71c767c56ff36f6ae16112810bb94e2813db828"
+}

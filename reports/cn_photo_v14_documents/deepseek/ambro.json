@@ -1,0 +1,29 @@
+{
+  "id": "69a32d09-2623-40ba-bb9d-29d44fb0d337",
+  "object": "chat.completion",
+  "created": 1796484412,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"2.5~15ml\", \"evidence\": \"小儿(12岁以下):口服,一次2.5~15ml\"}, {\"label\": \"FREQ\", \"text\": \"一日2次\", \"evidence\": \"小儿(12岁以下):口服,一次2.5~15ml,一日2次\"}, {\"label\": \"DOSE\", \"text\": \"2.5ml\", \"evidence\": \"未满8个月 4-8kg 每次用药量 2.5ml\"}, {\"label\": \"DOSE\", \"text\": \"5.0ml\", \"evidence\": \"8个月-1岁 8-12kg 每次用药量 5.0ml\"}, {\"label\": \"DOSE\", \"text\": \"7.5ml\", \"evidence\": \"2-3岁 12-16kg 每次用药量 7.5ml\"}, {\"label\": \"DOSE\", \"text\": \"10.0ml\", \"evidence\": \"4-5岁 16-22kg 每次用药量 10.0ml\"}, {\"label\": \"DOSE\", \"text\": \"15.0ml\", \"evidence\": \"6-12岁 22-35kg 每次用药量 15.0ml\"}, {\"label\": \"DOSE\", \"text\": \"20ml\", \"evidence\": \"12岁以上儿童及成人:口服,一次20ml\"}, {\"label\": \"FREQ\", \"text\": \"一日2次\", \"evidence\": \"12岁以上儿童及成人:口服,一次20ml,一日2次\"}, {\"label\": \"DOSE\", \"text\": \"10ml\", \"evidence\": \"症状明显好转后可减至一次10ml\"}, {\"label\": \"FREQ\", \"text\": \"一日2～3次\", \"evidence\": \"症状明显好转后可减至一次10ml,一日2～3次\"}, {\"label\": \"DOSE\", \"text\": \"20ml\", \"evidence\": \"对严重呼吸困难患者,最初2～3天,口服一次20ml\"}, {\"label\": \"FREQ\", \"text\": \"一日3次\", \"evidence\": \"对严重呼吸困难患者,最初2～3天,口服一次20ml,一日3次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 328,
+    "completion_tokens": 484,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 328
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "2c4320b648489756c4f94baf505e1b9a81c1a24ef23bfbfbcb525a4747453e47"
+}

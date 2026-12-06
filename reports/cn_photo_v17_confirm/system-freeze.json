@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "scripts/serve_reader.py": "229c2c49da18c291a7a273bfb7588b8ed2bbb42fe7cb02eba147e8c5ccdb682f",
+    "src/yaomingbai/photo_clauses.py": "90e4dd0c56b742f7d98945e550b4c472830cd63b20e7a8c6a7b154f400e72f4a",
+    "src/yaomingbai/photo_context.py": "d863478982d60dccaad91c501f7595d494d321cc02d5a8a53198bce9c063bb60",
+    "src/yaomingbai/photo_examples.py": "fd2d16cb269b5fb4c326e74040de16a33e55ae4f03536485d72bc86e069649c1",
+    "src/yaomingbai/photo_layout.py": "4084d50c0b98d5455dcae9c5e32212d5510624b6f099829ca660f3fd1fecd7f1",
+    "src/yaomingbai/photo_ner.py": "0fce757a20dd4b9ff75d6648bce9993529416c3e39bf12942818e9738d5d5e7c",
+    "src/yaomingbai/photo_noise.py": "b7fdb55c22b4c9d40778aecfebc31cfba88f6a852b2e19dc099766aa7f0a5750",
+    "src/yaomingbai/photo_phases.py": "4b1d535acc7a7fc31583a818c8978c53df3dd826b1c6c08b58303651aa027d60",
+    "src/yaomingbai/photo_quantities.py": "f1d44f22be9c153d411a9dbfd394057977f1b64bf9b4660c0ca82bb53306a146",
+    "src/yaomingbai/photo_regimen.py": "ffecb874f969c62706d77dd44d4eaaaddfcaec97de6b6a8d0760963e22a390ac",
+    "src/yaomingbai/photo_scopes.py": "d97461f420337a710e3a95599a96fa539cb64246ba654219c896a0852b778053",
+    "src/yaomingbai/photo_units.py": "97d4a97237c87ed68763fe4116a1a85f8866dfd771cc0b12be7a1de6eb93e269",
+    "scripts/evaluate_photo_answer.py": "0ce5ccb6e4902e269492d1053189e01fa7fdb9dc9fb2525289425337ee9f332f",
+    "scripts/evaluate_photo_numeric.py": "b92d4e54ef12ef11eacf608f5e284e8bf69dae0d3f2a28f7f029a3f840b9b570",
+    "scripts/evaluate_chinese_numbers.py": "de162f8143752143c173e78b86d6c5badb629cc14833146db15118f46a8c8c0b",
+    "models/yaomingbai-cn-photo-v15/best/model.pt": "08adf7ccc9e9379bffeac4aae1ff410db17a9cbc76d4233ae37086adefdd5445",
+    "models/yaomingbai-cn-photo-v15/best/photo_examples.json": "c9f29012d8c738c7e54ee363de79bb2c753dc422bdfdc0e5f0eecebc6f716b64",
+    "models/base/rapidocr-v5/ch_PP-OCRv5_rec_server.onnx": "e09385400eaaaef34ceff54aeb7c4f0f1fe014c27fa8b9905d4709b65746562a",
+    "reports/random_photos_20261203/run.py": "1fc18ce916be4a3a4df06ac124ce0b7bf4d3815594075889d021b87383b996e5"
+  },
+  "seed": 125177,
+  "primary": "逐图逐字段按不同数值去重的 micro-F1，另列未去重的逐项 F1、命中率和整图全对数。药品新页面按固定随机顺序，每个可下载的产品一张，全批计分。接受括号当中的等价剂量，证据必须紧随已返回剂量。"
+}

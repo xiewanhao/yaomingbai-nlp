@@ -1,0 +1,29 @@
+{
+  "id": "7af8d699-be21-43ee-af4d-ab0c661790c0",
+  "object": "chat.completion",
+  "created": 1796483070,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"FREQ\",\"text\":\"一日2～3次\",\"evidence\":\"皮肤感染：涂于洗净患处，一日2～3次\"},{\"label\":\"FREQ\",\"text\":\"每晚1次\",\"evidence\":\"外阴阴道炎：涂于洗净患处，每晚1次，连续7日\"},{\"label\":\"DURATION\",\"text\":\"连续7日\",\"evidence\":\"外阴阴道炎：涂于洗净患处，每晚1次，连续7日\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 105,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a943ea88a20ecd061041227eefefd1edf6baa00ef2c114d7f8bd64097837b723"
+}

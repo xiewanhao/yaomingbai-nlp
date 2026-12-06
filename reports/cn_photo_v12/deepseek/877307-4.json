@@ -1,0 +1,29 @@
+{
+  "id": "dac99524-dadd-4a66-b503-cb9a86e40f53",
+  "object": "chat.completion",
+  "created": 1796483025,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"20~25粒\",\"evidence\":\"口服。一次20～25粒\"},{\"label\":\"FREQ\",\"text\":\"1~2次\",\"evidence\":\"一日1～2次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 50,
+    "total_tokens": 788,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "8e9a2c083c7d94a2b288145d9d74ef0ee430070b452013a8e9fd2a63fd8dad06"
+}

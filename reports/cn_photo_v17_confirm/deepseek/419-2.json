@@ -1,0 +1,29 @@
+{
+  "id": "41525d74-af09-4345-9100-b94cc382b588",
+  "object": "chat.completion",
+  "created": 1796485929,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"5～10毫升\",\"evidence\":\"用法用量：口服。一次5～10毫升，一日2次，用时摇匀。\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"用法用量：口服。一次5～10毫升，一日2次，用时摇匀。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 73,
+    "total_tokens": 811,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "7a212798a6706e759a12720ceb8145e900665d71251dfe10ae0ce1f603f2592a"
+}

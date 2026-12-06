@@ -1,0 +1,29 @@
+{
+  "id": "59ea0a0a-b8e4-44a6-9590-696ad14f5b1b",
+  "object": "chat.completion",
+  "created": 1796483060,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"6克\",\"evidence\":\"口服，一次6克，一日3次。\"},{\"label\":\"FREQ\",\"text\":\"3次\",\"evidence\":\"口服，一次6克，一日3次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 52,
+    "total_tokens": 790,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "c1b9a74985612219c452eb90f7e61259cc049dc2890d5bf1b091be9659275e47"
+}

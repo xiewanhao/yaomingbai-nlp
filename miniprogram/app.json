@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/reader/index",
+    "pages/archive/index",
+    "pages/account/index",
+    "pages/medicine/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "药明白",
+    "navigationBarBackgroundColor": "#102d49",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f3f7f9"
+  },
+  "tabBar": {
+    "color": "#586a77",
+    "selectedColor": "#104663",
+    "list": [
+      {
+        "pagePath": "pages/reader/index",
+        "text": "说明书识别"
+      },
+      {
+        "pagePath": "pages/archive/index",
+        "text": "我的药物存档"
+      }
+    ]
+  },
+  "networkTimeout": {
+    "request": 120000
+  }
+}

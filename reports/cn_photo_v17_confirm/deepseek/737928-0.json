@@ -1,0 +1,29 @@
+{
+  "id": "1974754a-c451-441f-b68f-f51e255e1bea",
+  "object": "chat.completion",
+  "created": 1796485927,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1粒\",\"evidence\":\"阴道给药，睡前洗净双手，取栓剂，除去外包装后，戴上指套，将本品送入阴道深处（后穹窿），每次1粒\"},{\"label\":\"FREQ\",\"text\":\"每次1粒\",\"evidence\":\"每次1粒\"},{\"label\":\"DURATION\",\"text\":\"7日\",\"evidence\":\"连用7日为一个疗程\"},{\"label\":\"DURATION\",\"text\":\"一个月经净后再重复一疗程\",\"evidence\":\"停药后第一次月经净后再重复一疗程\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 121,
+    "total_tokens": 859,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "c7c554152327c4842eb5a16d620d674d42fb092a7a329edfeb2cb105f707405a"
+}

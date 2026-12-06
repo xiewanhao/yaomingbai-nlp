@@ -1,0 +1,29 @@
+{
+  "id": "35515d9b-e76d-45ed-a0cb-d15305e6e5a8",
+  "object": "chat.completion",
+  "created": 1796484174,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"60 粒（6 克）\",\"evidence\":\"水蜜丸一次60 粒（6 克），一日 2～3 次。\"},{\"label\":\"DOSE\",\"text\":\"2～3 次\",\"evidence\":\"水蜜丸一次60 粒（6 克），一日 2～3 次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 80,
+    "total_tokens": 818,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "98e0494886efa1340aeed11922e79927c33f831474e8374368fd557cd6f71213"
+}

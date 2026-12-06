@@ -1,0 +1,29 @@
+{
+  "id": "9319d807-abb2-431b-9ecf-5ac1ba62707c",
+  "object": "chat.completion",
+  "created": 1796484409,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"0.5g\", \"evidence\": \"成人：一次0.5g(4袋)\"}, {\"label\": \"FREQ\", \"text\": \"每6～8小时1次\", \"evidence\": \"成人：一次0.5g(4袋)，每6～8小时1次\"}, {\"label\": \"DOSE\", \"text\": \"4g\", \"evidence\": \"成人：一日剂量不超过4g\"}, {\"label\": \"DOSE\", \"text\": \"20～40mg/Kg\", \"evidence\": \"小儿：一日剂量按体重20～40mg/Kg\"}, {\"label\": \"FREQ\", \"text\": \"每8小时1次\", \"evidence\": \"小儿：一日剂量按体重20～40mg/Kg，每8小时1次\"}, {\"label\": \"DOSE\", \"text\": \"50mg\", \"evidence\": \"新生儿和早产儿每次口服50mg\"}, {\"label\": \"DOSE\", \"text\": \"30mg/Kg\", \"evidence\": \"3个月以下婴儿一日剂量按体重30mg/Kg\"}, {\"label\": \"DOSE\", \"text\": \"0.25～0.5g\", \"evidence\": \"内生肌酐清除率为10～30ml/分钟的患者每12小时0.25～0.5g\"}, {\"label\": \"FREQ\", \"text\": \"每12小时\", \"evidence\": \"内生肌酐清除率为10～30ml/分钟的患者每12小时0.25～0.5g\"}, {\"label\": \"DOSE\", \"text\": \"0.25～0.5g\", \"evidence\": \"内生肌酐清除率小于10ml/分钟的患者每24小时0.25～0.5g\"}, {\"label\": \"FREQ\", \"text\": \"每24小时\", \"evidence\": \"内生肌酐清除率小于10ml/分钟的患者每24小时0.25～0.5g\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 426,
+    "total_tokens": 904,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 478
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "93ae759685b5e532ba366e115e798c7e51045a8940a7ad40322a154926c5f299"
+}

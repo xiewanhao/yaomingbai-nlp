@@ -1,0 +1,20 @@
+{
+  "checkpoint": "D:\\My Documents\\ChatGPT\\NLP大作业\\models\\yaomingbai-cn-photo-v15\\best",
+  "best_epoch": 2,
+  "best_validation_f1": 0.8618266978922717,
+  "test_evaluation_count": 0,
+  "test_file_read": false,
+  "dataset_sha256": {
+    "train": "85e3ce5219cd0a99c4ee7756ce2b62ec7a7de6898985219ba0c09bfbb6f17555",
+    "validation": "bb97db21f9ec49276dfa969dc01e137123a60678615ecd5607e7ecbe16192455",
+    "labels": "f30642618fd57cfbe518412ff503099d6c016ab1f9c1affe998bde10b5c7a79d"
+  },
+  "epochs_completed": 2,
+  "global_steps_completed": 440,
+  "optimizer_updates_completed": 440,
+  "training_seconds_this_invocation": 41.59109520004131,
+  "sample_counts": {
+    "train": 2635,
+    "validation": 173
+  }
+}

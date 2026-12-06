@@ -1,0 +1,29 @@
+{
+  "id": "ad36666f-7053-46dd-964d-e4212b3fd102",
+  "object": "chat.completion",
+  "created": 1796486528,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"1-2次\",\"evidence\":\"【用法用量】 外用，一日1-2次，涂患处，并轻揉片刻。\"},{\"label\":\"FREQ\",\"text\":\"一日1-2次\",\"evidence\":\"【用法用量】 外用，一日1-2次，涂患处，并轻揉片刻。\"},{\"label\":\"DURATION\",\"text\":\"1～2周\",\"evidence\":\"疗程1～2周。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 103,
+    "total_tokens": 661,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "4be9b9abdb7cbacdfcec526b4b038cb4da1c6d8a6485ca27862f5a4f0a407167"
+}

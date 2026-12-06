@@ -1,0 +1,29 @@
+{
+  "id": "a584b71c-cd2d-4a54-b25f-cbf3dfd664e0",
+  "object": "chat.completion",
+  "created": 1796485465,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"6克\",\"evidence\":\"【用法用量】口服，温黄酒或温开水送服。一次6克，一日2次。\"},{\"label\":\"FREQ\",\"text\":\"一日2次\",\"evidence\":\"【用法用量】口服，温黄酒或温开水送服。一次6克，一日2次。\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 79,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "731fc6bcef539bbf55eaa0e334a24f9fc4551758845a424421a35c0e8f8e984b"
+}

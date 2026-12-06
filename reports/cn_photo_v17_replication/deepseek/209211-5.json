@@ -1,0 +1,29 @@
+{
+  "id": "d006ace2-d29a-4d72-9c45-9d4c511ec62f",
+  "object": "chat.completion",
+  "created": 1796486507,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\":[{\"label\":\"DOSE\",\"text\":\"适量\",\"evidence\":\"【用法用量】局部外用，喷于患处\"},{\"label\":\"FREQ\",\"text\":\"每日2次\",\"evidence\":\"【用法用量】局部外用，喷于患处，每日2次\"},{\"label\":\"DURATION\",\"text\":\"疗程2周\",\"evidence\":\"【用法用量】花斑癣，疗程2周\"},{\"label\":\"DURATION\",\"text\":\"疗程2~4周\",\"evidence\":\"【用法用量】其他癣及皮肤念珠菌病，疗程2~4周\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 123,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "a6f64d8b1a3478ed136da735b87eb313046bbd0bf6f328c97bbf586c9de328bc"
+}

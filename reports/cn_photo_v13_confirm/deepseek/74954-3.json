@@ -1,0 +1,29 @@
+{
+  "id": "aaaedc99-8d00-46b3-83c9-d0dd3d869e89",
+  "object": "chat.completion",
+  "created": 1796483648,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"entities\": [{\"label\": \"DOSE\", \"text\": \"1粒胶囊\", \"evidence\": \"一次1粒胶囊加1袋颗粒矫味剂\"}, {\"label\": \"FREQ\", \"text\": \"一日1次\", \"evidence\": \"一日1次\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 61,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 738
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "image_sha256": "b9103d4f8ef7983fea06ec3d21c688ca01d37e2842c2b67f77d47e501d7d8827"
+}

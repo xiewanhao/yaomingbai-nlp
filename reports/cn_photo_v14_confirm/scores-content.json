@@ -1,0 +1,372 @@
+{
+  "totals": {
+    "v13": {
+      "tp": 27,
+      "fp": 3,
+      "fn": 1,
+      "exact": 9
+    },
+    "v14": {
+      "tp": 28,
+      "fp": 2,
+      "fn": 0,
+      "exact": 10
+    },
+    "deepseek": {
+      "tp": 18,
+      "fp": 4,
+      "fn": 10,
+      "exact": 7
+    }
+  },
+  "rows": [
+    {
+      "id": "907261-1",
+      "drug": "碳酸钙D3片（Ⅰ）",
+      "gold": 0,
+      "v13": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "50755-3",
+      "drug": "槐杞黄颗粒",
+      "gold": 9,
+      "v13": {
+        "tp": 9,
+        "fp": 2,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 1",
+          "DOSE 100"
+        ]
+      },
+      "v14": {
+        "tp": 9,
+        "fp": 2,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 1",
+          "DOSE 100"
+        ]
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9,
+        "exact": 0,
+        "missing": [
+          "DOSE 5",
+          "DOSE 0.5",
+          "DOSE 10",
+          "DOSE 1",
+          "DOSE 10~20",
+          "DOSE 1~2",
+          "FREQ 2~3",
+          "FREQ 2",
+          "FREQ 2"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "id": "51335-4",
+      "drug": "参苓白术颗粒",
+      "gold": 2,
+      "v13": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "530-4",
+      "drug": "静心助眠口服液",
+      "gold": 1,
+      "v13": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "FREQ 1"
+        ]
+      }
+    },
+    {
+      "id": "363-4",
+      "drug": "蛤蚧大补胶囊",
+      "gold": 2,
+      "v13": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "9786-4",
+      "drug": "导赤丸",
+      "gold": 2,
+      "v13": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 1",
+          "FREQ 2"
+        ]
+      }
+    },
+    {
+      "id": "9421-2",
+      "drug": "附子理中丸",
+      "gold": 3,
+      "v13": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "FREQ 2~3"
+        ],
+        "extra": [
+          "DOSE 2~3"
+        ]
+      }
+    },
+    {
+      "id": "650-3",
+      "drug": "咳速停糖浆",
+      "gold": 2,
+      "v13": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "DOSE 10~20"
+        ],
+        "extra": [
+          "DOSE 10120"
+        ]
+      },
+      "v14": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "4703-7",
+      "drug": "北京人参蜂王浆口服液",
+      "gold": 2,
+      "v13": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "166501-1",
+      "drug": "小儿热速清口服液",
+      "gold": 5,
+      "v13": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "1492-3",
+      "drug": "补中益气丸",
+      "gold": 0,
+      "v13": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "v14": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "gold_sha256": "19f29422483fc9486fa82e03c5d9226290077a11ef20545cb67336e4c86e5c5c",
+  "images": 18,
+  "excluded_hash_duplicates": [],
+  "scope": "同数字和字段只计一次；相对用药时间窗列入频次。配制母液的片数不列入单次滴用量。"
+}

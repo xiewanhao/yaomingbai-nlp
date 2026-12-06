@@ -1,0 +1,183 @@
+{
+  "totals": {
+    "v14": {
+      "tp": 31,
+      "fp": 2,
+      "fn": 15,
+      "exact": 3
+    },
+    "deepseek": {
+      "tp": 37,
+      "fp": 2,
+      "fn": 9,
+      "exact": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "cspc",
+      "drug": "布洛芬颗粒",
+      "gold": 4,
+      "v14": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "exact": 0,
+        "missing": [
+          "FREQ 4~6~1",
+          "FREQ 24~4"
+        ],
+        "extra": [
+          "FREQ 4~6"
+        ]
+      }
+    },
+    {
+      "id": "chengji",
+      "drug": "布洛芬混悬液",
+      "gold": 6,
+      "v14": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "FREQ 4~6~1"
+        ],
+        "extra": [
+          "DURATION 4~6"
+        ]
+      }
+    },
+    {
+      "id": "hospital",
+      "drug": "布洛芬缓释胶囊",
+      "gold": 3,
+      "v14": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact": 0,
+        "missing": [],
+        "extra": [
+          "DOSE 0.3"
+        ]
+      },
+      "deepseek": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "FREQ 1"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "id": "amox",
+      "drug": "阿莫西林颗粒",
+      "gold": 15,
+      "v14": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 6,
+        "exact": 0,
+        "missing": [
+          "DOSE 20~40",
+          "DOSE 30",
+          "DOSE 0.25~0.5",
+          "DOSE 2~4",
+          "FREQ 12",
+          "FREQ 24"
+        ],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 4,
+        "exact": 0,
+        "missing": [
+          "DOSE 4",
+          "DOSE 32",
+          "DOSE 2~4",
+          "DOSE 2~4"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "id": "carbo",
+      "drug": "羧甲司坦口服溶液",
+      "gold": 4,
+      "v14": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      },
+      "deepseek": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "id": "ambro",
+      "drug": "氨溴特罗口服溶液",
+      "gold": 14,
+      "v14": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 9,
+        "exact": 0,
+        "missing": [
+          "DOSE 2.5",
+          "DOSE 5.0",
+          "DOSE 7.5",
+          "DOSE 10.0",
+          "DOSE 10.0",
+          "DOSE 15.0",
+          "DOSE 20",
+          "FREQ 2",
+          "DURATION 2~3"
+        ],
+        "extra": [
+          "FREQ 2~3"
+        ]
+      },
+      "deepseek": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "missing": [
+          "DURATION 2~3"
+        ],
+        "extra": []
+      }
+    }
+  ]
+}
