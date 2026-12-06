@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>药明白 · 课程展示</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7f9;color:#102d49;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}header{background:white;border-top:4px solid #102d49;border-bottom:1px solid #d3e2e6}header div,main{max-width:1080px;margin:auto;padding:18px 24px}header strong{font-size:22px}header span{margin-left:15px;color:#536778}main{padding-block:34px}h1{font-size:clamp(28px,4.5vw,48px);letter-spacing:-.045em;margin:0}h2{font-size:20px;margin:0 0 12px}p{margin:6px 0 20px;color:#446074}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}section{background:white;border:1px solid #d1dce1;border-radius:15px;padding:20px}figure{position:relative;margin:0}img{display:block;width:100%;border-radius:8px}.box{position:absolute;pointer-events:none;border:2px solid #0a6880;background:#25bad52b;border-radius:4px}button{display:flex;width:100%;align-items:center;justify-content:space-between;margin-bottom:6px;padding:12px 14px;text-align:left;color:#102d49;cursor:pointer;background:white;border:1px solid #cad7dc;border-radius:8px;font:inherit}button[aria-pressed=true]{background:#dcf2f3;border-color:#186c78}blockquote{margin:16px 0 0;padding:14px 16px;background:#f3f7f9;border-left:3px solid #f3a053}.cta{display:inline-block;background:#ff9a4e;color:#172d3c;font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none;margin-bottom:18px}a:focus-visible,button:focus-visible{outline:3px solid #137899;outline-offset:2px}@media(max-width:700px){main{padding:20px 14px}.grid{grid-template-columns:1fr;gap:12px}section{padding:14px}header div{padding:12px 16px}}
+</style>
+<header><div><strong>药明白</strong><span>课程展示</span></div></header>
+<main><h1>核对说明书里的用药信息</h1><p>这张教学样张已经过项目模型识别。点选右侧或下方的结果，可以看到原文和对应的图片位置。</p>
+<!--LIVE_ENTRY-->
+<div class="grid"><section><h2>说明书原图</h2><figure><img src="./leaflet.jpg" alt="本项目的教学用药品说明书"><div class="box" hidden></div></figure></section>
+<section><h2>识别结果</h2><div id="points"></div><blockquote id="quote" aria-live="polite"></blockquote></section></div></main>
+<script>
+const sample={"ocr": {"text": "\u6559\u5b66\u6837\u5f20\n\u836f\u54c1\u8bf4\u660e\u4e66\n\u7528\u6cd5\u7528\u91cf\n\u6210\u4eba\u53e3\u670d\uff0c\u4e00\u6b211\u7247\uff0c\n\u4e00\u65e52\u6b21\uff0c\u8fde\u75283\u5929\u3002", "lines": [{"box": [0.203125, 0.0673828125, 0.3802083333333333, 0.126953125], "start": 0, "end": 4}, {"box": [0.19661458333333334, 0.1474609375, 0.634765625, 0.275390625], "start": 5, "end": 10}, {"box": [0.20052083333333334, 0.3349609375, 0.4069010416666667, 0.4013671875], "start": 11, "end": 15}, {"box": [0.20052083333333334, 0.4306640625, 0.6341145833333334, 0.5009765625], "start": 16, "end": 26}, {"box": [0.205078125, 0.525390625, 0.6080729166666666, 0.5888671875], "start": 27, "end": 37}]}, "points": [{"start": 18, "end": 20, "label": "ROUTE", "text": "\u53e3\u670d"}, {"start": 23, "end": 25, "text": "1\u7247", "label": "DOSE"}, {"start": 27, "end": 31, "label": "FREQ", "text": "\u4e00\u65e52\u6b21"}, {"start": 34, "end": 36, "label": "DURATION", "text": "3\u5929"}]};
+const labels={DOSE:"单次剂量",FREQ:"服用频次",ROUTE:"给药途径",DURATION:"疗程"};
+const chars=Array.from(sample.ocr.text);
+const box=document.querySelector(".box");
+const list=document.getElementById("points");
+for(const point of sample.points){
+ const button=document.createElement("button");button.type="button";
+ const field=document.createElement("span");field.textContent=labels[point.label]||point.label;
+ const value=document.createElement("strong");value.textContent=point.text;button.append(field,value);
+ button.onclick=()=>{for(const item of list.children)item.setAttribute("aria-pressed",String(item===button));
+ const line=sample.ocr.lines.find(l=>l.start<=point.start&&l.end>=point.end);box.hidden=!line;if(!line)return;
+ const [x,y,r,b]=line.box;Object.assign(box.style,{left:x*100+"%",top:y*100+"%",width:(r-x)*100+"%",height:(b-y)*100+"%"});
+ document.getElementById("quote").textContent="原文　"+chars.slice(line.start,line.end).join("");};
+ list.append(button);
+}
+list.querySelector("button")?.click();
+</script></html>
